@@ -1,6 +1,6 @@
 # TrueContact — Manual do Usuário
 
-> **Versão do documento:** Novembro 2026 (1.0.259)  
+> **Versão do documento:** Dezembro 2026 (1.0.290, em preparação)  
 > Encontrou um erro ou tem uma pergunta não respondida? [Abra uma issue](https://github.com/osnipassos/truecontact-releases/issues).
 
 ---
@@ -417,6 +417,10 @@ O TrueContact normaliza automaticamente todos estes formatos, incluindo a adiç�
 
 ## 4. Conectar o Google Contacts
 
+### O que é o aviso "registros duplicados no Google" em Configurações?
+
+É a lista dos registros do Google Contatos que têm o mesmo telefone ou e-mail de um contato seu que já está ligado a **outro** registro do Google, mas com nome diferente. O TrueContact não mexe neles de propósito: aplicar o segundo registro apagaria do contato o que ele não tem, e apagá-lo no Google poderia tirar uma pessoa real. Clique em "Abrir no Google Contatos", confira os dois e funda ou apague o repetido lá; na leitura seguinte o aviso some. Enquanto existirem, a contagem do Google fica um pouco acima da local, e isso é esperado.
+
 ### Passo a passo: autorização OAuth
 
 **No TrueContact:**
@@ -456,7 +460,7 @@ Em Configurações → Fontes → GitHub, clique em "Conectar GitHub" e faça lo
 
 ### Como funciona a fonte Slack?
 
-Em Configurações → Fontes → Slack, clique em "Conectar Slack" e faça login no Slack Web na janela do navegador (código por e-mail, senha ou SSO). Não é preciso criar app nem token. A cada ciclo, todos os membros do workspace viram contatos e ficam atualizados: nome, @, e-mail, telefone, cargo, foto e os campos personalizados do perfil (links, local, aniversário). Quem já é contato é achado pelo e-mail ou pelo telefone e nunca é duplicado. Cargo, empresa (o nome do workspace) e foto só são trocados quando vieram do próprio Slack; o que veio de outra fonte ou foi digitado por você fica. Dá para escolher o workspace, incluir ou não os convidados e escolher um dos seus grupos para todos os membros ativos. Contas desativadas também viram contato, sem empresa, cargo e grupo. Bots e apps ficam de fora.
+Em Configurações → Fontes → Slack, clique em "Conectar Slack" e faça login no Slack Web na janela do navegador (código por e-mail, senha ou SSO). Não é preciso criar app nem token. A cada ciclo, todos os membros do workspace viram contatos e ficam atualizados: nome, @, e-mail, telefone, cargo, foto e os campos personalizados do perfil (links, local, aniversário). Quem já é contato é achado pelo e-mail ou pelo telefone e nunca é duplicado. Cargo, empresa (o nome do workspace) e foto só são trocados quando vieram do próprio Slack; o que veio de outra fonte ou foi digitado por você fica. Dá para escolher o workspace, incluir ou não os convidados e escolher um dos seus grupos para todos os membros ativos. Contas desativadas também viram contato, sem empresa, cargo e grupo. Bots e apps ficam de fora. A leitura do workspace no ciclo é feita uma vez por dia por padrão (campo "Intervalo de sincronização"), porque cada leitura abre um navegador; o botão Sincronizar lê na hora.
 
 ### Como funciona a fonte Snapchat?
 
@@ -512,6 +516,7 @@ Em **Configurações → Geral → Desempenho no servidor Linux**, todos desliga
 - **Páginas leves**: vídeo bloqueado no próprio navegador, com cache ligado. O TikTok fica fora, porque um site de vídeo sem vídeo denuncia o robô.
 - **Página parada nas pausas entre perfis**: os scripts da página ficam parados durante as pausas de 30 a 90 segundos. O LinkedIn fica fora.
 - **Semáforo entre aplicações** ao abrir o navegador, para não disputar CPU com outros bots da mesma máquina.
+- **Reserva de memória para abrir navegador** (ligada por padrão, 600 MB): o ciclo só abre o navegador de uma rede se o serviço ainda tiver essa folga antes do teto de memória; senão a rede fica para o tempo que sobrar do ciclo. Sem isso, o navegador empurrava o serviço para o swap e o painel congelava por minutos. 0 desliga.
 
 O resumo de consumo fica em `/api/diagnostico/consumo` (CPU e memória por categoria, duração de cada etapa do ciclo, lançamentos do navegador), e a memória da API é protegida dentro do serviço: o painel não trava mais quando o ciclo encosta no teto de memória.
 
@@ -1088,5 +1093,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 9 de novembro de 2026 — versão 1.0.259*  
+*Última atualização: 4 de dezembro de 2026 — versão 1.0.290 (em preparação)*  
 *[Reportar um problema](https://github.com/osnipassos/truecontact-releases/issues) · [Início](https://osnipassos.github.io/truecontact-releases/)*

@@ -817,6 +817,22 @@
         </div>
       </div>
       <div class="space-y-2">
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span data-pt="O que é o aviso &quot;registros duplicados no Google&quot; em Configurações?" data-en="What is the &quot;duplicate records in Google&quot; notice in Settings?">O que é o aviso "registros duplicados no Google" em Configurações?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="lpt">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>É a lista dos registros do Google Contatos que têm o mesmo telefone ou e-mail de um contato seu que já está ligado a <strong class="text-slate-200">outro</strong> registro do Google, mas com nome diferente. O TrueContact não mexe neles de propósito: aplicar o segundo registro apagaria do contato o que ele não tem, e apagá-lo no Google poderia tirar uma pessoa real. Clique em "Abrir no Google Contatos", confira os dois e funda ou apague o repetido lá; na leitura seguinte o aviso some. Enquanto existirem, a contagem do Google fica um pouco acima da local, e isso é esperado.</p>
+            </div>
+          </div>
+          <div class="len" style="display:none">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>It lists the Google Contacts records that share a phone or e-mail with one of your contacts already linked to <strong class="text-slate-200">another</strong> Google record, under a different name. TrueContact leaves them alone on purpose: applying the second record would remove from the contact whatever it lacks, and deleting it in Google could remove a real person. Click "Open in Google Contacts", compare the two and merge or delete the repeated one there; the notice disappears on the next read. While they exist, the Google count stays slightly above the local one, which is expected.</p>
+            </div>
+          </div>
+        </details>
 
         <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden" open>
           <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
@@ -946,12 +962,12 @@
           </summary>
           <div class="lpt">
             <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
-              <p>Em Configurações → Fontes → Slack, clique em "Conectar Slack" e faça login no Slack Web (código por e-mail, senha ou SSO). Não é preciso criar app nem token. A cada ciclo, todos os membros do workspace viram contatos e ficam atualizados: nome, @, e-mail, telefone, cargo, foto e os campos personalizados do perfil. Quem já é contato é achado pelo e-mail ou telefone e nunca é duplicado. Cargo, empresa e foto só são trocados quando vieram do próprio Slack. Dá para escolher o workspace, incluir ou não convidados e escolher um dos seus grupos para os membros ativos. Contas desativadas também viram contato, sem empresa, cargo e grupo. Bots e apps ficam de fora.</p>
+              <p>Em Configurações → Fontes → Slack, clique em "Conectar Slack" e faça login no Slack Web (código por e-mail, senha ou SSO). Não é preciso criar app nem token. A cada ciclo, todos os membros do workspace viram contatos e ficam atualizados: nome, @, e-mail, telefone, cargo, foto e os campos personalizados do perfil. Quem já é contato é achado pelo e-mail ou telefone e nunca é duplicado. Cargo, empresa e foto só são trocados quando vieram do próprio Slack. Dá para escolher o workspace, incluir ou não convidados e escolher um dos seus grupos para os membros ativos. Contas desativadas também viram contato, sem empresa, cargo e grupo. Bots e apps ficam de fora. A leitura do workspace no ciclo é feita uma vez por dia por padrão (campo "Intervalo de sincronização"), porque cada leitura abre um navegador; o botão Sincronizar lê na hora.</p>
             </div>
           </div>
           <div class="len" style="display:none">
             <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
-              <p>In Settings → Sources → Slack, click "Connect Slack" and log in to Slack Web (email code, password or SSO). No app or token to create. Every cycle, all workspace members become contacts and stay up to date: name, handle, email, phone, title, photo and the profile's custom fields. Existing contacts are matched by email or phone and never duplicated. Title, company and photo are only replaced when they came from Slack itself. You can choose the workspace, include guests or not, and pick one of your groups for active members. Deactivated accounts also become contacts, without company, title and group. Bots and apps are left out.</p>
+              <p>In Settings → Sources → Slack, click "Connect Slack" and log in to Slack Web (email code, password or SSO). No app or token to create. Every cycle, all workspace members become contacts and stay up to date: name, handle, email, phone, title, photo and the profile's custom fields. Existing contacts are matched by email or phone and never duplicated. Title, company and photo are only replaced when they came from Slack itself. You can choose the workspace, include guests or not, and pick one of your groups for active members. Deactivated accounts also become contacts, without company, title and group. Bots and apps are left out. The cycle reads the workspace once a day by default (the "Sync interval" field), since each read opens a browser; the Sync button reads right away.</p>
             </div>
           </div>
         </details>
