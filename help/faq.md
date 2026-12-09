@@ -737,6 +737,13 @@ Não precisa esperar o ciclo automático. No painel do contato, o botão de enri
 
 ## 6. Conectar o WhatsApp e o Telegram
 
+### Como reconectar com quem nunca trocou mensagem, ver as últimas conversas na ficha e cadastrar feriados?
+
+- **Régua "Reconexão":** já vem criada em Configurações → Réguas de comunicação, **desligada** e **com aprovação por envio**. O gatilho *Nunca trocou mensagem* pega quem tem WhatsApp confirmado, perfil em alguma rede (LinkedIn, Instagram…) e nunca trocou mensagem com você, existindo na base há pelo menos N dias (padrão 30). Entra aos poucos (3× o limite diário da régua por rodada, descontando quem ainda está aguardando) e uma vez na vida. Escreva os textos na categoria `reconexao`, ligue a régua e aprove cada envio na lista de inscrições ou na ficha.
+- **Últimas mensagens na ficha:** o cartão "Réguas e último contato" ganhou "Últimas mensagens (N)": as últimas trocas no WhatsApp com aquela pessoa, em balões (recebidas à esquerda, enviadas à direita, com um robô nas automáticas). Guardamos só as 30 mais recentes por contato, no seu próprio banco; áudio, imagem e documento aparecem pelo tipo (e pela legenda, se houver).
+- **Feriados extras:** em Limites globais, o campo "Feriados extras" aceita datas separadas por vírgula: `24/12` vale todo ano, `15/08/2027` só naquele ano. Somam-se aos feriados nacionais para as réguas com "Pular feriados nacionais".
+
+
 ### Que gatilhos automáticos as réguas têm, e como sei se a mensagem foi entregue?
 
 Além de *Aniversário*, *Entrou no grupo* e *Manual*, há três gatilhos que observam o que acontece com o contato:
