@@ -1,6 +1,6 @@
 # TrueContact — Manual do Usuário
 
-> **Versão do documento:** Dezembro 2026 (1.0.290, em preparação)  
+> **Versão do documento:** Dezembro 2026 (1.0.291, em preparação)  
 > Encontrou um erro ou tem uma pergunta não respondida? [Abra uma issue](https://github.com/osnipassos/truecontact-releases/issues).
 
 ---
@@ -737,6 +737,17 @@ Não precisa esperar o ciclo automático. No painel do contato, o botão de enri
 
 ## 6. Conectar o WhatsApp e o Telegram
 
+### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
+
+Não. Desde a versão 1.0.291, uma queda de rede nunca apaga a sessão do WhatsApp. Só três situações exigem um QR Code novo: você saiu do dispositivo pelo celular, o WhatsApp recusou a sessão, ou houve incompatibilidade de multi-dispositivo. Tudo o mais é transitório, e o app reconecta sozinho:
+
+- **Falha de rede do seu lado** (DNS, Wi-Fi oscilando, rota perdida): o app tenta de novo a cada 10 segundos, sem aumentar a espera, até a rede voltar. Além disso, ele guarda o último endereço conhecido de cada servidor (WhatsApp, iCloud, Google) e usa esse endereço quando a resolução de nomes falha, então uma falha de DNS passageira nem chega a derrubar a conexão.
+- **Erro vindo do servidor do WhatsApp** (conexão encerrada, reinício pedido): reconecta em segundos, com a espera crescendo até 5 minutos se o erro se repetir.
+- **Mais de 10 falhas seguidas:** a tela de Configurações passa a mostrar "Sem conexão com o WhatsApp… continuo tentando", mas o app não desiste e a sessão fica intacta.
+
+Em versões anteriores, 6 falhas seguidas de qualquer tipo apagavam a sessão e o QR Code tinha de ser lido novamente. Era isso que acontecia nas quedas de internet, e já não acontece.
+
+
 ### Como conectar o Telegram e o que ele traz
 
 O Telegram usa a API oficial de clientes (MTProto) — sem navegador. Antes de conectar,
@@ -1093,5 +1104,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 4 de dezembro de 2026 — versão 1.0.290 (em preparação)*  
+*Última atualização: 9 de dezembro de 2026 — versão 1.0.291 (em preparação)*  
 *[Reportar um problema](https://github.com/osnipassos/truecontact-releases/issues) · [Início](https://osnipassos.github.io/truecontact-releases/)*

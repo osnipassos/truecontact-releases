@@ -1314,6 +1314,35 @@
       </div>
       <div class="space-y-2">
 
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span data-pt="O WhatsApp &quot;caiu&quot; e voltou sozinho. Preciso ler o QR Code de novo?" data-en="WhatsApp &quot;dropped&quot; and came back on its own. Do I need to scan the QR Code again?">O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="lpt">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Não. Desde a versão 1.0.291, uma queda de rede nunca apaga a sessão do WhatsApp. Só três situações exigem um QR Code novo: você saiu do dispositivo pelo celular, o WhatsApp recusou a sessão, ou houve incompatibilidade de multi-dispositivo. Tudo o mais é transitório, e o app reconecta sozinho:</p>
+              <div class="space-y-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Falha de rede do seu lado (DNS, Wi-Fi oscilando)</p><p class="text-xs text-slate-500">O app tenta de novo a cada 10 segundos, sem aumentar a espera, até a rede voltar. Ele também guarda o último endereço conhecido de cada servidor (WhatsApp, iCloud, Google) e usa esse endereço quando a resolução de nomes falha: uma falha de DNS passageira nem chega a derrubar a conexão.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Erro vindo do servidor do WhatsApp</p><p class="text-xs text-slate-500">Reconecta em segundos, com a espera crescendo até 5 minutos se o erro se repetir.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Mais de 10 falhas seguidas</p><p class="text-xs text-slate-500">As Configurações mostram "Sem conexão com o WhatsApp… continuo tentando", mas o app não desiste e a sessão fica intacta.</p></div>
+              </div>
+              <p class="text-xs text-slate-500">Em versões anteriores, 6 falhas seguidas de qualquer tipo apagavam a sessão e o QR Code tinha de ser lido novamente. Era isso que acontecia nas quedas de internet, e já não acontece.</p>
+            </div>
+          </div>
+          <div class="len" style="display:none">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>No. Since version 1.0.291, a network outage never wipes the WhatsApp session. Only three situations require a new QR Code: you logged the device out from your phone, WhatsApp rejected the session, or there was a multi-device mismatch. Everything else is transient, and the app reconnects on its own:</p>
+              <div class="space-y-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Network failure on your side (DNS, flaky Wi-Fi)</p><p class="text-xs text-slate-500">The app retries every 10 seconds, without increasing the wait, until the network is back. It also keeps the last known address of each server (WhatsApp, iCloud, Google) and uses it when name resolution fails: a passing DNS failure does not even drop the connection.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Error coming from the WhatsApp server</p><p class="text-xs text-slate-500">Reconnects within seconds, with the wait growing up to 5 minutes if the error repeats.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">More than 10 failures in a row</p><p class="text-xs text-slate-500">Settings shows "No connection to WhatsApp… still trying", but the app never gives up and the session stays intact.</p></div>
+              </div>
+              <p class="text-xs text-slate-500">In earlier versions, 6 consecutive failures of any kind wiped the session and the QR Code had to be scanned again. That is what happened during internet outages, and it no longer does.</p>
+            </div>
+          </div>
+        </details>
+
         <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden" open>
           <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
             <span data-pt="Passo a passo: como ler o QR Code" data-en="Step by step: how to scan the QR Code">Passo a passo: como ler o QR Code</span>
@@ -1379,10 +1408,10 @@
           <div class="lpt">
             <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
               <div class="space-y-3">
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">O QR Code expira antes de conseguir ler</p><p class="text-xs text-slate-500">Clica em "Atualizar QR Code" nas Configurações. O código é regenerado instantaneamente.</p></div>
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">"Sessão desligada" aparece nas Configurações</p><p class="text-xs text-slate-500">O WhatsApp desliga dispositivos inativos por mais de 14 dias. Repete o processo de conexão com o QR Code.</p></div>
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">O WhatsApp diz "Número de aparelhos atingido"</p><p class="text-xs text-slate-500">Remove um dispositivo existente em <strong class="text-slate-300">WhatsApp → Configurações → Dispositivos conectados</strong> e tenta novamente.</p></div>
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">As mensagens não estão a ser enviadas</p><p class="text-xs text-slate-500">Verifica em <strong class="text-slate-300">Configurações → WhatsApp</strong> se o estado mostra "Conectado". Se não, reconecta através do QR Code.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">O QR Code expira antes de conseguir ler</p><p class="text-xs text-slate-500">Clique em "Atualizar QR Code" nas Configurações. O código é regenerado instantaneamente.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">"Sessão desligada" aparece nas Configurações</p><p class="text-xs text-slate-500">O WhatsApp desconecta dispositivos inativos por mais de 14 dias. Repita o processo de conexão com o QR Code.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">O WhatsApp diz "Número de dispositivos atingido"</p><p class="text-xs text-slate-500">Remova um dispositivo existente em <strong class="text-slate-300">WhatsApp → Configurações → Dispositivos conectados</strong> e tente novamente.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">As mensagens não estão sendo enviadas</p><p class="text-xs text-slate-500">Verifique em <strong class="text-slate-300">Configurações → WhatsApp</strong> se o estado mostra "Conectado". Se não, reconecte através do QR Code.</p></div>
               </div>
             </div>
           </div>
