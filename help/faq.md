@@ -737,6 +737,20 @@ Não precisa esperar o ciclo automático. No painel do contato, o botão de enri
 
 ## 6. Conectar o WhatsApp e o Telegram
 
+### O que são as réguas de comunicação e como criar uma?
+
+Uma régua é uma sequência de mensagens automáticas no WhatsApp, disparada por um gatilho. A regra que vale sempre: **a mesma régua nunca repete para o mesmo contato** (o aniversário conta por ano). Elas ficam em **Configurações → Réguas de comunicação**, e a antiga tela "Templates de Mensagens" vive dentro dela.
+
+- **Gatilhos:** *Aniversário* (régua de sistema, que você só liga/desliga e ajusta a janela), *Entrou no grupo* (todo membro do grupo escolhido entra, inclusive os atuais quando a régua é ativada) e *Manual* (você inscreve pela ficha do contato ou selecionando vários na lista e clicando em "Iniciar régua").
+- **Passos:** cada passo tem uma espera (dias e horas depois do anterior), uma **categoria de templates** (um template é sorteado a cada envio; crie a categoria no próprio passo e escreva os textos na seção de templates logo abaixo) e a opção "só se não respondeu ao passo anterior".
+- **Proteções do número:** janela de envio, só dias úteis, pular feriados nacionais, teto diário global (padrão 50) e por régua, quarentena entre réguas (padrão 7 dias), "pular se conversou nos últimos N dias" e, se quiser, **aprovação** antes de cada envio. Quem não tem telefone com WhatsApp, está na lixeira, é empresa ou divide o número com um contato mais antigo fica de fora, e a simulação mostra isso.
+- **Simular** lista quem receberia hoje e por que os outros ficaram de fora; **Testar comigo** manda o 1º passo ao seu próprio número; **Inscrições** mostra quem está em cada etapa, com "Aprovar" e "Tirar da régua".
+- **Na ficha do contato**, o cartão "Réguas e último contato" mostra a última mensagem recebida, o último envio manual e o último envio automático, as réguas em que a pessoa está e o botão "Iniciar régua". **Na lista**, um balão verde ao lado da data mostra quando foi a última troca no WhatsApp, e o filtro "Sem contato no WhatsApp há N dias" acha quem está parado.
+- **Variáveis** nos templates: `{{nome_amigavel}}`, `{{primeiro_nome}}`, `{{nome}}`, `{{empresa}}`, `{{cargo}}`, `{{cidade}}`, `{{grupo}}` e `{{dias_sem_contato}}`.
+
+Não há opção de descadastro: as réguas são para a sua rede de contatos, não para marketing. Cada envio fica no histórico do contato como "Régua <nome>, passo N de M".
+
+
 ### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
 
 Não. Desde a versão 1.0.291, uma queda de rede nunca apaga a sessão do WhatsApp. Só três situações exigem um QR Code novo: você saiu do dispositivo pelo celular, o WhatsApp recusou a sessão, ou houve incompatibilidade de multi-dispositivo. Tudo o mais é transitório, e o app reconecta sozinho:
