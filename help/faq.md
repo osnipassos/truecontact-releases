@@ -737,6 +737,17 @@ Não precisa esperar o ciclo automático. No painel do contato, o botão de enri
 
 ## 6. Conectar o WhatsApp e o Telegram
 
+### Que gatilhos automáticos as réguas têm, e como sei se a mensagem foi entregue?
+
+Além de *Aniversário*, *Entrou no grupo* e *Manual*, há três gatilhos que observam o que acontece com o contato:
+
+- **Mudou de cargo ou empresa:** o TrueContact já registra no histórico do contato quando o LinkedIn, o Slack, o iCloud ou o Google trazem um cargo ou uma empresa diferente. Esse gatilho inscreve quem mudou nos últimos N dias (padrão 30), no máximo uma vez a cada 90 dias por contato. Os templates podem usar `{{cargo_anterior}}` e `{{empresa_anterior}}` ("Vi que você saiu da {{empresa_anterior}}, parabéns pelo novo cargo!"). Uma régua **"Novo cargo"** já vem criada, **desligada** e sem textos: escreva os templates na categoria `novo_cargo` e ligue-a.
+- **Sem conversa há N dias:** quem já trocou mensagem com você no WhatsApp e está em silêncio há mais tempo que isso (padrão 180 dias). Um silêncio novo depois de uma conversa nova conta como ocorrência nova. Quem nunca trocou mensagem fica de fora.
+- **Depois de outra régua:** quem concluiu a régua anterior (todos os passos enviados) e não respondeu, N dias depois do último envio. Serve para encadear uma régua de seguimento sem misturar os passos.
+
+Sobre a entrega: cada mensagem de régua guarda o recibo que o WhatsApp devolve, e a lista mostra "N entregues · N lidas" ao lado de "N envios". Em cada passo há a opção **"Reenviar se não entregou em 24 h"**: o mesmo texto sai de novo uma única vez quando o celular da pessoa ficou desligado ou o número mudou, nunca se ela já respondeu. O botão **Relatório** de cada régua mostra enviadas, entregues, lidas, quem respondeu, reenvios, inscrições por estado, saídas por motivo e os envios por dia dos últimos 30 dias.
+
+
 ### O que são as réguas de comunicação e como criar uma?
 
 Uma régua é uma sequência de mensagens automáticas no WhatsApp, disparada por um gatilho. A regra que vale sempre: **a mesma régua nunca repete para o mesmo contato** (o aniversário conta por ano). Elas ficam em **Configurações → Réguas de comunicação**, e a antiga tela "Templates de Mensagens" vive dentro dela.
