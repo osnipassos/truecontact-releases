@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrueContact — Programa de Parceiros / Partner Program</title>
+  <meta name="description" content="Indique o TrueContact Pro e receba 30% de cada pagamento durante o primeiro ano de cada cliente. / Refer TrueContact Pro and earn 30% of every payment during each customer's first year." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-text { background: linear-gradient(135deg, #818cf8, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .card-glow { transition: box-shadow 0.3s ease, border-color 0.3s ease; }
+    .card-glow:hover { box-shadow: 0 0 30px rgba(99,102,241,0.15); border-color: rgba(99,102,241,0.3); }
+    #lang-toggle { display: flex; align-items: center; gap: 4px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
+  </style>
+</head>
+<body class="bg-slate-950 text-white antialiased">
+  <nav class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2.5">
+        <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center"><svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+        <span class="font-bold text-base tracking-tight">TrueContact</span>
+      </a>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle" onclick="toggleLang()" aria-label="Switch language"><span id="lang-flag">🇧🇷</span><span id="lang-label" class="text-xs font-bold text-slate-300">PT</span></button>
+        <a href="/#planos" class="text-sm font-medium text-slate-400 hover:text-white" data-pt="Planos" data-en="Pricing">Planos</a>
+        <a href="/help" class="text-sm font-medium text-slate-400 hover:text-white" data-pt="Ajuda" data-en="Help">Ajuda</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-3xl mx-auto px-6 pt-32 pb-20">
+    <div class="text-center mb-12">
+      <div class="inline-flex items-center gap-2 bg-indigo-950/50 border border-indigo-800/40 rounded-full px-3 py-1 text-xs font-semibold text-indigo-300 mb-5" data-pt="Programa de Parceiros" data-en="Partner Program">Programa de Parceiros</div>
+      <h1 class="text-4xl sm:text-5xl font-black tracking-tight mb-4" data-pt="Indique o TrueContact Pro.<br/>Receba <span class='gradient-text'>30% por um ano</span>." data-en="Refer TrueContact Pro.<br/>Earn <span class='gradient-text'>30% for a year</span>.">Indique o TrueContact Pro.<br/>Receba <span class="gradient-text">30% por um ano</span>.</h1>
+      <p class="text-slate-400 text-lg max-w-xl mx-auto" data-pt="Cada pessoa que assinar com o seu código ganha 10% de desconto no primeiro pagamento, e você recebe 30% de cada pagamento dela durante os 12 primeiros meses. Mensal ou anual." data-en="Everyone who subscribes with your code gets 10% off the first payment, and you earn 30% of each of their payments during the first 12 months. Monthly or yearly.">Cada pessoa que assinar com o seu código ganha 10% de desconto no primeiro pagamento, e você recebe 30% de cada pagamento dela durante os 12 primeiros meses. Mensal ou anual.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-4 mb-12">
+      <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-5 card-glow text-center">
+        <p class="text-3xl font-black gradient-text">30%</p>
+        <p class="text-sm text-slate-400 mt-1" data-pt="de cada pagamento, nos 12 primeiros meses de cada cliente" data-en="of every payment, during each customer's first 12 months">de cada pagamento, nos 12 primeiros meses de cada cliente</p>
+      </div>
+      <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-5 card-glow text-center">
+        <p class="text-3xl font-black gradient-text">10%</p>
+        <p class="text-sm text-slate-400 mt-1" data-pt="de desconto para quem usa o seu código no primeiro pagamento" data-en="off the first payment for whoever uses your code">de desconto para quem usa o seu código no primeiro pagamento</p>
+      </div>
+      <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-5 card-glow text-center">
+        <p class="text-3xl font-black gradient-text">Stripe</p>
+        <p class="text-sm text-slate-400 mt-1" data-pt="repasse automático pela Stripe, com painel próprio e extrato" data-en="automatic payouts through Stripe, with your own dashboard and statement">repasse automático pela Stripe, com painel próprio e extrato</p>
+      </div>
+    </div>
+
+    <div class="space-y-6 text-slate-300 leading-relaxed text-[15px]">
+      <section class="bg-slate-900/40 border border-white/5 rounded-2xl p-6">
+        <h2 class="text-lg font-bold text-white mb-3" data-pt="Como funciona" data-en="How it works">Como funciona</h2>
+        <ol class="list-decimal list-inside space-y-2">
+          <li data-pt="Você pede um código (ex.: <code class='text-indigo-300'>SEUNOME10</code>) e recebe um link de cadastro na Stripe para informar onde quer receber. Pessoa física ou empresa, no Brasil ou fora dele." data-en="You request a code (e.g. <code class='text-indigo-300'>YOURNAME10</code>) and get a Stripe onboarding link to tell us where to pay you. Individual or company, in Brazil or abroad.">Você pede um código (ex.: <code class="text-indigo-300">SEUNOME10</code>) e recebe um link de cadastro na Stripe para informar onde quer receber. Pessoa física ou empresa, no Brasil ou fora dele.</li>
+          <li data-pt="Divulgue o código. Quem assina digita o código no pagamento (no app, em Configurações → Plano, ou na página de planos) e ganha 10% no primeiro pagamento." data-en="Share the code. Subscribers enter it at checkout (in the app under Settings → Plan, or on the pricing page) and get 10% off the first payment.">Divulgue o código. Quem assina digita o código no pagamento (no app, em Configurações → Plano, ou na página de planos) e ganha 10% no primeiro pagamento.</li>
+          <li data-pt="A cada fatura paga desse cliente nos 12 primeiros meses, 30% do valor líquido é transferido para a sua conta Stripe automaticamente. Você acompanha tudo no painel da Stripe." data-en="For every invoice that customer pays in the first 12 months, 30% of the net amount is transferred to your Stripe account automatically. You follow everything in the Stripe dashboard.">A cada fatura paga desse cliente nos 12 primeiros meses, 30% do valor líquido é transferido para a sua conta Stripe automaticamente. Você acompanha tudo no painel da Stripe.</li>
+        </ol>
+      </section>
+
+      <section class="bg-slate-900/40 border border-white/5 rounded-2xl p-6">
+        <h2 class="text-lg font-bold text-white mb-3" data-pt="Regras simples" data-en="Simple rules">Regras simples</h2>
+        <ul class="space-y-2 list-disc list-inside">
+          <li data-pt="A comissão vale sobre o valor efetivamente pago, descontadas taxas e impostos. Reembolso ao cliente estorna a comissão correspondente." data-en="Commission applies to the amount actually paid, net of fees and taxes. A customer refund reverses the matching commission.">A comissão vale sobre o valor efetivamente pago, descontadas taxas e impostos. Reembolso ao cliente estorna a comissão correspondente.</li>
+          <li data-pt="Plano anual: a comissão sai de uma vez, sobre o pagamento anual." data-en="Yearly plan: the commission is paid at once, on the yearly payment.">Plano anual: a comissão sai de uma vez, sobre o pagamento anual.</li>
+          <li data-pt="Nada de spam, anúncios com a marca TrueContact em buscadores, cupons em sites de desconto ou autoindicação." data-en="No spam, no brand bidding on search engines, no coupon sites, no self-referral.">Nada de spam, anúncios com a marca TrueContact em buscadores, cupons em sites de desconto ou autoindicação.</li>
+          <li data-pt="Fora do Brasil, o repasse depende da Stripe atender o seu país. Se não atender, combinamos outra forma de pagamento." data-en="Outside Brazil, payouts depend on Stripe supporting your country. If it doesn't, we arrange another payment method.">Fora do Brasil, o repasse depende da Stripe atender o seu país. Se não atender, combinamos outra forma de pagamento.</li>
+        </ul>
+      </section>
+
+      <section class="bg-gradient-to-br from-indigo-950/60 to-slate-900/40 border border-indigo-800/30 rounded-2xl p-6 text-center">
+        <h2 class="text-lg font-bold text-white mb-2" data-pt="Quer participar?" data-en="Want in?">Quer participar?</h2>
+        <p class="text-slate-400 mb-4" data-pt="Mande um e-mail com o código que você quer e onde pretende divulgar." data-en="Send an e-mail with the code you'd like and where you plan to share it.">Mande um e-mail com o código que você quer e onde pretende divulgar.</p>
+        <a href="mailto:suporte@truecontacts.app?subject=Programa%20de%20Parceiros%20TrueContact" class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl text-sm">suporte@truecontacts.app</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="border-t border-white/5 py-8 text-center text-sm text-slate-600">
+    <p>© <span id="ano"></span> TrueContact · <a href="/help" class="hover:text-slate-400" data-pt="Ajuda" data-en="Help">Ajuda</a> · <a href="/privacy" class="hover:text-slate-400" data-pt="Privacidade" data-en="Privacy">Privacidade</a> · <a href="/terms" class="hover:text-slate-400" data-pt="Termos" data-en="Terms">Termos</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+    (function() {
+      function applyLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('tc_lang', lang);
+        document.querySelectorAll('[data-pt]').forEach(el => { el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+        document.getElementById('lang-flag').textContent = lang === 'en' ? '🇺🇸' : '🇧🇷';
+        document.getElementById('lang-label').textContent = lang === 'en' ? 'EN' : 'PT';
+      }
+      window.toggleLang = function() { applyLang((localStorage.getItem('tc_lang') || 'pt') === 'pt' ? 'en' : 'pt'); };
+      applyLang(localStorage.getItem('tc_lang') || (navigator.language.startsWith('pt') ? 'pt' : 'en'));
+    })();
+  </script>
+</body>
+</html>

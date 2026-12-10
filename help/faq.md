@@ -22,11 +22,31 @@
 
 ## 1. Primeiros Passos
 
+### Quanto custa? O que muda entre Grátis e Pro?
+
+O TrueContact é **grátis até 500 contatos com nome** (pessoas fora da lixeira; empresas não contam). Nessa faixa, tudo funciona: sincronização bidirecional iCloud + Google, enriquecimento pelas redes, merge inteligente, histórico e a mensagem de aniversário automática no WhatsApp.
+
+O **Pro** (US$ 9,90 por mês ou US$ 79 por ano; R$ 49,90 / R$ 399 no Brasil; € 8,90 / € 75 na Europa) libera **contatos ilimitados** e as **réguas de comunicação** no WhatsApp: sequências com vários passos, gatilhos (novo cargo, reconexão, inatividade, contato novo, datas com rótulo), mídia nas mensagens, relatório de entregas e reenvio automático. A régua de aniversário continua grátis.
+
+Toda instalação nova tem **14 dias de teste do Pro**, sem cartão. Assine em **Configurações → Plano** (o pagamento abre no navegador, pela Stripe) ou em [truecontacts.app/#planos](https://truecontacts.app/#planos). Não existe conta nem login: a licença é uma **chave** no formato `TC-XXXX-XXXX-XXXX-XXXX`, que vale em todos os seus dispositivos e vem na tela de confirmação e no rodapé de cada fatura por e-mail. Cancele quando quiser em **Gerenciar assinatura**; reembolso integral em até 7 dias após o primeiro pagamento ([termos](https://truecontacts.app/terms#pagamento)).
+
+### O que acontece se eu passar de 500 contatos sem o Pro?
+
+Nada é apagado e o app continua abrindo. O que fica **pausado** é a automação: o ciclo de enriquecimento, o radar e o envio ao iCloud/Google, e as réguas (inclusive a de aniversário). Você continua vendo, editando e enriquecendo manualmente os contatos. O cabeçalho mostra um selo **Plano 🚨** e a aba **Configurações → Plano** diz quantos contatos contam. Ativando uma chave Pro (ou excluindo contatos até ficar abaixo de 500), tudo volta sozinho em até 1 minuto.
+
+### Perdi a chave da licença. Como recupero?
+
+Ela está no rodapé de **todas as faturas** que a Stripe mandou por e-mail. Se não achar, escreva para [suporte@truecontacts.app](mailto:suporte@truecontacts.app) com o e-mail usado no pagamento. A mesma chave pode ser colada em quantos computadores você usar.
+
+### O TrueContact vê os meus contatos por causa da assinatura?
+
+Não. O servidor de licenças guarda só a chave, o e-mail do pagamento, os identificadores da Stripe, o plano e a validade. O app fala com ele uma vez por dia, enviando apenas a chave. Contatos, mensagens, fotos e configurações continuam só no seu computador ([política de privacidade](https://truecontacts.app/privacy#licenca-pro)).
+
 ### O que é o TrueContact?
 
 O **TrueContact** é um CRM pessoal automático para Mac e Windows. Liga-se ao iCloud, ao Google Contacts, ao LinkedIn, ao Facebook e ao WhatsApp para **sincronizar, enriquecer e organizar** os seus contatos — e envia mensagens de aniversário e de acompanhamento automaticamente, em segundo plano.
 
-Ao contrário das soluções cloud (HubSpot, Salesforce, etc.), o TrueContact roda **100% no seu computador**. Não há subscrição, não há conta, não há servidor para salvar os seus dados.
+Ao contrário das soluções cloud (HubSpot, Salesforce, etc.), o TrueContact roda **100% no seu computador**. Não há conta nem servidor para salvar os seus dados; o plano Pro é opcional e só confirma o pagamento.
 
 ### Para quem é?
 
@@ -1141,5 +1161,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 9 de dezembro de 2026 — versão 1.0.291 (em preparação)*  
+*Última atualização: 10 de dezembro de 2026 — versão 1.0.291 (em preparação)*  
 *[Reportar um problema](https://github.com/osnipassos/truecontact-releases/issues) · [Início](https://osnipassos.github.io/truecontact-releases/)*
