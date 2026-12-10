@@ -1396,7 +1396,7 @@
     <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
       <div class="bg-slate-900/60 border border-white/5 rounded-3xl p-8 card-glow flex flex-col">
         <p class="text-sm font-bold uppercase tracking-wide text-slate-400" data-pt="Grátis" data-en="Free">Grátis</p>
-        <p class="text-4xl font-black mt-2 mb-1">US$ 0</p>
+        <p class="text-4xl font-black mt-2 mb-1"><span class="preco-gratis">US$ 0</span></p>
         <p class="text-sm text-slate-500 mb-6" data-pt="para sempre, até 500 contatos com nome" data-en="forever, up to 500 named contacts">para sempre, até 500 contatos com nome</p>
         <ul class="space-y-2.5 text-sm text-slate-300 flex-1">
           <li class="flex gap-2"><span class="text-green-400">✓</span><span data-pt="Sincronização bidirecional iCloud + Google" data-en="Two-way iCloud + Google sync">Sincronização bidirecional iCloud + Google</span></li>
@@ -1542,6 +1542,7 @@
         const p = PRECOS[moeda];
         document.querySelectorAll('.preco-mensal').forEach(el => { el.textContent = lang === 'en' ? p.mensal.replace(',', '.') : p.mensal; });
         document.querySelectorAll('.preco-anual').forEach(el => { el.textContent = p.anual; });
+        document.querySelectorAll('.preco-gratis').forEach(el => { el.textContent = moeda === 'brl' ? 'R$ 0' : moeda === 'eur' ? '€ 0' : 'US$ 0'; });
       };
       const api = new URLSearchParams(location.search).get('api') === 'dev' ? 'https://api-dev.truecontacts.app' : 'https://api.truecontacts.app';
       window.assinar = async function(periodo) {
