@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrueContact — Automatic personal CRM for Mac and Windows</title>
+  <meta name="description" content="Keeps your contacts complete and up to date in iCloud and Google with data from LinkedIn, WhatsApp and social networks. Free up to 500 contacts. Mac and Windows.">
+  <link rel="canonical" href="https://truecontacts.app/en/">
+  <link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/">
+  <link rel="alternate" hreflang="en" href="https://truecontacts.app/en/">
+  <link rel="alternate" hreflang="x-default" href="https://truecontacts.app/">
+  <meta name="theme-color" content="#020617">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TrueContact">
+  <meta property="og:url" content="https://truecontacts.app/en/">
+  <meta property="og:title" content="TrueContact — Automatic personal CRM for Mac and Windows">
+  <meta property="og:description" content="Keeps your contacts complete and up to date in iCloud and Google with data from LinkedIn, WhatsApp and social networks. Free up to 500 contacts. Mac and Windows.">
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TrueContact: the personal CRM that works while you rest">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TrueContact — Automatic personal CRM for Mac and Windows">
+  <meta name="twitter:description" content="Keeps your contacts complete and up to date in iCloud and Google with data from LinkedIn, WhatsApp and social networks. Free up to 500 contacts. Mac and Windows.">
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #818cf8, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .gradient-text-warm {
+      background: linear-gradient(135deg, #f472b6, #fb923c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .btn-pulse { animation: pulse-border 2s ease-in-out infinite; }
+    @keyframes pulse-border {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(99,102,241,0.4); }
+      50%       { box-shadow: 0 0 0 10px rgba(99,102,241,0); }
+    }
+
+    /* Glow cards */
+    .card-glow { transition: box-shadow 0.3s ease, border-color 0.3s ease; }
+    .card-glow:hover { box-shadow: 0 0 30px rgba(99,102,241,0.15); border-color: rgba(99,102,241,0.3); }
+
+    /* Grid de features hero */
+    .hero-grid { background-image: radial-gradient(circle at 1px 1px, rgba(99,102,241,0.15) 1px, transparent 0); background-size: 32px 32px; }
+
+    /* Orb de fundo */
+    .orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.18; pointer-events: none; }
+
+    /* Linha de tempo */
+    .timeline-line { background: linear-gradient(to bottom, rgba(99,102,241,0.6), rgba(99,102,241,0.1)); }
+
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    .float { animation: float 4s ease-in-out infinite; }
+    .float-delay { animation: float 4s ease-in-out infinite 1.5s; }
+
+    /* Mock UI */
+    .mock-contact { transition: background 0.2s; }
+    .mock-contact:hover { background: rgba(99,102,241,0.08); }
+
+    /* Lang toggle */
+    #lang-toggle { display: flex; align-items: center; gap: 4px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 4px 10px; cursor: pointer; transition: background 0.2s; }
+    #lang-toggle:hover { background: rgba(255,255,255,0.1); }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-63CENRKB94"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-63CENRKB94');
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://truecontacts.app/#org",
+      "name": "TrueContact",
+      "url": "https://truecontacts.app/",
+      "logo": "https://truecontacts.app/assets/icon-512.png",
+      "email": "contact@truecontacts.app"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://truecontacts.app/#site",
+      "url": "https://truecontacts.app/",
+      "name": "TrueContact",
+      "inLanguage": [
+        "pt-BR",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://truecontacts.app/#org"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "TrueContact",
+      "url": "https://truecontacts.app/en/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "macOS, Windows",
+      "image": "https://truecontacts.app/assets/og.png",
+      "description": "Keeps your contacts complete and up to date in iCloud and Google with data from LinkedIn, WhatsApp and social networks. Free up to 500 contacts. Mac and Windows.",
+      "downloadUrl": "https://github.com/osnipassos/truecontact-releases/releases/latest",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Grátis",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro mensal",
+          "price": "9.90",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro anual",
+          "price": "79",
+          "priceCurrency": "USD"
+        }
+      ],
+      "author": {
+        "@id": "https://truecontacts.app/#org"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-slate-950 text-white antialiased overflow-x-hidden">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-900/50">
+          <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"></path>
+          </svg>
+        </div>
+        <span class="font-bold text-base tracking-tight">TrueContact</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
+          <span id="lang-flag">🇺🇸</span>
+          <span id="lang-label" class="text-xs font-bold text-slate-300">EN</span>
+        </button>
+        <a href="#fontes" class="hidden sm:inline text-sm font-medium text-slate-400 hover:text-white transition-colors">Sources</a>
+        <a href="#planos" class="text-sm font-medium text-slate-400 hover:text-white transition-colors">Pricing</a>
+        <a href="/en/help/" class="text-sm font-medium text-slate-400 hover:text-white transition-colors">Help</a>
+        <a href="#download" class="text-sm font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1.5 rounded-lg transition-colors">
+          Download ↓
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative min-h-screen flex flex-col items-center justify-center text-center px-6 pt-20 overflow-hidden hero-grid">
+    <!-- Orbs de fundo -->
+    <div class="orb w-96 h-96 bg-indigo-600 top-1/4 -left-32"></div>
+    <div class="orb w-80 h-80 bg-violet-600 top-1/3 -right-24"></div>
+    <div class="orb w-64 h-64 bg-blue-600 bottom-1/4 left-1/4"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto">
+      <div class="inline-flex items-center gap-2.5 bg-indigo-950/80 border border-indigo-700/50 rounded-full px-4 py-1.5 text-xs font-semibold text-indigo-300 mb-8 backdrop-blur flex-wrap justify-center">
+        <span class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse shrink-0"></span>
+        <span class="flex items-center gap-1">
+          <svg width="13" height="13" viewBox="0 0 814 1000" fill="currentColor"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.5-155.5-127.4C46.3 762 0 663.6 0 572.7 0 365.1 127.4 253.5 253.5 253.5c61.6 0 113.6 39.5 152.9 39.5 37.4 0 96.7-44.6 167.3-44.6zm-408.1-170.2c-14.5-78.8 44.6-162.2 117.8-162.2 6.1 84.4-73.5 166.4-117.8 162.2z"></path></svg>
+          iCloud
+        </span>
+        <span class="opacity-40">·</span>
+        <span class="flex items-center gap-1">
+          <svg width="13" height="13" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"></path><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"></path><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path></svg>
+          Google Contacts
+        </span>
+        <span class="opacity-40">·</span>
+        <span class="flex items-center gap-1">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#0A66C2"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+          LinkedIn
+        </span>
+        <span class="opacity-40">·</span>
+        <span class="flex items-center gap-1">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+          Facebook
+        </span>
+        <span class="opacity-40">·</span>
+        <span class="flex items-center gap-1">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+          WhatsApp
+        </span>
+        <span class="opacity-40">·</span>
+        <span class="flex items-center gap-1">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"></path><path d="M2 21h20"></path><path d="M7 8v2"></path><path d="M12 8v2"></path><path d="M17 8v2"></path><circle cx="7" cy="4" r="1" fill="currentColor" stroke="none"></circle><circle cx="12" cy="4" r="1" fill="currentColor" stroke="none"></circle><circle cx="17" cy="4" r="1" fill="currentColor" stroke="none"></circle></svg>
+          <span>Birthdays</span>
+        </span>
+        <span class="opacity-40">·</span>
+        <span>Much more</span>
+      </div>
+
+      <h1 class="mb-5">
+        <span class="block gradient-text text-5xl sm:text-7xl font-black tracking-tight leading-none pb-1">TrueContact</span>
+        <span class="block mt-5 text-2xl sm:text-3xl text-slate-200 font-bold max-w-2xl mx-auto leading-tight">The Personal CRM that works<br class="hidden sm:block"> while you rest</span>
+      </h1>
+
+      <p class="text-slate-400 text-lg max-w-xl mx-auto mb-10 leading-relaxed">Syncs, enriches, organizes and sends automatic messages to your contacts from iCloud, Google Contacts, LinkedIn, Facebook, WhatsApp and more. Runs in the background — you focus on relationships.</p>
+
+      <!-- DOWNLOAD BUTTONS -->
+      <div id="download" class="flex flex-col items-center gap-2 mb-2">
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a id="btn-mac-arm" href="#" class="btn-pulse flex items-center gap-3 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-7 py-3.5 rounded-2xl transition-all duration-200 text-sm shadow-lg shadow-indigo-900/60">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></path>
+            </svg>
+            <span>
+              <span class="block text-xs font-normal opacity-75">Mac</span>
+              Download .dmg
+              <span class="block text-[10px] font-mono font-normal opacity-50 mt-0.5" id="dl-version-arm">…</span>
+            </span>
+          </a>
+          <a id="btn-win" href="#" class="flex items-center gap-3 bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-slate-600 text-white font-semibold px-7 py-3.5 rounded-2xl transition-all duration-200 text-sm">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3 12V6.75l6-1.32v6.57H3zm17 0v6.93l-10 1.38V12h10zm0-8.93V12H10V3.07l10-1.4zM3 6.75V12H9V5.43L3 6.75z"></path>
+            </svg>
+            <span>
+              <span class="block text-xs font-normal opacity-75">Windows 10/11 x64</span>
+              Download .exe
+              <span class="block text-[10px] font-mono font-normal opacity-50 mt-0.5" id="dl-version-win">…</span>
+            </span>
+          </a>
+        </div>
+        <p class="text-xs text-slate-500">macOS with Apple Silicon (M1 or later) · Windows 10/11</p>
+      </div>
+      <!-- Aviso quarentena macOS -->
+      <div class="mt-4 mb-3 flex items-start gap-3 bg-amber-950/40 border border-amber-700/50 rounded-xl px-4 py-3 text-left max-w-xl mx-auto">
+        <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 21h22L12 2zm0 3.5L20.5 19h-17L12 5.5zM11 10v4h2v-4h-2zm0 6v2h2v-2h-2z"></path></svg>
+        <div>
+          <p class="text-amber-300 font-semibold text-sm">macOS: after installing, run in Terminal:</p>
+          <code class="block mt-1 text-amber-200 text-xs bg-black/30 px-3 py-1.5 rounded-lg font-mono select-all">xattr -d com.apple.quarantine /Applications/TrueContact.app</code>
+          <p class="text-amber-600 text-xs mt-1">The app is not yet Apple-signed — this step is required only once.</p>
+        </div>
+      </div>
+
+      <!-- Aviso: build Windows sem teste nosso -->
+      <div class="mb-8 flex items-start gap-3 bg-sky-950/40 border border-sky-800/50 rounded-xl px-4 py-3 text-left max-w-xl mx-auto">
+        <svg class="w-4 h-4 text-sky-400 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M3 12V6.75l6-1.32v6.57H3zm17 0v6.93l-10 1.38V12h10zm0-8.93V12H10V3.07l10-1.4zM3 6.75V12H9V5.43L3 6.75z"></path></svg>
+        <p class="text-sky-200/90 text-xs leading-relaxed">We haven't been able to test the Windows build — we develop on Mac. If you're on Windows, tell us how it went: <a href="mailto:contact@truecontacts.app" class="text-sky-300 hover:text-sky-200 underline underline-offset-2 transition-colors">contact@truecontacts.app</a></p>
+      </div>
+
+      <!-- Mini mock UI -->
+      <div class="float relative max-w-2xl mx-auto bg-slate-900/80 border border-white/10 rounded-2xl overflow-hidden shadow-2xl backdrop-blur text-left">
+        <!-- Barra de título mock -->
+        <div class="flex items-center gap-2 px-4 py-3 border-b border-white/5 bg-slate-900/60">
+          <div class="w-2.5 h-2.5 rounded-full bg-red-500/70"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/70"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-green-500/70"></div>
+          <span class="ml-2 text-[11px] text-slate-500 font-medium">TrueContact</span>
+          <div class="ml-auto flex items-center gap-1.5">
+            <div class="px-2 py-0.5 bg-[#0A66C2]/20 rounded-full text-[10px] text-[#5B9BD5] font-medium flex items-center gap-1">
+              <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+              3
+            </div>
+            <div class="px-2 py-0.5 bg-[#4285F4]/20 rounded-full text-[10px] text-[#7BAAF7] font-medium flex items-center gap-1">
+              <svg width="8" height="8" viewBox="0 0 24 24"><path fill="#7BAAF7" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"></path><path fill="#7BAAF7" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path><path fill="#7BAAF7" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"></path><path fill="#7BAAF7" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path></svg>
+              7
+            </div>
+          </div>
+        </div>
+        <!-- Conteúdo mock -->
+        <div class="flex h-48">
+          <!-- Sidebar mock -->
+          <div class="w-44 border-r border-white/5 bg-slate-950/50 overflow-hidden">
+            <div class="mock-contact flex items-center gap-2 px-3 py-2 cursor-pointer bg-indigo-950/50 border-l-2 border-indigo-500">
+              <img src="https://i.pravatar.cc/80?img=12" alt="" class="w-6 h-6 rounded-full object-cover shrink-0">
+              <div><p class="text-[10px] font-semibold text-slate-200 truncate w-24">Carlos Mendes</p><p class="text-[9px] text-slate-500 truncate w-24">CEO @ Inovação Digital</p></div>
+            </div>
+            <div class="mock-contact flex items-center gap-2 px-3 py-2 cursor-pointer">
+              <img src="https://i.pravatar.cc/80?img=47" alt="" class="w-6 h-6 rounded-full object-cover shrink-0">
+              <div><p class="text-[10px] font-semibold text-slate-200 truncate w-24">Sofia Rodrigues</p><p class="text-[9px] text-slate-500 truncate w-24">Analista @ Nexum Tech</p></div>
+            </div>
+            <div class="mock-contact flex items-center gap-2 px-3 py-2 cursor-pointer">
+              <img src="https://i.pravatar.cc/80?img=68" alt="" class="w-6 h-6 rounded-full object-cover shrink-0">
+              <div><p class="text-[10px] font-semibold text-slate-200 truncate w-24">Miguel Santos</p><p class="text-[9px] text-slate-500 truncate w-24">Engenheiro @ TechSol</p></div>
+            </div>
+            <div class="mock-contact flex items-center gap-2 px-3 py-2 cursor-pointer">
+              <img src="https://i.pravatar.cc/80?img=44" alt="" class="w-6 h-6 rounded-full object-cover shrink-0">
+              <div><p class="text-[10px] font-semibold text-slate-200 truncate w-24">Laura Oliveira</p><p class="text-[9px] text-slate-500 truncate w-24">Diretora @ StartupBR</p></div>
+            </div>
+            <div class="mock-contact flex items-center gap-2 px-3 py-2 cursor-pointer">
+              <img src="https://i.pravatar.cc/80?img=53" alt="" class="w-6 h-6 rounded-full object-cover shrink-0">
+              <div><p class="text-[10px] font-semibold text-slate-200 truncate w-24">André Costa</p><p class="text-[9px] text-slate-500 truncate w-24">Fundador @ Digital Hub</p></div>
+            </div>
+          </div>
+          <!-- Detail mock -->
+          <div class="flex-1 px-4 py-3 space-y-2 overflow-hidden">
+            <div class="flex items-center gap-3 pb-2 border-b border-white/5">
+              <img src="https://i.pravatar.cc/80?img=12" alt="" class="w-10 h-10 rounded-full object-cover shrink-0">
+              <div>
+                <p class="text-xs font-bold text-white">Carlos Mendes</p>
+                <p class="text-[10px] text-slate-400">CEO @ Inovação Digital</p>
+                <div class="flex gap-1 mt-0.5">
+                  <span class="px-1.5 py-0.5 rounded-full bg-blue-950/60 text-[8px] text-blue-400 border border-blue-900/40">LinkedIn</span>
+                  <span class="px-1.5 py-0.5 rounded-full bg-slate-800 text-[8px] text-slate-400 border border-slate-700">iCloud</span>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="bg-slate-800/50 rounded-lg p-2 border border-white/5">
+                <p class="text-[8px] text-slate-500 uppercase tracking-wider mb-1">Email</p>
+                <p class="text-[9px] text-slate-300">carlos@inovacao.com.br</p>
+              </div>
+              <div class="bg-slate-800/50 rounded-lg p-2 border border-white/5">
+                <p class="text-[8px] text-slate-500 uppercase tracking-wider mb-1">Birthday</p>
+                <p class="text-[9px] text-emerald-400">🎂 <span>In 3 days!</span></p>
+              </div>
+              <div class="bg-slate-800/50 rounded-lg p-2 border border-white/5">
+                <p class="text-[8px] text-slate-500 uppercase tracking-wider mb-1">Phone</p>
+                <p class="text-[9px] text-slate-300">+55 11 9 9000-1234</p>
+              </div>
+              <div class="bg-slate-800/50 rounded-lg p-2 border border-white/5">
+                <p class="text-[8px] text-slate-500 uppercase tracking-wider mb-1">Job Title</p>
+                <p class="text-[9px] text-indigo-400">↑ <span>Updated via LinkedIn</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="border-y border-white/5 bg-slate-900/40">
+    <div class="max-w-5xl mx-auto px-6 py-10 grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="text-3xl font-black gradient-text">100%</p>
+        <p class="text-sm text-slate-400 mt-1">Local data — no proprietary cloud</p>
+      </div>
+      <div>
+        <p class="text-3xl font-black gradient-text">Multi</p>
+        <p class="text-sm text-slate-400 mt-1">iCloud + Google — two-way sync</p>
+      </div>
+      <div>
+        <p class="text-3xl font-black gradient-text">Auto</p>
+        <p class="text-sm text-slate-400 mt-1">Birthday wishes via WhatsApp</p>
+      </div>
+      <div>
+        <p class="text-3xl font-black gradient-text">Smart</p>
+        <p class="text-sm text-slate-400 mt-1">Smart duplicate merge</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES PRINCIPAIS — GRANDES -->
+  <section class="max-w-6xl mx-auto px-6 py-24 space-y-24">
+
+    <!-- Feature 1: iCloud + Google sync -->
+    <div class="grid sm:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-blue-950/50 border border-blue-800/40 rounded-full px-3 py-1 text-xs font-semibold text-blue-300 mb-5">
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+          <span>Sync</span>
+        </div>
+        <h2 class="text-3xl font-extrabold mb-4"><span>iCloud and Google</span> <span class="gradient-text">in real time</span></h2>
+        <p class="text-slate-400 leading-relaxed mb-6">Two-way connection with iCloud Contacts and Google Contacts. Whatever you change on iPhone, in Google or in TrueContact shows up in the others automatically: names, phone numbers, photos and groups.</p>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Continuous two-way sync</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Groups and photos matched across iCloud and Google</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Contact renaming propagates everywhere</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Empty contacts removed automatically</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>App-Specific Password for iCloud, OAuth for Google</span>
+          </li>
+        </ul>
+      </div>
+      <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-8 h-8 rounded-xl bg-blue-950 flex items-center justify-center">
+            <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+          </div>
+          <div>
+            <p class="text-xs font-bold text-white">iCloud Contacts</p>
+            <p class="text-[10px] text-green-400">● <span>Synced now</span></p>
+          </div>
+        </div>
+        <div class="space-y-2">
+          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
+            <img src="https://i.pravatar.cc/80?img=57" alt="" class="w-7 h-7 rounded-full object-cover shrink-0">
+            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Lucas Pereira</p><p class="text-[10px] text-blue-400">→ <span>Phone updated</span></p></div>
+            <svg class="w-3 h-3 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
+            <img src="https://i.pravatar.cc/80?img=61" alt="" class="w-7 h-7 rounded-full object-cover shrink-0">
+            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Thiago Martins</p><p class="text-[10px] text-blue-400">→ <span>Company added</span></p></div>
+            <svg class="w-3 h-3 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 mt-6 pt-6 mb-4 border-t border-white/5">
+          <div class="w-8 h-8 rounded-xl bg-blue-950 flex items-center justify-center">
+            <svg class="w-5 h-5" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"></path><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"></path><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path></svg>
+          </div>
+          <div>
+            <p class="text-xs font-bold text-white">Google Contacts</p>
+            <p class="text-[10px] text-green-400">● <span>Connected via OAuth</span></p>
+          </div>
+        </div>
+        <div class="space-y-2">
+          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
+            <img src="https://i.pravatar.cc/80?img=22" alt="" class="w-7 h-7 rounded-full object-cover shrink-0">
+            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Amanda Ferreira</p><p class="text-[10px] text-blue-400">→ <span>Created in Google</span></p></div>
+            <svg class="w-3 h-3 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
+            <img src="https://i.pravatar.cc/80?img=41" alt="" class="w-7 h-7 rounded-full object-cover shrink-0">
+            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200"><span>Group: VIP Clients</span></p><p class="text-[10px] text-blue-400">→ <span>Group synced</span></p></div>
+            <svg class="w-3 h-3 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 2: Fontes de enriquecimento (principais + outras) -->
+    <div id="fontes" class="scroll-mt-24">
+      <div class="text-center mb-10">
+        <div class="inline-flex items-center gap-2 bg-indigo-950/50 border border-indigo-800/40 rounded-full px-3 py-1 text-xs font-semibold text-indigo-300 mb-5"><span>Sources</span></div>
+        <h2 class="text-3xl font-extrabold mb-4"><span>Automatic</span> <span class="gradient-text">enrichment</span></h2>
+        <p class="text-slate-400 leading-relaxed max-w-2xl mx-auto">Connect the networks you use. TrueContact finds each person by phone, email or profile and fills in what is missing, without erasing what you wrote.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#3B9AE822;color:#3B9AE8"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">LinkedIn</h3>
+              <p class="text-xs text-slate-400">The professional profile</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Job title, company and photo always up to date</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Phones, emails and websites from the profile</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>The date you connected</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Alerts for job changes, invitations and birthdays</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#4A93F822;color:#4A93F8"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">Facebook</h3>
+              <p class="text-xs text-slate-400">Your friends</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Photo, city and birthday</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Phone, email and relationships</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>How long you have been friends</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Alerts for job changes and pending requests</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#25D36622;color:#25D366"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">WhatsApp</h3>
+              <p class="text-xs text-slate-400">From the number you already have</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>High-resolution profile photo</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Business accounts: email, address, website and socials</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>New chats become contacts, already named</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Numbers without WhatsApp are flagged</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#F0558F22;color:#F0558F"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"></circle></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">Instagram</h3>
+              <p class="text-xs text-slate-400">Who you follow</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Photo, bio and websites</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>People you follow become contacts</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Or just your Close Friends, if you prefer</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>The name and photo you already have are kept</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10">
+        <h3 class="text-sm font-semibold text-slate-400 text-center mb-5">Other sources</h3>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4">
+          <div><p class="text-xs font-semibold text-slate-300">X</p><p class="text-xs text-slate-500 mt-0.5">Photo, bio and website</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Telegram</p><p class="text-xs text-slate-500 mt-0.5">Name, photo, birthday and handle</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">TikTok</p><p class="text-xs text-slate-500 mt-0.5">Name, photo and bio link</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Goodreads</p><p class="text-xs text-slate-500 mt-0.5">Photo, city and website</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Duolingo</p><p class="text-xs text-slate-500 mt-0.5">Name, profile and join date</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">GitHub</p><p class="text-xs text-slate-500 mt-0.5">Public email, company and links</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Slack</p><p class="text-xs text-slate-500 mt-0.5">Email, phone, title and photo</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Discord</p><p class="text-xs text-slate-500 mt-0.5">Verified accounts and bio links</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Snapchat</p><p class="text-xs text-slate-500 mt-0.5">Public name, photo and bio</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Chess.com</p><p class="text-xs text-slate-500 mt-0.5">City, country and links</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Gravatar and Linktree</p><p class="text-xs text-slate-500 mt-0.5">Networks from the email and links</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">People Data Labs</p><p class="text-xs text-slate-500 mt-0.5">Networks from the phone or email</p></div>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500 text-center mt-10 max-w-2xl mx-auto">Every source is optional, runs at its own pace and can be paused at any time. Nobody gets duplicated.</p>
+    </div>
+
+    <!-- Feature 3: Mensagens automáticas no WhatsApp (aniversários + réguas) -->
+    <div id="reguas" class="scroll-mt-24 grid sm:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-green-950/50 border border-green-800/40 rounded-full px-3 py-1 text-xs font-semibold text-green-300 mb-5">
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+          <span>A CRM that talks</span>
+        </div>
+        <h2 class="text-3xl font-extrabold mb-4">Automatic messages <span class="gradient-text-warm">on WhatsApp</span></h2>
+        <p class="text-slate-400 leading-relaxed mb-6">Never forget a birthday or lose touch with someone again. TrueContact sends birthday wishes on the day and, with communication sequences, starts a series of messages when something happens: a new job, 90 days without a chat, a new contact.</p>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Birthdays from iCloud, LinkedIn and Facebook, at the time you choose</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Other triggers: new job, inactivity, new contact, joining a group, labeled dates</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Text, image, video, audio or document, with name, company and job filled in</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>Sequences with waits between steps, time window, business days and holidays</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>The sequence stops when the person replies; manual approval for sensitive ones</span>
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-300">
+            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></span>
+            <span>History of everything sent, with delivered, read and replied</span>
+          </li>
+        </ul>
+        <p class="text-xs text-slate-500 mt-6">Automatic birthday wishes on the Free plan; sequences on <a href="#planos" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-2">Pro</a>.</p>
+      </div>
+      <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-8 h-8 rounded-xl bg-pink-950 flex items-center justify-center text-sm">🎂</div>
+          <div><p class="text-xs font-bold text-white">Ana's birthday</p><p class="text-[10px] text-slate-400">Today · 9am</p></div>
+        </div>
+        <div class="bg-green-950/30 border border-green-900/30 rounded-xl p-3">
+          <p class="text-[11px] text-slate-300 leading-relaxed">Hi <strong class="text-white">Ana</strong>! 🎂 Today is your special day — wishing you all the happiness and may this new year bring everything you deserve! 🥳</p>
+          <p class="text-[9px] text-green-500 mt-2 flex items-center gap-1"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg> <span>Sent successfully</span></p>
+        </div>
+        <div class="flex items-center justify-between mt-6 pt-6 mb-4 border-t border-white/5">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-xl bg-green-950 flex items-center justify-center"><svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg></div>
+            <div><p class="text-xs font-bold text-white">Sequence: New job</p><p class="text-[10px] text-green-400">● <span>Active · 9am–6pm · business days</span></p></div>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded bg-indigo-950 text-indigo-300">Trigger: LinkedIn</span>
+        </div>
+        <div class="space-y-3">
+          <div class="flex gap-3"><div class="w-6 h-6 rounded-full bg-indigo-600 text-[10px] font-black flex items-center justify-center shrink-0">1</div><div class="flex-1 bg-slate-950/60 border border-white/5 rounded-xl px-3 py-2"><p class="text-[10px] text-slate-500 mb-1">As soon as the job changes</p><p class="text-xs text-slate-200">Congrats on the new role as {cargo} at {empresa}, {primeiro_nome}! 🎉</p></div></div>
+          <div class="flex gap-3"><div class="w-6 h-6 rounded-full bg-slate-700 text-[10px] font-black flex items-center justify-center shrink-0">2</div><div class="flex-1 bg-slate-950/60 border border-white/5 rounded-xl px-3 py-2"><p class="text-[10px] text-slate-500 mb-1">7 days later · only if no reply</p><p class="text-xs text-slate-200">How are the first weeks going? If it makes sense, let's grab a coffee ☕</p></div></div>
+          <div class="grid grid-cols-3 gap-2 pt-1">
+            <div class="bg-slate-950/60 rounded-lg px-2 py-2 text-center"><p class="text-sm font-black text-white">42</p><p class="text-[10px] text-slate-500">sent</p></div>
+            <div class="bg-slate-950/60 rounded-lg px-2 py-2 text-center"><p class="text-sm font-black text-white">39</p><p class="text-[10px] text-slate-500">read</p></div>
+            <div class="bg-slate-950/60 rounded-lg px-2 py-2 text-center"><p class="text-sm font-black text-green-400">17</p><p class="text-[10px] text-slate-500">replied</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 4: Merge, histórico e confiança -->
+    <div id="confianca" class="scroll-mt-24">
+      <div class="text-center mb-10">
+        <div class="inline-flex items-center gap-2 bg-emerald-950/50 border border-emerald-800/40 rounded-full px-3 py-1 text-xs font-semibold text-emerald-300 mb-5">
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg><span>Trust</span>
+        </div>
+        <h2 class="text-3xl font-extrabold mb-4"><span>No duplicates,</span> <span class="gradient-text">nothing gets lost</span></h2>
+        <p class="text-slate-400 leading-relaxed max-w-2xl mx-auto">TrueContact merges repeated contacts, keeps every change so you can go back, and checks that everything reached iCloud and Google.</p>
+      </div>
+      <div class="grid lg:grid-cols-3 gap-5">
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow flex flex-col">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-10 h-10 rounded-xl bg-violet-500/15 text-violet-400 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg></span>
+            <h3 class="text-base font-bold text-white">Smart merge</h3>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed mb-5 lg:min-h-[5.75rem] xl:min-h-[4.5rem]">Finds the same person repeated by name, email, phone or profile and brings everything into one contact.</p>
+          <div class="bg-slate-800/50 rounded-xl p-3 mb-5 flex flex-col justify-center gap-2 lg:min-h-[6.25rem]">
+              <div class="flex items-center gap-2"><div class="flex-1 min-w-0 flex items-center gap-2"><img src="https://i.pravatar.cc/80?img=60" alt="" class="w-7 h-7 rounded-full object-cover shrink-0"><div class="min-w-0"><p class="text-[11px] font-semibold text-slate-200 truncate">Daniel Souza</p><p class="text-[10px] text-slate-500">via LinkedIn</p></div></div><svg class="w-4 h-4 text-violet-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg><div class="flex-1 min-w-0 flex items-center gap-2"><img src="https://i.pravatar.cc/80?img=60" alt="" class="w-7 h-7 rounded-full object-cover shrink-0"><div class="min-w-0"><p class="text-[11px] font-semibold text-slate-200 truncate">Daniel Souza</p><p class="text-[10px] text-slate-500">via iCloud</p></div></div></div>
+              <p class="text-[11px] text-center font-semibold text-violet-300 bg-violet-950/50 border border-violet-800/40 rounded-lg py-1.5">Review and merge</p>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Side-by-side comparison before merging</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Each pair gets a score from 0 to 100</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Automatic merge with rules you turn on and off</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>The data is kept, without mixing the names</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow flex flex-col">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h10a5 5 0 010 10h-3m-7-10l4-4m-4 4l4 4"></path></svg></span>
+            <h3 class="text-base font-bold text-white">Reversible history</h3>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed mb-5 lg:min-h-[5.75rem] xl:min-h-[4.5rem]">Each contact keeps what changed, when and from which source. One click brings back the previous state.</p>
+          <div class="bg-slate-800/50 rounded-xl p-3 mb-5 flex flex-col justify-center gap-2 lg:min-h-[6.25rem]">
+              <div class="flex items-center justify-between gap-2"><p class="text-[11px] font-semibold text-slate-200">LinkedIn · today, 9:12 am</p><span class="text-[10px] text-violet-300 border border-violet-700/60 rounded px-1.5 py-0.5 shrink-0">Revert</span></div>
+              <p class="text-[11px] text-amber-400">± Job title: Analyst → Manager</p>
+              <p class="text-[11px] text-green-400">+ City: Florianópolis</p>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Revert to a previous state</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Undoing a merge brings the merged contacts back</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Trash deletions and restores are recorded</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>WhatsApp messages in the same history</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow flex flex-col">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg></span>
+            <h3 class="text-base font-bold text-white">Verified sync</h3>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed mb-5 lg:min-h-[5.75rem] xl:min-h-[4.5rem]">Every change leaves for iCloud and Google within seconds, and every push is read back and checked.</p>
+          <div class="bg-slate-800/50 rounded-xl p-3 mb-5 flex flex-col justify-center gap-2 lg:min-h-[6.25rem]">
+              <p class="text-[11px] font-semibold text-slate-200">Phone changed in TrueContact</p>
+              <div class="flex items-center justify-between gap-2"><p class="text-[11px] font-semibold text-slate-200">iCloud</p><p class="text-[11px] text-green-400">✓ checked in 4 s</p></div>
+              <div class="flex items-center justify-between gap-2"><p class="text-[11px] font-semibold text-slate-200">Google</p><p class="text-[11px] text-green-400">✓ checked in 4 s</p></div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Whatever fails stays queued and is sent later</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>What a provider rejects is flagged, never lost</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>A social network only adds, never deletes</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg><span>Weekly audit of what iCloud and Google removed</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  <!-- GRID DE FEATURES SECUNDÁRIAS -->
+  <section class="bg-slate-900/30 border-y border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-20">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl font-extrabold mb-3">Everything you need, <span class="gradient-text">in one place</span></h2>
+        <p class="text-slate-400 max-w-lg mx-auto">Every detail of your contacts, organized and accessible.</p>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-blue-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Emails</p>
+          <p class="text-xs text-slate-500">Email cleanup and normalization, with type and direct opening</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-green-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Phone Numbers</p>
+          <p class="text-xs text-slate-500">Normalization, 9th digit support and enrichment via WhatsApp</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-purple-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Addresses</p>
+          <p class="text-xs text-slate-500">City, state, country and postal code in the right field, capital state codes fixed, duplicates absorbed; opens in Maps</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-indigo-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Instant push</p>
+          <p class="text-xs text-slate-500">Every change reaches iCloud and Google in seconds; whatever fails stays queued</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-emerald-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Post-push check</p>
+          <p class="text-xs text-slate-500">The contact is read back after every push; what the provider rejected is flagged, never lost</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-amber-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Loss audit</p>
+          <p class="text-xs text-slate-500">Every week, what iCloud and Google removed and is still missing, with a warning when the other provider still has it</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-sky-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Search by handle</p>
+          <p class="text-xs text-slate-500">Find any contact by a network username, with or without the @</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-pink-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Birthdays</p>
+          <p class="text-xs text-slate-500">Contact birthdays with automatic message sending</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-indigo-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Work</p>
+          <p class="text-xs text-slate-500">Job title and company always updated from LinkedIn</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-cyan-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Social Networks</p>
+          <p class="text-xs text-slate-500">Normalization of LinkedIn, Instagram, Threads, X, GitHub, TikTok, Goodreads, Duolingo, Telegram and more</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-amber-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2a1 1 0 01-.293.707L13 13.414V19a1 1 0 01-.553.894l-4 2A1 1 0 017 21v-7.586L3.293 6.707A1 1 0 013 6V4z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Filters</p>
+          <p class="text-xs text-slate-500">Easy filters to organize and find contacts</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-teal-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Groups</p>
+          <p class="text-xs text-slate-500">Organize by groups — synced with iCloud and Google Contacts</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-rose-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Relationships</p>
+          <p class="text-xs text-slate-500">Relationship map between contacts</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-slate-800 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">100% Private</p>
+          <p class="text-xs text-slate-500">Data only on your computer. No external servers</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-orange-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-orange-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">History</p>
+          <p class="text-xs text-slate-500">Timeline for each contact, with rollback to any previous state</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-violet-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">LinkedIn Radar</p>
+          <p class="text-xs text-slate-500">Monitoring new connections and contact changes</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-indigo-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Guided Setup</p>
+          <p class="text-xs text-slate-500">Step-by-step setup wizard on first launch</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-red-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Bulk Operations</p>
+          <p class="text-xs text-slate-500">Select and delete multiple contacts at once in the sidebar</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-sky-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Data Source</p>
+          <p class="text-xs text-slate-500">Every field shows where it came from: Apple, Google, each social network, WhatsApp, Telegram or manual editing</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-rose-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v6h6M3.51 13a9 9 0 102.13-9.36L3 7m9 1v4l3 2"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Trash</p>
+          <p class="text-xs text-slate-500">Deleted contacts stay recoverable until you empty the trash</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-amber-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Daily Panel</p>
+          <p class="text-xs text-slate-500">Today's birthdays, contacts without a group and LinkedIn invites still pending</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-emerald-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Scheduled Messages</p>
+          <p class="text-xs text-slate-500">Schedule text, image, audio or document to go out at the time you choose</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-teal-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Automatic Cleanup</p>
+          <p class="text-xs text-slate-500">Malformed or repeated phones, emails, dates and addresses fixed on their own</p>
+        </div>
+
+        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
+          <div class="w-9 h-9 bg-indigo-950 rounded-xl flex items-center justify-center mb-3">
+            <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path></svg>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Portuguese and English</p>
+          <p class="text-xs text-slate-500">Full interface in PT-BR and EN, with a time zone you define</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACIDADE -->
+  <!-- PLANOS -->
+  <section id="planos" class="max-w-6xl mx-auto px-6 py-20 scroll-mt-20">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-extrabold mb-3">Free up to 500 contacts. <span class="gradient-text">Pro</span> when you need more.</h2>
+      <p class="text-slate-400 max-w-xl mx-auto">No account, no sign-up. Both plans run 100% on your computer: the subscription only confirms the payment and never sees your contacts.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      <div class="bg-slate-900/60 border border-white/5 rounded-3xl p-8 card-glow flex flex-col">
+        <p class="text-sm font-bold uppercase tracking-wide text-slate-400">Free</p>
+        <p class="text-4xl font-black mt-2 mb-1"><span class="preco-gratis">US$ 0</span></p>
+        <p class="text-sm text-slate-500 mb-6">forever, up to 500 named contacts</p>
+        <ul class="space-y-2.5 text-sm text-slate-300 flex-1">
+          <li class="flex gap-2"><span class="text-green-400">✓</span><span>Two-way iCloud + Google sync</span></li>
+          <li class="flex gap-2"><span class="text-green-400">✓</span><span>Enrichment from LinkedIn, Facebook, Instagram, X and 10 more sources</span></li>
+          <li class="flex gap-2"><span class="text-green-400">✓</span><span>Automatic birthday message on WhatsApp</span></li>
+          <li class="flex gap-2"><span class="text-green-400">✓</span><span>Smart merge, history and rollback</span></li>
+          <li class="flex gap-2"><span class="text-green-400">✓</span><span>14-day Pro trial, no card</span></li>
+        </ul>
+        <a href="#download" class="mt-8 block text-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold px-6 py-3 rounded-xl text-sm transition-colors">Download free</a>
+      </div>
+      <div class="relative bg-gradient-to-br from-indigo-950/70 to-slate-900/60 border border-indigo-700/40 rounded-3xl p-8 card-glow flex flex-col">
+        <span class="absolute -top-3 right-6 text-[10px] font-black uppercase tracking-widest bg-indigo-600 text-white px-3 py-1 rounded-full">Recommended</span>
+        <p class="text-sm font-bold uppercase tracking-wide text-indigo-300">Pro</p>
+        <div class="flex items-end gap-2 mt-2 mb-1">
+          <p class="text-4xl font-black"><span class="preco-mensal">US$ 9,90</span></p>
+          <p class="text-sm text-slate-400 mb-1.5">/ month</p>
+        </div>
+        <p class="text-sm text-slate-400 mb-6">or <strong class="text-white preco-anual">US$ 79</strong> per year (2 months free)</p>
+        <ul class="space-y-2.5 text-sm text-slate-200 flex-1">
+          <li class="flex gap-2"><span class="text-indigo-300">✓</span><span><strong>Everything in Free</strong>, no contact limit</span></li>
+          <li class="flex gap-2"><span class="text-indigo-300">✓</span><span>Multi-step communication sequences on WhatsApp</span></li>
+          <li class="flex gap-2"><span class="text-indigo-300">✓</span><span>Triggers: new job, reconnection, inactivity, new contact, dates</span></li>
+          <li class="flex gap-2"><span class="text-indigo-300">✓</span><span>Media in messages, delivery report and automatic resend</span></li>
+          <li class="flex gap-2"><span class="text-indigo-300">✓</span><span>All your devices with the same key</span></li>
+        </ul>
+        <div class="mt-8 space-y-2">
+          <div class="grid grid-cols-2 gap-2">
+            <button onclick="assinar('mensal')" class="assinar-btn bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-4 py-3 rounded-xl text-sm transition-colors">Subscribe monthly</button>
+            <button onclick="assinar('anual')" class="assinar-btn bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold px-4 py-3 rounded-xl text-sm transition-colors">Subscribe yearly</button>
+          </div>
+          <input id="codigo-parceiro" class="w-full bg-slate-950/60 border border-white/10 rounded-xl px-3 py-2 text-sm text-white placeholder-slate-600 outline-none focus:border-indigo-500 uppercase" placeholder="Partner code (optional)">
+          <p id="assinar-erro" class="hidden text-xs text-amber-300"></p>
+          <p class="text-[11px] text-slate-500 leading-relaxed">Secure payment via Stripe, in R$, US$ or €. Cancel anytime from the app. Full refund within 7 days. WhatsApp runs through unofficial automation: use it in moderation; WhatsApp bans are not refunded.</p>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-sm text-slate-500 mt-8">Recommending TrueContact? Check the <a href="/en/parceiros.html" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-2">partner program</a>: 30% of every payment in the first year.</p>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-6 py-20 text-center">
+    <div class="bg-gradient-to-br from-slate-900 to-slate-900/40 border border-white/5 rounded-3xl p-10 card-glow">
+      <div class="w-14 h-14 bg-green-950/60 border border-green-800/30 rounded-2xl flex items-center justify-center mx-auto mb-6">
+        <svg class="w-7 h-7 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-extrabold mb-3">Your data belongs to you</h2>
+      <p class="text-slate-400 max-w-md mx-auto leading-relaxed">Everything stays only on your computer. We never see your contacts, photos or messages. And you choose which accounts to connect.</p>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD CTA FINAL -->
+  <section class="relative overflow-hidden border-t border-white/5">
+    <div class="orb w-96 h-96 bg-indigo-700 top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="relative max-w-3xl mx-auto px-6 py-20 text-center">
+      <h2 class="text-4xl font-black mb-4">Ready to get started?</h2>
+      <p class="text-slate-400 mb-2 max-w-md mx-auto">No account. Free up to 500 contacts. Your data stays with you.</p>
+      <p class="text-slate-500 text-sm mb-8 max-w-md mx-auto">Need more? <a href="#planos" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-2 transition-colors">Pro</a> is US$ 9.90 a month, with a 14-day trial in the app. Questions? <a href="mailto:contact@truecontacts.app" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-2 transition-colors">Talk to us</a>.</p>
+      <div class="flex flex-col items-center gap-2">
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a id="btn-mac-arm-2" href="#" class="btn-pulse flex items-center justify-center gap-3 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-8 py-4 rounded-2xl transition-all duration-200 text-sm shadow-xl shadow-indigo-900/50">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"></path></svg>
+            Mac
+          </a>
+          <a id="btn-win-2" href="#" class="flex items-center justify-center gap-3 bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-slate-600 text-white font-semibold px-8 py-4 rounded-2xl transition-all duration-200 text-sm">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M3 12V6.75l6-1.32v6.57H3zm17 0v6.93l-10 1.38V12h10zm0-8.93V12H10V3.07l10-1.4zM3 6.75V12H9V5.43L3 6.75z"></path></svg>
+            Windows 10/11 x64
+          </a>
+        </div>
+        <p class="text-xs text-slate-500">macOS with Apple Silicon (M1 or later) · Windows 10/11</p>
+      </div>
+      <!-- Aviso quarentena macOS -->
+      <div class="mt-6 flex items-start gap-3 bg-amber-950/40 border border-amber-700/50 rounded-xl px-4 py-3 text-left max-w-xl mx-auto">
+        <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 21h22L12 2zm0 3.5L20.5 19h-17L12 5.5zM11 10v4h2v-4h-2zm0 6v2h2v-2h-2z"></path></svg>
+        <div>
+          <p class="text-amber-300 font-semibold text-sm">macOS: after installing, run in Terminal:</p>
+          <code class="block mt-1 text-amber-200 text-xs bg-black/30 px-3 py-1.5 rounded-lg font-mono select-all">xattr -d com.apple.quarantine /Applications/TrueContact.app</code>
+          <p class="text-amber-600 text-xs mt-1">The app is not yet Apple-signed — this step is required only once.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 py-8 text-center text-sm text-slate-600">
+    <p>
+      © <span id="ano"></span> TrueContact ·
+      <a href="/en/help/" class="hover:text-slate-400 transition-colors">Help</a>
+      ·
+      <a href="/en/privacy/" class="hover:text-slate-400 transition-colors">Privacy</a>
+      ·
+      <a href="/en/terms/" class="hover:text-slate-400 transition-colors">Terms</a>
+      ·
+      <a href="/en/parceiros.html" class="hover:text-slate-400 transition-colors">Partners</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    const BASE = 'https://github.com/osnipassos/truecontact-releases/releases/latest/download';
+    const setHref = (ids, url) => ids.forEach(id => { const el = document.getElementById(id); if (el) el.href = url; });
+
+    setHref(['btn-mac-arm', 'btn-mac-arm-2'], `${BASE}/TrueContact_aarch64.dmg`);
+    setHref(['btn-win', 'btn-win-2'], `${BASE}/TrueContact_x64-setup.exe`);
+
+    // Versão dinâmica
+    fetch('https://api.github.com/repos/osnipassos/truecontact-releases/releases/latest')
+      .then(r => r.json())
+      .then(d => {
+        if (!d.tag_name) return;
+        document.querySelectorAll('#dl-version-arm, #dl-version-win').forEach(el => { el.textContent = d.tag_name; });
+      })
+      .catch(() => {});
+  </script>
+
+  <script>
+    // Planos: preço na moeda do visitante e pagamento pelo servidor de licenças (Stripe Checkout).
+    (function() {
+      const PRECOS = { brl: { mensal: 'R$ 49,90', anual: 'R$ 399' }, usd: { mensal: 'US$ 9,90', anual: 'US$ 79' }, eur: { mensal: '€ 8,90', anual: '€ 75' } };
+      const EUR = ['AT','BE','DE','ES','FI','FR','IE','IT','NL','PT','GR','LU','SK','SI','EE','LV','LT','CY','MT','HR'];
+      const regiao = (navigator.language.split('-')[1] || '').toUpperCase();
+      const moeda = navigator.language.startsWith('pt-BR') || navigator.language === 'pt' ? 'brl' : EUR.includes(regiao) ? 'eur' : 'usd';
+      window.aplicarPrecos = function(lang) {
+        const p = PRECOS[moeda];
+        document.querySelectorAll('.preco-mensal').forEach(el => { el.textContent = lang === 'en' ? p.mensal.replace(',', '.') : p.mensal; });
+        document.querySelectorAll('.preco-anual').forEach(el => { el.textContent = p.anual; });
+        document.querySelectorAll('.preco-gratis').forEach(el => { el.textContent = moeda === 'brl' ? 'R$ 0' : moeda === 'eur' ? '€ 0' : 'US$ 0'; });
+      };
+      const api = new URLSearchParams(location.search).get('api') === 'dev' ? 'https://api-dev.truecontacts.app' : 'https://api.truecontacts.app';
+      window.assinar = async function(periodo) {
+        const botoes = document.querySelectorAll('.assinar-btn'); botoes.forEach(b => { b.disabled = true; b.classList.add('opacity-60'); });
+        const erro = document.getElementById('assinar-erro'); erro.classList.add('hidden');
+        try {
+          const codigo = (document.getElementById('codigo-parceiro').value || '').trim().toUpperCase();
+          const r = await fetch(`${api}/checkout`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ periodo, moeda, codigo: codigo || undefined, origem: 'site' }) });
+          const d = await r.json();
+          if (d.url) { location.href = d.url; return; }
+          const en = document.documentElement.lang === 'en';
+          erro.textContent = d.erro === 'ERR_CODIGO_INVALIDO' ? (en ? 'Partner code invalid or expired.' : 'Código de parceiro inválido ou expirado.') : (en ? 'Could not open the payment page. Try again or subscribe from the app (Settings → Plan).' : 'Não foi possível abrir o pagamento. Tente de novo ou assine pelo app (Configurações → Plano).');
+          erro.classList.remove('hidden');
+        } catch {
+          erro.textContent = document.documentElement.lang === 'en' ? 'No connection to the license server.' : 'Sem conexão com o servidor de licenças.';
+          erro.classList.remove('hidden');
+        } finally { botoes.forEach(b => { b.disabled = false; b.classList.remove('opacity-60'); }); }
+      };
+    })();
+  </script>
+  <script src="/assets/lang.js"></script>
+</body></html>

@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help and FAQ — TrueContact</title>
+  <meta name="description" content="TrueContact manual: getting started, iCloud and Google, LinkedIn, WhatsApp, other sources, automatic messages, merge, history, plans and security.">
+  <link rel="canonical" href="https://truecontacts.app/en/help/">
+  <link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/help/">
+  <link rel="alternate" hreflang="en" href="https://truecontacts.app/en/help/">
+  <link rel="alternate" hreflang="x-default" href="https://truecontacts.app/help/">
+  <meta name="theme-color" content="#020617">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TrueContact">
+  <meta property="og:url" content="https://truecontacts.app/en/help/">
+  <meta property="og:title" content="Help and FAQ — TrueContact">
+  <meta property="og:description" content="TrueContact manual: getting started, iCloud and Google, LinkedIn, WhatsApp, other sources, automatic messages, merge, history, plans and security.">
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TrueContact: the personal CRM that works while you rest">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Help and FAQ — TrueContact">
+  <meta name="twitter:description" content="TrueContact manual: getting started, iCloud and Google, LinkedIn, WhatsApp, other sources, automatic messages, merge, history, plans and security.">
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-text {
+      background: linear-gradient(135deg, #6366f1, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    details summary { cursor: pointer; list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] summary .chevron { transform: rotate(180deg); }
+    details[open] .answer { animation: fadeIn 0.18s ease; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .toc-link { transition: color 0.15s; }
+    .toc-link:hover { color: #a5b4fc; }
+    code { background: rgba(99,102,241,0.12); color: #a5b4fc; padding: 1px 6px; border-radius: 4px; font-size: 0.82em; font-family: 'JetBrains Mono', 'Fira Code', monospace; }
+    .callout { background: rgba(99,102,241,0.08); border-left: 3px solid #6366f1; padding: 12px 16px; border-radius: 0 8px 8px 0; }
+    .callout-warn { background: rgba(245,158,11,0.08); border-left: 3px solid #f59e0b; }
+    #lang-toggle { display: flex; align-items: center; gap: 4px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 4px 10px; cursor: pointer; transition: background 0.2s; }
+    #lang-toggle:hover { background: rgba(255,255,255,0.1); }
+    .len { }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-63CENRKB94"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-63CENRKB94');
+  </script>
+</head>
+<body class="bg-slate-950 text-white antialiased">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="https://osnipassos.github.io/truecontact-releases/" class="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
+        <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-900/50">
+          <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"></path>
+          </svg>
+        </div>
+        <span class="font-bold text-base tracking-tight">TrueContact</span>
+      </a>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
+          <span id="lang-flag">🇺🇸</span>
+          <span id="lang-label" class="text-xs font-bold text-slate-300">EN</span>
+        </button>
+        <a href="." class="text-sm font-medium text-white transition-colors">Help</a>
+        <a href="https://osnipassos.github.io/truecontact-releases/#download" class="text-sm font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1.5 rounded-lg transition-colors">
+          Download ↓
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="pt-32 pb-12 text-center px-6">
+    <div class="inline-flex items-center gap-2 bg-indigo-950/60 border border-indigo-800/50 rounded-full px-4 py-1.5 text-xs font-medium text-indigo-300 mb-8">
+      <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
+      <span>User Manual</span>
+    </div>
+    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">
+      <span class="gradient-text">Help &amp; FAQ</span>
+    </h1>
+    <p class="text-slate-400 text-base max-w-xl mx-auto leading-relaxed">Pick a theme or scroll down: the main questions come first, then the details.</p>
+  </section>
+
+  <!-- ÍNDICE POR TEMA -->
+  <nav class="max-w-4xl mx-auto px-6 pb-16" aria-label="Temas">
+    <div class="grid sm:grid-cols-2 gap-3 mb-3">
+      <a href="#sincronizacao" class="flex items-start gap-4 bg-slate-900/60 border border-white/5 hover:border-white/15 rounded-2xl p-5 transition-colors">
+        <span class="w-10 h-10 bg-blue-950 rounded-xl flex items-center justify-center shrink-0"><svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg></span>
+        <span class="block"><span class="block text-sm font-bold text-white mb-1">iCloud and Google</span><span class="block text-xs text-slate-500 leading-relaxed">How to connect both address books and what happens when a contact changes.</span></span>
+      </a>
+      <a href="#fontes" class="flex items-start gap-4 bg-slate-900/60 border border-white/5 hover:border-white/15 rounded-2xl p-5 transition-colors">
+        <span class="w-10 h-10 bg-indigo-950 rounded-xl flex items-center justify-center shrink-0"><svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg></span>
+        <span class="block"><span class="block text-sm font-bold text-white mb-1">Automatic enrichment</span><span class="block text-xs text-slate-500 leading-relaxed">LinkedIn, Facebook, WhatsApp and Instagram complete your contacts. The other sources add details.</span></span>
+      </a>
+      <a href="#mensagens" class="flex items-start gap-4 bg-slate-900/60 border border-white/5 hover:border-white/15 rounded-2xl p-5 transition-colors">
+        <span class="w-10 h-10 bg-green-950 rounded-xl flex items-center justify-center shrink-0"><svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg></span>
+        <span class="block"><span class="block text-sm font-bold text-white mb-1">Automatic messages</span><span class="block text-xs text-slate-500 leading-relaxed">Connect WhatsApp, write the birthday wishes and create communication sequences.</span></span>
+      </a>
+      <a href="#confianca" class="flex items-start gap-4 bg-slate-900/60 border border-white/5 hover:border-white/15 rounded-2xl p-5 transition-colors">
+        <span class="w-10 h-10 bg-emerald-950 rounded-xl flex items-center justify-center shrink-0"><svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></span>
+        <span class="block"><span class="block text-sm font-bold text-white mb-1">Merge, history and undo</span><span class="block text-xs text-slate-500 leading-relaxed">Merge duplicates without fear: everything is recorded and can be reverted.</span></span>
+      </a>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <a href="#comecar" class="flex items-center justify-center gap-2 border border-white/5 hover:border-white/15 rounded-xl px-3 py-3 text-xs text-slate-400 hover:text-slate-200 transition-colors"><span>First steps</span></a>
+      <a href="#planos" class="flex items-center justify-center gap-2 border border-white/5 hover:border-white/15 rounded-xl px-3 py-3 text-xs text-slate-400 hover:text-slate-200 transition-colors"><span>Plans and license</span></a>
+      <a href="#privacidade" class="flex items-center justify-center gap-2 border border-white/5 hover:border-white/15 rounded-xl px-3 py-3 text-xs text-slate-400 hover:text-slate-200 transition-colors"><span>Security and updates</span></a>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="max-w-4xl mx-auto px-6 pb-24 space-y-20">
+
+    <!-- ── COMEÇAR ── -->
+    <section id="comecar" class="scroll-mt-24">
+      <span id="primeiros-passos" class="block scroll-mt-24"></span>
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 bg-violet-950/50 border border-violet-800/40 rounded-full px-3 py-1 text-xs font-semibold text-violet-300 mb-4"><span>Getting started</span></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3"><span>First</span> <span class="gradient-text">steps</span></h2>
+        <p class="text-slate-400 text-sm max-w-2xl mx-auto leading-relaxed">Install it, connect your accounts and get to know the panel.</p>
+      </div>
+      <div class="space-y-2">
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What is TrueContact?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p><strong class="text-slate-200">TrueContact</strong> is an automatic personal CRM for Mac and Windows. It connects to iCloud, Google Contacts, LinkedIn and WhatsApp to <strong class="text-slate-200">sync, enrich and organize</strong> your contacts — and automatically sends birthday messages in the background.</p>
+              <p>Unlike cloud solutions (HubSpot, Salesforce, etc.), TrueContact runs <strong class="text-slate-200">100% on your computer</strong>. No account and no server storing your data; the Pro plan is optional and only confirms the payment.</p>
+              <p class="text-slate-500 text-xs font-medium">Who it's for:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li>Networking professionals who want to keep contacts always up to date</li>
+                <li>iPhone/Mac users who want to get the most out of iCloud Contacts</li>
+                <li>Gmail users who want to keep Google Contacts in sync with iCloud</li>
+                <li>Anyone who wants to send automatic birthday greetings without seeming like a bot</li>
+                <li>Anyone who values total privacy of their contact data</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>System requirements and installation</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-4">
+              <div class="grid grid-cols-2 gap-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5">
+                  <p class="text-xs font-bold text-slate-300 mb-1">macOS</p>
+                  <p class="text-xs text-slate-500">Ventura 13 or higher</p>
+                </div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5">
+                  <p class="text-xs font-bold text-slate-300 mb-1">Windows</p>
+                  <p class="text-xs text-slate-500">Windows 10 (64-bit) or higher</p>
+                </div>
+              </div>
+              <div>
+                <p class="font-medium text-slate-300 mb-2">Installation steps:</p>
+                <ol class="space-y-2 list-decimal list-inside">
+                  <li>Go to the <a href="https://osnipassos.github.io/truecontact-releases/#download" class="text-indigo-400 hover:text-indigo-300">download page</a> and download the file for your system</li>
+                  <li><strong class="text-slate-200">macOS:</strong> Open the <code>.dmg</code> and drag TrueContact to Applications</li>
+                  <li><strong class="text-slate-200">Windows:</strong> Run the <code>.exe</code> installer and follow the steps</li>
+                  <li>On first launch, the <strong class="text-slate-200">Setup Wizard</strong> guides you through all integrations</li>
+                </ol>
+              </div>
+              <div class="callout text-xs text-slate-400">
+                <strong class="text-amber-400">macOS:</strong> If you see the "unknown developer" warning, go to <strong class="text-slate-300">System Settings → Privacy &amp; Security</strong> and click "Open Anyway". TrueContact is distributed from its website, outside the App Store.
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What is the recommended setup sequence?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4">
+              <p class="text-xs text-indigo-300 font-medium mb-2">On first launch, the Setup Wizard automatically guides you through all these steps:</p>
+              <ol class="space-y-3">
+                <li class="flex gap-3"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[10px] font-black text-indigo-400 shrink-0 mt-0.5">1</span><span><strong class="text-slate-200">Configure iCloud</strong> — enter your Apple ID and App-Specific Password to import your contacts</span></li>
+                <li class="flex gap-3"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[10px] font-black text-indigo-400 shrink-0 mt-0.5">2</span><span><strong class="text-slate-200">Connect Google Contacts</strong> — authorize via OAuth for two-way sync with Google</span></li>
+                <li class="flex gap-3"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[10px] font-black text-indigo-400 shrink-0 mt-0.5">3</span><span><strong class="text-slate-200">Connect WhatsApp</strong> — scan the QR Code in Settings to enable message sending</span></li>
+                <li class="flex gap-3"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[10px] font-black text-indigo-400 shrink-0 mt-0.5">4</span><span><strong class="text-slate-200">Create birthday templates</strong> — define the automatic messages the system will send</span></li>
+                <li class="flex gap-3"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[10px] font-black text-indigo-400 shrink-0 mt-0.5">5</span><span><strong class="text-slate-200">Let it run</strong> — TrueContact does the rest in the background</span></li>
+              </ol>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>The home panel: birthdays, no group and invites</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>When no contact is selected, TrueContact shows the daily panel with three cards:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Today's Birthdays</strong> — who is celebrating today, with the greeting button right on the card</li>
+                <li><strong class="text-slate-300">No Group</strong> — contacts not yet classified; the <em>Group</em> button assigns a group right there, with recently used ones at the top of the list</li>
+                <li><strong class="text-slate-300">Pending Invite</strong> — contacts with a LinkedIn profile but no connection date, meaning invites that were probably never accepted</li>
+              </ul>
+              <p><strong class="text-slate-300">No Group card:</strong> it opens on <strong class="text-slate-300">Others</strong>, hiding the contacts created from the TikTok, Duolingo and Goodreads lists. The origin filter shows each network with its count, Telegram included. Each row carries the chip of the network the contact came from, the group button and a delete button; assigning a group removes the contact from the list immediately. On mobile, birthdays, no-group contacts and LinkedIn invitations sit in a strip at the top of the list, each opening its card full screen.</p>
+            
+            </div>
+          </div>
+        </details>
+
+      </div>
+      <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">More questions</h3>
+      <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>What do the header badges mean?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>The colored badges in the header show contacts waiting to be processed:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">LinkedIn</strong> — contacts in the LinkedIn enrichment queue</li>
+                <li><strong class="text-slate-300">Facebook</strong> — contacts in the Facebook enrichment queue</li>
+                <li><strong class="text-slate-300">WhatsApp</strong> — numbers awaiting verification</li>
+                <li><strong class="text-slate-300">Google</strong> — contacts awaiting sync with Google Contacts</li>
+                <li><strong class="text-slate-300">Apple</strong> — contacts awaiting sync with iCloud</li>
+              </ul>
+              <p>While there are queued items the icon pulses. A <strong class="text-slate-200">disconnected</strong> source shows a ⚠️ next to its logo — its queue keeps accumulating and is processed once you reconnect. Clicking any badge opens Settings right on that source’s tab.</p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ── SINCRONIZAÇÃO ── -->
+    <section id="sincronizacao" class="scroll-mt-24">
+      <span id="google" class="block scroll-mt-24"></span>
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 bg-blue-950/50 border border-blue-800/40 rounded-full px-3 py-1 text-xs font-semibold text-blue-300 mb-4"><span>Sync</span></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3"><span>iCloud and Google</span> <span class="gradient-text">in real time</span></h2>
+        <p class="text-slate-400 text-sm max-w-2xl mx-auto leading-relaxed">How to connect both address books and what happens when a contact changes.</p>
+      </div>
+      <div class="space-y-2">
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What is the iCloud App-Specific Password?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>TrueContact uses an <strong class="text-slate-200">App-Specific Password</strong> to access iCloud Contacts — <strong class="text-red-400">never</strong> your main Apple ID password. It's a one-time password generated by Apple specifically for this app.</p>
+              <p>Benefits:</p>
+              <ul class="space-y-1 list-disc list-inside text-xs text-slate-500">
+                <li>If compromised, you can revoke it without changing your Apple ID</li>
+                <li>Gives access only to CardDAV (Contacts), not the rest of iCloud</li>
+                <li>Apple allows individual revocation per app</li>
+              </ul>
+              <p>To generate, go to <a href="https://appleid.apple.com" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300">appleid.apple.com</a> → <strong class="text-slate-300">Sign In and Security → App-Specific Passwords</strong>.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Step by step: OAuth authorization</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <ol class="space-y-2 list-decimal list-inside text-xs">
+                <li>Open the <strong class="text-slate-200">Setup Wizard</strong> (on first launch) or go to <strong class="text-slate-200">Settings → Google Contacts</strong></li>
+                <li>Click <strong class="text-slate-200">"Connect Google Contacts"</strong></li>
+                <li>A Google authentication window will open in your browser</li>
+                <li>Log in with your Google account and grant the requested permissions</li>
+                <li>TrueContact will receive the token automatically and start the initial sync</li>
+              </ol>
+              <div class="callout text-xs text-slate-400">TrueContact uses <strong class="text-slate-200">OAuth 2.0</strong> — you never enter your Google password in the app. The token is stored locally and can be revoked at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300">myaccount.google.com/permissions</a>.</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How long does a change take to reach iCloud and Google?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Seconds. Since 1.0.256, <strong class="text-slate-300">every change leaves for the providers as soon as it enters TrueContact</strong>: a panel edit, a LinkedIn read, data from WhatsApp, a merge, a rollback. The app batches changes for 1.5 seconds and sends one contact at a time, to every provider it belongs to. Measured: a URL added reached iCloud and Google in 4 seconds. Before, a change waited for the 5-minute radar or the end of the cycle, up to 25 minutes.</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Nothing goes back to its origin:</strong> a change read from Google only goes to iCloud, and vice versa.</li>
+                <li><strong class="text-slate-300">If it fails, it stays in the queue:</strong> whatever cannot leave right away is retried by the radar, as always.</li>
+              </ul>
+              <p>Option under <strong class="text-slate-300">Settings → Scheduling → Push changes right away</strong>, on by default.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How does TrueContact combine data from iCloud, LinkedIn, Facebook, Instagram, X and WhatsApp?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>TrueContact works as a <strong class="text-slate-200">central Hub</strong>: the local database is the source of truth, and bidirectional providers (iCloud, Google Contacts) read and write contacts, while LinkedIn, Facebook, Instagram, X and WhatsApp only enrich.</p>
+              <ol class="space-y-2">
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-blue-950 rounded-full flex items-center justify-center text-[9px] font-black text-blue-400 shrink-0 mt-0.5">1</span><span><strong class="text-slate-200">Pull from iCloud</strong> — reads all contacts and groups via CardDAV, preserving ETags to detect changes</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-blue-950 rounded-full flex items-center justify-center text-[9px] font-black text-blue-400 shrink-0 mt-0.5">2</span><span><strong class="text-slate-200">Pull from Google</strong> — reads changes since last sync via SyncToken, bidirectional</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-blue-950 rounded-full flex items-center justify-center text-[9px] font-black text-blue-400 shrink-0 mt-0.5">3</span><span><strong class="text-slate-200">LinkedIn enrichment</strong> — automatically imports job title, company, photo and social networks</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-blue-950 rounded-full flex items-center justify-center text-[9px] font-black text-blue-400 shrink-0 mt-0.5">4</span><span><strong class="text-slate-200">Facebook enrichment</strong> — imports photo, city, websites and whatever is public on "About", plus the friendship date</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-blue-950 rounded-full flex items-center justify-center text-[9px] font-black text-blue-400 shrink-0 mt-0.5">5</span><span><strong class="text-slate-200">Instagram &amp; X enrichment</strong> — imports name, photo, bio and website from profiles; Instagram can also create contacts from who you follow or your Close Friends</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-blue-950 rounded-full flex items-center justify-center text-[9px] font-black text-blue-400 shrink-0 mt-0.5">6</span><span><strong class="text-slate-200">WhatsApp enrichment</strong> — imports the high-resolution profile photo and, on business accounts, email, address, website and Facebook and Instagram profiles</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-blue-950 rounded-full flex items-center justify-center text-[9px] font-black text-blue-400 shrink-0 mt-0.5">7</span><span><strong class="text-slate-200">Push to iCloud and Google</strong> — writes changes back to both, available on all devices</span></li>
+              </ol>
+              <div class="callout text-xs text-slate-400"><strong class="text-indigo-300">Key rule:</strong> TrueContact <strong class="text-slate-200">never deletes manual data</strong>. If you add a note or email to a contact on iPhone, that information is preserved even if LinkedIn returns an empty field.</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Can a source delete my data just because it did not bring it?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>No. After a full audit of the history in October 2026, the removal rules are:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Only a full read from the provider itself removes anything</strong>, and only what that provider had shown in a previous real read.</li>
+                <li><strong class="text-slate-300">A social network read never empties a field.</strong> A read interrupted by slowness is left out of the package instead of entering as an empty list.</li>
+                <li><strong class="text-slate-300">Company, title, birthday, notes, nickname and photo</strong> are only cleared by a provider that had already shown them. The first read of a newly connected provider deletes nothing.</li>
+                <li><strong class="text-slate-300">Groups follow the same rule</strong> on Google and iCloud: only someone the provider had already listed can leave a group. If the iPhone rewrites a group with fewer members, the ones it did not return stay and the group is re-sent.</li>
+                <li><strong class="text-slate-300">A version conflict on iCloud</strong> defers the push and reads the device first, instead of overwriting your edit.</li>
+              </ul>
+              <p>Everything a read removes shows in the contact's history, in red, with its origin.</p>
+              <p>Every Sunday at 04:10 TrueContact scans the last 7 days of history and lists what iCloud or Google removed that is <strong class="text-slate-300">still missing</strong> from the contact, flagging as suspicious any item the other provider still has. Each suspicious item shows up in the panel log.</p>
+            
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How do groups stay identical on iPhone, Google and TrueContact?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>A group is one thing, with a label on Google and a group on iCloud. What changed in October 2026:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">A new group on the iPhone becomes a new label on Google.</strong> TrueContact no longer guesses whether it is an old group renamed, which could rename the wrong label. Real renames are still recognized.</li>
+                <li><strong class="text-slate-300">Only someone the provider had already listed</strong> in a previous read can leave a group. Newly added members the iPhone has not returned yet stay, and the group is re-sent. Right after 1.0.257, the first removal made on the iPhone in each group is undone once; from the second read on, it holds.</li>
+                <li>An iCloud group TrueContact does not know is imported with the members on the device, instead of being ignored.</li>
+                <li>On the contact page, <strong class="text-slate-300">+ Group</strong> offers "Create group and add" when the name does not exist. The group is born with its iCloud card and Google label.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+      </div>
+      <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">More questions</h3>
+      <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>What happens on first connection?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>When you connect Google Contacts for the first time:</p>
+              <ol class="space-y-2 text-xs">
+                <li class="flex gap-3"><span class="text-blue-400 font-bold shrink-0">1.</span> TrueContact reads all existing contacts in Google</li>
+                <li class="flex gap-3"><span class="text-blue-400 font-bold shrink-0">2.</span> All local contacts not yet in Google are <strong class="text-slate-200">queued for creation</strong> (automatic full propagation)</li>
+                <li class="flex gap-3"><span class="text-blue-400 font-bold shrink-0">3.</span> Sync occurs gradually to respect Google API rate limits</li>
+                <li class="flex gap-3"><span class="text-blue-400 font-bold shrink-0">4.</span> A <strong class="text-slate-200">blue Google badge</strong> in the header indicates how many contacts are still being processed</li>
+              </ol>
+              <div class="callout text-xs text-slate-400"><strong class="text-indigo-300">Groups:</strong> Contact groups are also synced. A group created in iCloud automatically appears in Google Contacts, and vice versa.</div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Does TrueContact check that iCloud and Google accepted what was sent?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Yes, since 1.0.255. Right after each push, TrueContact <strong class="text-slate-300">reads the contact back</strong> from the provider and compares it with what it sent. Whatever came back missing is treated as a <strong class="text-slate-300">provider rejection</strong>, not as a deletion by you: the item stays in TrueContact and in the other providers, and no future read from that provider removes it. Real example: an address with the city spelled "maceioal" was rejected by Google and remained in TrueContact and in iCloud.</p>
+              <p>The stored snapshot of each contact at each provider is now always the <strong class="text-slate-300">real one</strong>, read from the provider. That is what decides, on later reads, what was a deletion made by you.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>I changed a contact — why did all its sources get updated?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>When TrueContact detects a <strong class="text-slate-200">real change</strong> on a contact — an edit on the iPhone/iCloud, in Google Contacts, in the panel itself, or new data brought in by one of the networks — it schedules an update of <strong class="text-slate-200">every other source linked</strong> to that contact: social profiles join the enrichment queue and phone numbers go back for WhatsApp verification.</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Only real changes count</strong> — the echo of our own sync is recognized and triggers nothing</li>
+                <li><strong class="text-slate-300">At most once a day</strong> — a source already verified today is not re-queued</li>
+                <li><strong class="text-slate-300">Low priority</strong> — requests you make in the panel always go first</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>What is the "duplicate records in Google" notice in Settings?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>It lists the Google Contacts records that share a phone or e-mail with one of your contacts already linked to <strong class="text-slate-200">another</strong> Google record, under a different name. TrueContact leaves them alone on purpose: applying the second record would remove from the contact whatever it lacks, and deleting it in Google could remove a real person. Click "Open in Google Contacts", compare the two and merge or delete the repeated one there; the notice disappears on the next read. While they exist, the Google count stays slightly above the local one, which is expected.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>My addresses were corrected on their own. What happened?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>In 1.0.258 TrueContact gained new address normalization rules, drawn from analyzing 8,000 addresses in a real database, and applied them once across the whole base. Every changed contact got a <strong class="text-slate-300">Sanitization → Automatic normalization</strong> entry in its history with the before and after.</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li>A country in the city field ("Brasil") moves to country; a state name in the city field ("Paraná") becomes the state code. São Paulo and Rio de Janeiro stay: they are cities too.</li>
+                <li>A capital with the wrong state ("Curitiba, SP", "Porto Alegre, PR") gets the right one.</li>
+                <li>State or city with leftovers ("Sp | Brazil", "Sp.", "Capital", "Curitiba e Região", a website) are cleaned; "Alphaville-sp" becomes city and state.</li>
+                <li>A locality in the street field with the state in the city field ("Jundiaí | São Paulo") becomes Jundiaí/SP; a street that only repeats the city is emptied.</li>
+                <li>A 7-digit São Paulo postal code gets its lost leading zero; "Complemento: …" inside the street moves to the complement field.</li>
+                <li>Empty rows disappear and an address contained in another ("SP, Brasil" next to "Osasco, SP, Brasil") is absorbed by the fuller one.</li>
+              </ul>
+              <p>What does <strong class="text-slate-300">not</strong> change, on purpose: two streets in the same city (home and work), two different cities, foreign states and real contradictions, such as "Itália" in the city with "Brasil" in the country. The same rules apply to every address that comes in from now on.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How does phone number normalization work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>The same number can be stored in completely different formats in iCloud and WhatsApp. TrueContact normalizes them automatically to make the match:</p>
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between bg-slate-800/50 rounded-lg px-4 py-2.5 text-xs"><code>(11) 98765-4321</code><span class="text-slate-500 text-[10px]">→ normalized →</span><code>5511987654321</code></div>
+                <div class="flex items-center justify-between bg-slate-800/50 rounded-lg px-4 py-2.5 text-xs"><code>+55 11 9 8765-4321</code><span class="text-slate-500 text-[10px]">→ normalized →</span><code>5511987654321</code></div>
+                <div class="flex items-center justify-between bg-slate-800/50 rounded-lg px-4 py-2.5 text-xs"><code>11 8765-4321</code><span class="text-slate-500 text-[10px]">→ + 9th digit →</span><code>5511987654321</code></div>
+              </div>
+              <p class="text-xs text-slate-500">Includes support for the <strong class="text-slate-300">Brazilian 9th digit</strong> for area codes where the transition occurred after 2012 — without needing to manually update your contacts.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How to revoke Google access?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <ol class="space-y-2 list-decimal list-inside text-xs">
+                <li>Go to <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300">myaccount.google.com/permissions</a></li>
+                <li>Find "TrueContact" in the list</li>
+                <li>Click <strong class="text-slate-200">"Revoke access"</strong></li>
+              </ol>
+              <p class="text-xs text-slate-500">This does not delete your contacts from Google Contacts — it only stops future synchronization.</p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ── FONTES ── -->
+    <section id="fontes" class="scroll-mt-24">
+      <span id="redes" class="block scroll-mt-24"></span>
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 bg-indigo-950/50 border border-indigo-800/40 rounded-full px-3 py-1 text-xs font-semibold text-indigo-300 mb-4"><span>Sources</span></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3"><span>Automatic</span> <span class="gradient-text">enrichment</span></h2>
+        <p class="text-slate-400 text-sm max-w-2xl mx-auto leading-relaxed">LinkedIn, Facebook, WhatsApp and Instagram complete your contacts. The other sources add details.</p>
+      </div>
+      <div class="space-y-2">
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How do I connect LinkedIn or Facebook?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Both networks are <strong class="text-slate-200">enrichment sources</strong>: TrueContact reads public profiles to fill in your contacts, but never posts, comments or sends anything on your behalf.</p>
+              <p>The process is the same for both:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li>Open <strong class="text-slate-300">Settings</strong> and go to the <strong class="text-slate-300">LinkedIn</strong> or <strong class="text-slate-300">Facebook</strong> section</li>
+                <li>Click <strong class="text-slate-300">Connect</strong></li>
+                <li>A browser window opens on the network's login page</li>
+                <li>Log in normally, including two-factor verification if you have it</li>
+                <li>As soon as the network confirms the session, the window closes and TrueContact takes over</li>
+              </ul>
+              <p>The session is stored locally, just like in your own browser. If the network ends the session — password change, remote logout, inactivity — the app warns you in Settings and you simply reconnect.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How do I connect Instagram and X (Twitter)?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>The flow is the same as LinkedIn and Facebook: in <strong class="text-slate-200">Settings → Sources</strong>, click <strong class="text-slate-300">Connect Instagram</strong> or <strong class="text-slate-300">Connect X</strong>, log in on the browser window that opens and that's it — the session is stored locally.</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">24-hour grace period</strong> — after a fresh login, reading only starts the next day, so the account raises no suspicion</li>
+                <li><strong class="text-slate-300">Automatic pause</strong> — at the first sign of blocking or throttling, the network pauses and retries later, on its own</li>
+                <li><strong class="text-slate-300">Add as contact</strong> — Instagram can create contacts from <em>who you follow</em>, <em>mutuals</em> or your <em>Close Friends</em>; X, from who you follow. Profiles with only a first name are also added (you decide later, when merging) and existing contacts are never duplicated</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What does each radar do?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Both radars follow your network and feed the enrichment queue:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">New contacts</strong> — new LinkedIn connections; new friends and pending requests on Facebook</li>
+                <li><strong class="text-slate-300">Birthdays</strong> — on both networks</li>
+                <li><strong class="text-slate-300">Job or role changes</strong> — on both networks</li>
+                <li><strong class="text-slate-300">Invitations and requests</strong> — LinkedIn invites not yet accepted show up on the home panel; sent Facebook requests are prioritized in the queue</li>
+                <li><strong class="text-slate-300">Relationship start date</strong> — connection date on LinkedIn, friendship date on Facebook</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Is there a risk of being blocked? How does the app protect itself?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Both LinkedIn and Facebook are aggressive against automation. TrueContact works slowly on purpose:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Per-cycle limit</strong> — how many profiles are visited on each run. The recommendation for Facebook is 1 to 5; above that the risk of a temporary block grows considerably</li>
+                <li><strong class="text-slate-300">Re-check interval</strong> — how many days before each contact's profile is visited again. The counter resets after any enrichment, manual or automatic</li>
+                <li><strong class="text-slate-300">One list scan per day</strong> — the friends list and the connections list are scanned at most once every 24 hours</li>
+              </ul>
+              <div class="bg-amber-950/30 border border-amber-800/40 rounded-lg p-3 text-xs text-amber-200/80">If TrueContact detects a block or rate limit, it ends the session on its own and shows a warning in Settings, instead of pushing on and making things worse.</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Why can't I see some WhatsApp contacts' photos?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>This is one of the most frequent questions. The answer is simple: <strong class="text-slate-200">WhatsApp respects each user's privacy settings</strong>.</p>
+              <p>If a contact has set their profile photo to be visible only to their own contacts (or no one), WhatsApp does not make that photo available to any application — including TrueContact. When this happens, TrueContact shows a <strong class="text-slate-200">privacy icon</strong> instead of the photo, signaling that the contact exists on WhatsApp but chose to restrict their image.</p>
+              <div class="bg-green-950/30 border border-green-900/50 rounded-lg px-4 py-3 text-xs text-green-300"><strong>This is correct behavior, not a bug.</strong> TrueContact respects your contacts' privacy choices the same way WhatsApp does.</div>
+              <div class="callout text-xs text-slate-400"><strong class="text-indigo-300">Tip:</strong> If you want to see a specific contact's photo, ask them to open <strong class="text-slate-300">WhatsApp → Settings → Privacy → Profile Photo → "My Contacts"</strong>.</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What do the source icons next to each field show?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Each field in a contact's card and in the merge screen shows a small colored icon next to the value, indicating where that information came from:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Apple (grey)</strong> — field imported or synced via iCloud</li>
+                <li><strong class="text-slate-300">Google (blue)</strong> — field imported or synced via Google Contacts</li>
+                <li><strong class="text-slate-300">LinkedIn (dark blue)</strong> — field automatically extracted from the LinkedIn profile</li>
+                <li><strong class="text-slate-300">Facebook (blue)</strong> — field automatically extracted from the Facebook profile</li>
+                <li><strong class="text-slate-300">WhatsApp (green)</strong> — field imported from a profile or business account via WhatsApp</li>
+                <li><strong class="text-slate-300">Pencil (amber)</strong> — field edited manually</li>
+                <li><strong class="text-slate-300">Merge (violet)</strong> — field resulting from a contact merge</li>
+              </ul>
+              <p>Hover over the icon to see the full source name. In the merge screen, these icons help you decide which version of each field to keep.</p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+      <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">More about the main networks</h3>
+      <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>LinkedIn read the profile halfway. Do I lose data?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>No. If company and title, the photo or one of the lists was not read because the page was slow, the profile is saved with what was read, <strong class="text-slate-300">nothing that already existed is deleted</strong>, and the item goes back to the queue. The next cycle tries to complete it, and on the third attempt accepts what it has. LinkedIn changed its layout in October 2026 and the name is now read from the tab title; if the same field fails on three profiles in a row, the log warns that the layout probably changed again.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Instagram Close Friends: how does TrueContact know who is on the list?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>By reading the list as it appears on Instagram's own Close Friends screen, row by row: the checked control has a different icon from the empty one. The page's raw data is useless, because it mixes the share sheet and the stories tray; until 1.0.249 that made accounts like Netflix Brasil enter as close friends. If the screen changes and no marker is recognized, TrueContact queues nobody and saves the HTML for diagnosis.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Can a social network change a contact's name?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Names are changed by <strong class="text-slate-300">LinkedIn</strong>, <strong class="text-slate-300">iCloud</strong> and <strong class="text-slate-300">Google</strong>. Facebook only when the contact has no LinkedIn. <strong class="text-slate-300">X, Instagram, TikTok, Goodreads, Duolingo, Telegram and WhatsApp only name the contacts they create</strong>: display names on those networks are often nicknames or brands.</p>
+              <p>Social networks also never mark or unmark an existing contact as a company.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Company, memorialized and deleted profiles</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Not every profile is a person, and the system recognizes the special cases:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Company Pages</strong> — flagged as a company, not a person</li>
+                <li><strong class="text-slate-300">Memorialized profiles</strong> — profiles of people who passed away are detected and removed from the scraping queue after processing</li>
+                <li><strong class="text-slate-300">Deleted profiles</strong> — when the address no longer exists (404), the profile is marked inactive instead of being retried indefinitely</li>
+              </ul>
+              <p>You don't have to wait for the automatic cycle to refresh someone: in the contact panel, the enrich button next to the social profile visits that profile right away.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>What does the Reprocess profiles button in Settings do?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>In <strong class="text-slate-200">Settings → Scheduling</strong>, the <strong class="text-slate-300">Reprocess unenriched profiles</strong> button does three things in sequence:</p>
+              <ol class="space-y-2 text-xs list-decimal list-inside text-slate-500">
+                <li>Resets the last-verified date of all LinkedIn and Facebook profiles that are <strong class="text-slate-300">not already in the work queue</strong></li>
+                <li>Resets the WhatsApp verification of all phone numbers in the same situation</li>
+                <li>Immediately re-enqueues everything for the next scheduler cycle</li>
+              </ol>
+              <p>This is useful when you <strong class="text-slate-200">install TrueContact on a new computer</strong>, connect LinkedIn, Facebook or WhatsApp and want enrichment to start right away — without waiting for the annual rotation cycle. It also works to force a second enrichment pass after a session that was disconnected for a long time.</p>
+              <div class="bg-amber-950/30 border border-amber-800/40 rounded-lg p-3 text-xs text-amber-200/80">Depending on the number of contacts, the queue may take hours or days to process completely — the scheduler works in small batches to avoid triggering blocks. Track progress via the colored badges in the header.</div>
+            </div>
+          </div>
+        </details>
+
+      </div>
+      <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">Other sources</h3>
+      <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>X was creating contacts from profiles I do not follow. Was it fixed?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Yes, in 1.0.248. X's "Following" page also returns the "Who to follow" suggestions, and TrueContact accepted every profile the page brought. Now only profiles X confirms as followed (or follower) come in. Contacts created earlier from suggestions can be deleted normally.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Does TikTok automatically unfollow who I delete?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Yes. When you delete a contact <strong class="text-slate-300">without a group</strong> that <strong class="text-slate-300">came from TikTok</strong> and that you follow, TrueContact schedules the unfollow. It is done <strong class="text-slate-300">on your own "Following" list</strong>, without visiting anyone's profile, because profile visits are what trigger the captcha. An 8 to 20 second pause between each; "per cycle" (10) and "per day" (100) limits under Settings → Sources → TikTok. A session that stopped mid-list resumes where it left off. Restoring the contact from the trash cancels the unfollow, and anyone unfollowed this way is never recreated from the list.</p>
+              <p>The <strong class="text-slate-300">Solve captcha on the virtual screen</strong> session also performs pending unfollows, with you present. It also visits the TikTok profiles waiting in the queue: after a captcha, the automatic cycle stops opening profiles for a few days, and they are read in this session instead.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Why does TikTok open the browser only twice a day?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Every launch of the automated browser is exposure to TikTok's anti-bot. The limit lives under <strong class="text-slate-300">Settings → Sources → TikTok → Sessions per day</strong> (default 2); once used up, the cycle waits for midnight. The Solve captcha button and manual Enrich do not count. After a block, the pause grows: 24 hours for the first in 7 days, 72 for the second, 7 days from the third on; Solve captcha releases it immediately. The recommendation is to keep <strong class="text-slate-300">Visit profiles automatically</strong> off: every captcha on record came from a profile visit, none from reading the list, and the "Following" list already creates contacts without a browser.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How does the GitHub source work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>In Settings → Sources → GitHub, click "Connect GitHub" and log in to GitHub in the browser window (password, app code or passkey). Once a day TrueContact reads who you follow (and, if you choose, who follows you) and creates a contact for each person who does not exist yet. Each profile is read from the GitHub page with your session: name, photo, public email (GitHub only shows it to logged-in users), company, location, website, the profile's social links and the personal links in the README, such as LinkedIn, X, YouTube, Medium and dev.to, plus the account creation date. Technology logos, badges, repositories and company pages mentioned in the README are left out, as are the organizations you follow and GitHub's default avatar. The name only creates the contact, photo, company and address only fill in what is empty, and nothing goes to the notes. People who are already your contacts are matched by their GitHub handle, email or another social profile, never by name; everyone else becomes their own contact and the merge decides.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How does the Slack source work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>In Settings → Sources → Slack, click "Connect Slack" and log in to Slack Web (email code, password or SSO). No app or token to create. Every cycle, all workspace members become contacts and stay up to date: name, handle, email, phone, title, photo and the profile's custom fields. Existing contacts are matched by email or phone and never duplicated. Title, company and photo are only replaced when they came from Slack itself. You can choose the workspace, include guests or not, and pick one of your groups for active members. Deactivated accounts also become contacts, without company, title and group. Bots and apps are left out. The cycle reads the workspace once a day by default (the "Sync interval" field), since each read opens a browser; the Sync button reads right away.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How does the Snapchat source work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>In Settings → Sources → Snapchat, click "Connect Snapchat" and log in to Snapchat Web (username, password and the code Snapchat sends to your phone). Once a day TrueContact reads your friends list and the friend requests you sent and creates a contact for everyone who does not exist yet — the goal is to clean up the list and have everyone's handle. Each profile is read from the public Snapchat page, without opening the browser: display name and, for public profiles, photo, bio and website. Bitmoji never becomes a photo, the name only creates the contact and the photo only fills in contacts without one. Every friend and every request becomes its own contact, never linked to another one by name alone: a request's name comes from your address book, and the handle belongs to whoever has that number today. People who are already your contacts are joined by the automatic merge or show up in the merge suggestions.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How does the Chess.com source work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>In Settings → Sources → Chess.com, click "Connect Chess.com" and log in in the browser window. Once a day TrueContact reads your lists (friends and the friend requests you sent) and creates a contact for everyone who does not exist yet. Each profile is read from the public Chess.com API, without opening the browser: name, photo, city and country (as an address, only for contacts without one), join date, chess title, Twitch for streamers, bio and links to other networks from the profile page. The name only creates the contact, the photo only fills in contacts without one. From the bio only the links are kept; the contact's notes are never changed.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How does the Discord source work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Since 1.0.265. In Settings → Sources → Discord, click "Connect Discord" and log in in the browser window (email and password, QR from the phone app or social login). Once a day TrueContact reads your friends list and creates a contact for every friend that does not exist yet (existing contacts are never duplicated). Then, profile by profile with a 20–45 second pause, it reads the handle, display name, photo, bio links and the <strong class="text-slate-300">verified accounts on other networks</strong> linked to Discord: GitHub, X, Instagram, TikTok, Facebook, YouTube, Twitch, Reddit, Spotify, Steam, Bluesky, Mastodon, Roblox, Xbox, eBay and PayPal become the contact's social profiles, with the service's own URL; PlayStation, Epic Games, Battle.net, Riot and the like, which have no public page, are kept with the handle only; a personal domain becomes a website and Skype becomes a messenger. Those accounts also help recognise a contact you already had through another network. "Friends since" is stored as a date. The Discord name only creates the contact (it is usually a nickname), and the photo only fills in contacts without one.</p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ── WHATSAPP ── -->
+    <section id="mensagens" class="scroll-mt-24">
+      <span id="whatsapp" class="block scroll-mt-24"></span>
+      <span id="templates" class="block scroll-mt-24"></span>
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 bg-green-950/50 border border-green-800/40 rounded-full px-3 py-1 text-xs font-semibold text-green-300 mb-4"><span>WhatsApp</span></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3"><span>Automatic</span> <span class="gradient-text">messages</span></h2>
+        <p class="text-slate-400 text-sm max-w-2xl mx-auto leading-relaxed">Connect WhatsApp, write the birthday wishes and create communication sequences.</p>
+      </div>
+      <div class="space-y-2">
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How do I connect WhatsApp (QR Code)?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-xs font-bold text-slate-300 mb-2">In TrueContact:</p>
+                  <ol class="space-y-2 text-xs">
+                    <li class="flex gap-2"><span class="text-indigo-400 font-bold shrink-0">1.</span> Open <strong class="text-slate-200">Settings</strong> (⚙️ icon)</li>
+                    <li class="flex gap-2"><span class="text-indigo-400 font-bold shrink-0">2.</span> Go to the <strong class="text-slate-200">WhatsApp</strong> section</li>
+                    <li class="flex gap-2"><span class="text-indigo-400 font-bold shrink-0">3.</span> Click <strong class="text-slate-200">"Connect WhatsApp"</strong></li>
+                    <li class="flex gap-2"><span class="text-indigo-400 font-bold shrink-0">4.</span> A QR Code appears — you have 60 seconds</li>
+                  </ol>
+                </div>
+                <div>
+                  <p class="text-xs font-bold text-slate-300 mb-2">On your phone:</p>
+                  <ol class="space-y-2 text-xs">
+                    <li class="flex gap-2"><span class="text-emerald-400 font-bold shrink-0">1.</span> Open <strong class="text-slate-200">WhatsApp</strong></li>
+                    <li class="flex gap-2"><span class="text-emerald-400 font-bold shrink-0">2.</span> Go to <strong class="text-slate-200">Settings → Linked Devices</strong></li>
+                    <li class="flex gap-2"><span class="text-emerald-400 font-bold shrink-0">3.</span> Tap <strong class="text-slate-200">"Link a Device"</strong></li>
+                    <li class="flex gap-2"><span class="text-emerald-400 font-bold shrink-0">4.</span> Point the camera at the QR Code</li>
+                  </ol>
+                </div>
+              </div>
+              <div class="callout text-xs text-slate-400">TrueContact appears as <strong class="text-slate-300">"Chrome on [computer name]"</strong> in the linked devices list. WhatsApp allows up to 4 devices at the same time.</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How to create birthday message templates?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <ol class="space-y-2 list-decimal list-inside text-sm">
+                <li>Open <strong class="text-slate-200">Settings</strong></li>
+                <li>Go to the <strong class="text-slate-200">Birthday Templates</strong> section</li>
+                <li>Click <strong class="text-slate-200">"Add Template"</strong></li>
+                <li>Write the message, using <code>{{nome_amigavel}}</code> for the contact's name</li>
+                <li>Click <strong class="text-slate-200">"Save"</strong></li>
+              </ol>
+              <p class="text-xs font-medium text-slate-400">Template examples:</p>
+              <div class="space-y-2">
+                <div class="bg-slate-800/60 rounded-lg px-4 py-3 text-xs text-slate-300 font-mono leading-relaxed border border-white/5">Hi {{nome_amigavel}}! 🎂 Today is your special day — wishing you all the happiness and may this new year bring everything you deserve! 🥳</div>
+                <div class="bg-slate-800/60 rounded-lg px-4 py-3 text-xs text-slate-300 font-mono leading-relaxed border border-white/5">{{nome_amigavel}}, happy birthday! 🎉 May it be a year full of achievements and special moments.</div>
+                <div class="bg-slate-800/60 rounded-lg px-4 py-3 text-xs text-slate-300 font-mono leading-relaxed border border-white/5">Happy birthday, {{nome_amigavel}}! 🎈 May life always smile on you.</div>
+              </div>
+              <div class="callout text-xs text-slate-400">Create 3 to 6 different variations. The system ensures it never sends the same message twice in a row to the same contact.</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What are communication sequences and how do I create one?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>A sequence is a series of automatic WhatsApp messages started by a trigger. One rule always holds: <strong class="text-slate-200">the same sequence never repeats for the same contact</strong> (birthdays count per year). They live in <strong class="text-slate-200">Settings → Communication sequences</strong>, and the former "Message Templates" screen now lives inside it.</p>
+              <div class="space-y-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Triggers</p><p class="text-xs text-slate-500"><em>Birthday</em> (system sequence: you only turn it on/off and adjust the window), <em>Joined group</em> (every member of the chosen group enrolls, including current members when the sequence is activated) and <em>Manual</em> (you enroll from the contact card or by selecting several contacts in the list and clicking "Start sequence").</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Steps</p><p class="text-xs text-slate-500">Each step has a wait (days and hours after the previous one), a template category (one template is drawn per send; create the category in the step itself and write the texts in the templates section right below) and the option "only if there was no reply to the previous step".</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Protecting your number</p><p class="text-xs text-slate-500">Send window, business days only, skip national holidays, global daily cap (default 50) and per sequence, quarantine between sequences (default 7 days), "skip if there was a conversation in the last N days" and, optionally, approval before each send. Contacts without a WhatsApp phone, in the trash, companies, or sharing a number with an older contact are left out, and the simulation shows it.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Simulate, Test with me, Enrollments</p><p class="text-xs text-slate-500">Simulate lists who would receive it today and why the others were left out; Test with me sends step 1 to your own number; Enrollments shows who is at each stage, with "Approve" and "Remove from sequence".</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">On the card and in the list</p><p class="text-xs text-slate-500">The "Sequences and last contact" card shows the last message received, the last manual send and the last automatic send, the sequences the person is in, and the "Start sequence" button. In the list, a green bubble next to the date shows the last WhatsApp exchange, and the filter "No WhatsApp contact for N days" finds who went quiet.</p></div>
+              </div>
+              <p class="text-xs text-slate-500">Template variables: <code>{{nome_amigavel}}</code>, <code>{{primeiro_nome}}</code>, <code>{{nome}}</code>, <code>{{empresa}}</code>, <code>{{cargo}}</code>, <code>{{cidade}}</code>, <code>{{grupo}}</code> and <code>{{dias_sem_contato}}</code>. There is no opt-out: sequences are for your own network, not marketing. Each send is recorded in the contact's history as "Sequence &lt;name&gt;, step N of M".</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Which automatic triggers do sequences have, and how do I know a message was delivered?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Besides <em>Birthday</em>, <em>Joined group</em> and <em>Manual</em>, three triggers watch what happens to the contact:</p>
+              <div class="space-y-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">New job (LinkedIn)</p><p class="text-xs text-slate-500">The trigger enrolls whoever started a new job at most N days ago (default 30), and only via LinkedIn: besides a different title or company, the start date of the current role, read from the Experience section ("Nov 2026 - Present"), must fall within that window. Someone who merely edited or back-filled their profile gets no message. At most once every 90 days per contact. Templates can use <code>{{cargo_anterior}}</code> and <code>{{empresa_anterior}}</code>. A "Novo cargo" sequence comes pre-created, off and without texts: write the templates in the <code>novo_cargo</code> category and turn it on.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">No conversation for N days</p><p class="text-xs text-slate-500">Contacts who have exchanged WhatsApp messages with you and have been silent longer than that (default 180 days). A new silence after a new conversation counts as a new occurrence. Contacts who never exchanged a message are left out.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">After another sequence</p><p class="text-xs text-slate-500">Contacts who completed the previous sequence (all steps sent) and did not reply, N days after the last message. Use it to chain a follow-up sequence without mixing steps.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Delivery, resend and report</p><p class="text-xs text-slate-500">Every sequence message keeps the receipt WhatsApp returns, and the list shows "N delivered · N read". Each step has the option "Resend if not delivered within 24 h": the same text goes out once more when the phone was off or the number changed, never if the person already replied. The Report button shows sent, delivered, read, who replied, resends, enrollments by state, exits by reason and messages per day for the last 30 days.</p></div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+      </div>
+      <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">More questions</h3>
+      <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>What is the {{nome_amigavel}} variable and how does it work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>The <code>{{nome_amigavel}}</code> variable is automatically replaced by the contact's most natural name. The system follows this priority order:</p>
+              <div class="space-y-2">
+                <div class="flex items-start gap-3 bg-slate-800/50 rounded-lg px-4 py-2.5"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[9px] font-black text-indigo-400 shrink-0 mt-0.5">1</span><div><p class="text-xs font-bold text-slate-200">Nickname</p><p class="text-xs text-slate-500">If the contact has a nickname set in iCloud (e.g., <strong class="text-slate-300">Joe</strong>), uses that</p></div></div>
+                <div class="flex items-start gap-3 bg-slate-800/50 rounded-lg px-4 py-2.5"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[9px] font-black text-indigo-400 shrink-0 mt-0.5">2</span><div><p class="text-xs font-bold text-slate-200">First name</p><p class="text-xs text-slate-500">If no nickname, uses the first name (e.g., <strong class="text-slate-300">Joseph</strong>)</p></div></div>
+                <div class="flex items-start gap-3 bg-slate-800/50 rounded-lg px-4 py-2.5"><span class="w-5 h-5 bg-indigo-950 rounded-full flex items-center justify-center text-[9px] font-black text-indigo-400 shrink-0 mt-0.5">3</span><div><p class="text-xs font-bold text-slate-200">Full name</p><p class="text-xs text-slate-500">Only as a last resort</p></div></div>
+              </div>
+              <div class="bg-slate-800/60 rounded-xl p-4 border border-white/5">
+                <p class="text-xs font-bold text-slate-300 mb-2">Practical example:</p>
+                <p class="text-xs text-slate-500">Your contact is stored as <strong class="text-slate-300">"José Manuel Ferreira da Silva"</strong> in iCloud, but everyone calls him <strong class="text-slate-300">"Zé"</strong>. With the nickname set, the message will be:</p>
+                <p class="text-xs text-indigo-300 font-mono mt-2">"Hi Zé! 🎂..."</p>
+                <p class="text-xs text-slate-600 mt-1">instead of: "Hi José Manuel Ferreira da Silva! 🎂..."</p>
+              </div>
+              <div class="callout text-xs text-slate-400"><strong class="text-indigo-300">Tip:</strong> To add a nickname on iPhone, open the contact → "Edit" → "add field" → <strong class="text-slate-300">"Nickname"</strong>.</div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How do message randomization and typing delay work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-4">
+              <div class="grid sm:grid-cols-2 gap-3">
+                <div class="bg-slate-800/50 rounded-xl p-4 border border-white/5">
+                  <div class="w-8 h-8 bg-indigo-950 rounded-lg flex items-center justify-center mb-3"><svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg></div>
+                  <p class="text-xs font-bold text-slate-200 mb-1">Random Draw</p>
+                  <p class="text-xs text-slate-500">When there are multiple templates, the system picks one at random. The same contact will receive a different message every birthday.</p>
+                </div>
+                <div class="bg-slate-800/50 rounded-xl p-4 border border-white/5">
+                  <div class="w-8 h-8 bg-emerald-950 rounded-lg flex items-center justify-center mb-3"><svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div>
+                  <p class="text-xs font-bold text-slate-200 mb-1">Typing Delay</p>
+                  <p class="text-xs text-slate-500">Before sending, activates the "typing..." indicator and waits a time proportional to the message length — as if you were typing it yourself.</p>
+                </div>
+              </div>
+              <div class="callout callout-warn text-xs text-slate-400"><strong class="text-amber-400">Warning:</strong> Don't set up templates with marketing language or promotional links. WhatsApp may suspend accounts that send bulk messages with advertising content. Templates should be genuine personal messages.</div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How do I reconnect with people I never messaged, see recent chats on the contact card and add holidays?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <div class="space-y-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">"Reconexão" sequence</p><p class="text-xs text-slate-500">Pre-created in Settings → Communication sequences, off and with approval per send. The "Never exchanged a message" trigger picks contacts with a confirmed WhatsApp number, a profile on some network and no message exchanged with you, in the base for at least N days (default 30). Enrolls gradually (3× the daily limit per run, minus those still waiting) and once in a lifetime. Write the texts in the <code>reconexao</code> category, turn the sequence on and approve each send.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Starter texts</p><p class="text-xs text-slate-500">The "Novo cargo" and "Reconexão" sequences now come with three texts each (categories <code>novo_cargo</code> and <code>reconexao</code>), in the interface language. Edit or delete them freely; the sequences stay off until you turn them on.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">New contact in the base</p><p class="text-xs text-slate-500">Enrolls whoever appeared in the base at most N days ago (default 7), from any source or just one (LinkedIn, WhatsApp, iCloud, Google, Instagram…). The source is the first entry in the contact history. Once in a lifetime. Useful to welcome people who arrived via LinkedIn.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Anniversary of a date (connection, member since…)</p><p class="text-xs text-slate-500">Every year, on the day a date with the chosen label turns another year: "LinkedIn" = connection anniversary, "Discord" or "GitHub" = member since, "Casamento"… The field suggests the labels in your base. Dates without a real year are skipped. Extra variables: <code>{{anos}}</code> and <code>{{rotulo}}</code>.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Media in a step</p><p class="text-xs text-slate-500">Each step can carry an image, a video, an audio or a file (Attach button in the step, thumbnail for images). The template text goes as the caption; for audio, right after it. The media is also sent on the resend without receipt and in "Test with me".</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Last messages on the card</p><p class="text-xs text-slate-500">The "Sequences and last contact" card gained "Last messages (N)": the latest WhatsApp exchanges with that person, as bubbles (received on the left, sent on the right, with a robot on automatic ones). Only the 30 most recent per contact are kept, in your own database; audio, image and document show by type and caption. Messages TrueContact sent before 2026-12-09 were copied into the "Last messages" card. Messages received before that date only appear if WhatsApp sends the full sync again, which happens when you scan the QR code again.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Extra holidays</p><p class="text-xs text-slate-500">In Global limits, the "Extra holidays" field accepts comma-separated dates: 24/12 every year, 15/08/2027 only that year. They add to the national holidays for sequences with "Skip national holidays".</p></div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>WhatsApp "dropped" and came back on its own. Do I need to scan the QR Code again?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>No. Since version 1.0.291, a network outage never wipes the WhatsApp session. Only three situations require a new QR Code: you logged the device out from your phone, WhatsApp rejected the session, or there was a multi-device mismatch. Everything else is transient, and the app reconnects on its own:</p>
+              <div class="space-y-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Network failure on your side (DNS, flaky Wi-Fi)</p><p class="text-xs text-slate-500">The app retries every 10 seconds, without increasing the wait, until the network is back. It also keeps the last known address of each server (WhatsApp, iCloud, Google) and uses it when name resolution fails: a passing DNS failure does not even drop the connection.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Error coming from the WhatsApp server</p><p class="text-xs text-slate-500">Reconnects within seconds, with the wait growing up to 5 minutes if the error repeats.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">More than 10 failures in a row</p><p class="text-xs text-slate-500">Settings shows "No connection to WhatsApp… still trying", but the app never gives up and the session stays intact.</p></div>
+              </div>
+              <p class="text-xs text-slate-500">In earlier versions, 6 consecutive failures of any kind wiped the session and the QR Code had to be scanned again. That is what happened during internet outages, and it no longer does.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Troubleshooting connection issues</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <div class="space-y-3">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">QR Code expires before you can scan it</p><p class="text-xs text-slate-500">Click "Refresh QR Code" in Settings. The code is regenerated instantly.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">"Session disconnected" appears in Settings</p><p class="text-xs text-slate-500">WhatsApp disconnects devices inactive for more than 14 days. Repeat the QR Code connection process.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">WhatsApp says "Device limit reached"</p><p class="text-xs text-slate-500">Remove an existing device in <strong class="text-slate-300">WhatsApp → Settings → Linked Devices</strong> and try again.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Messages not being sent</p><p class="text-xs text-slate-500">Check in <strong class="text-slate-300">Settings → WhatsApp</strong> if the status shows "Connected". If not, reconnect via QR Code.</p></div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ── CONFIANÇA ── -->
+    <section id="confianca" class="scroll-mt-24">
+      <span id="lote" class="block scroll-mt-24"></span>
+      <span id="historico" class="block scroll-mt-24"></span>
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 bg-emerald-950/50 border border-emerald-800/40 rounded-full px-3 py-1 text-xs font-semibold text-emerald-300 mb-4"><span>Trust</span></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3"><span>Merge, history</span> <span class="gradient-text">and undo</span></h2>
+        <p class="text-slate-400 text-sm max-w-2xl mx-auto leading-relaxed">Merge duplicates without fear: everything is recorded and can be reverted.</p>
+      </div>
+      <div class="space-y-2">
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How does TrueContact detect and resolve duplicate contacts?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>TrueContact automatically analyzes your database for contacts with similar name, email, phone or social profile.</p>
+              <p class="font-medium text-slate-300 text-xs">When it finds suggestions:</p>
+              <ul class="space-y-1 list-disc list-inside text-xs">
+                <li>In the sidebar, the <strong class="text-slate-200">Merge Suggestions</strong> block appears</li>
+                <li>Click <strong class="text-slate-200">Review</strong> to compare the two contacts side by side</li>
+                <li>Choose which fields to keep from each side</li>
+              </ul>
+              <p class="font-medium text-slate-300 text-xs">For manual merge:</p>
+              <ol class="space-y-1 list-decimal list-inside text-xs">
+                <li>Hover over a contact → a ✓ appears on the avatar</li>
+                <li>Select 2 or more contacts</li>
+                <li>Click <strong class="text-slate-200">Merge</strong> in the bottom bar</li>
+              </ol>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Deleting and merging several contacts at once</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>In the sidebar, the multi-select icon at the top lets you tick several contacts at once. With them selected you can:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Delete selected</strong> — the contacts go to the trash and removal is queued for iCloud and Google</li>
+                <li><strong class="text-slate-300">Merge</strong> — opens the merge screen already loaded with the chosen contacts</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What does a contact's history show?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Every contact has a <strong class="text-slate-200">History</strong> tab recording everything that happened to it: syncs, enrichments, manual edits, merges, trips to and from the trash, automatic cleanups and messages sent via WhatsApp.</p>
+              <p>Each entry shows:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">When</strong> it happened, with date and time</li>
+                <li><strong class="text-slate-300">Where it came from</strong> — the source icon: Apple, Google, LinkedIn, Facebook, WhatsApp, manual edit, merge, trash or automatic cleanup</li>
+                <li><strong class="text-slate-300">What changed</strong> — fields added in green, removed in red, and changed ones with the before and after values</li>
+              </ul>
+              <p>Entries that changed nothing — a sync that merely confirmed what was already there — are collapsed by default. A button at the top of the tab reveals them all.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How do I roll a contact back to a previous state?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>If a radar overwrote something it shouldn't have, you don't need to rebuild the contact by hand:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li>Open the contact and go to the <strong class="text-slate-300">History</strong> tab</li>
+                <li>Find the entry immediately <strong class="text-slate-300">before</strong> the problem</li>
+                <li>Click <strong class="text-slate-300">Roll back to this state</strong> and confirm</li>
+              </ul>
+              <p>The contact returns to exactly that state — fields added afterwards are removed too, not just the ones that had been lost. The rollback propagates to iCloud and Google like any other change.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How do I undo a merge, and why is it sometimes refused?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Merges have their own button: <strong class="text-slate-300">Undo merge</strong>. Besides returning the surviving contact to its previous state, it restores the contacts that had been absorbed, with the groups and relationships they had at the time.</p>
+              <p>This applies both to manual merges and to those performed automatically by auto-merge. The winner and the restored contacts are re-sent to every connected provider.</p>
+              <p><strong class="text-slate-300">When the button refuses:</strong> the absorbed contact is no longer in the trash, because it was permanently deleted or the trash was emptied. Without it there is nothing to restore, and the button says so instead of half-undoing a merge. Undoing a merge removes from the winner <strong class="text-slate-300">only what the merge added</strong>, by comparing the before and after snapshots.</p>
+            
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Trash: recovering deleted contacts</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Deleted contacts don't disappear right away — they go to the <strong class="text-slate-200">Trash</strong>, via the bin icon in the header.</p>
+              <p>The Trash has the same layout as the main screen: list on the left, full details on the right. The difference is that everything is read-only — you can't edit fields, send messages or enrich the profile while the contact is there.</p>
+              <p>To bring someone back, open the Trash, find the contact and click <strong class="text-slate-300">Restore</strong>. They return to the main list and are re-queued for syncing with every connected provider. Each trip is recorded in the contact's history — including when the deletion came from a merge ("Merged into…") or was detected by the iCloud/Google radars.</p>
+              <p>Contacts that disappeared because of a merge are marked <em>"merged into [name]"</em>, showing where their data was consolidated.</p>
+              <div class="bg-amber-950/30 border border-amber-800/40 rounded-lg p-3 text-xs text-amber-200/80">The <strong>Empty trash</strong> button permanently deletes everything there and propagates the removal to the providers. This action cannot be undone.</div>
+            </div>
+          </div>
+        </details>
+
+      </div>
+      <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">More questions</h3>
+      <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Which new clues does the merge suggestions screen use?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Only one has a group</strong> (+20): the contact without a group is usually the copy a network created later. <strong class="text-slate-300">Both have groups</strong> (−15) is a clue against.</li>
+                <li><strong class="text-slate-300">@ is the name abbreviated in order</strong> ("Mariana" @marluzsa = Mariana Luz Sampaio) and <strong class="text-slate-300">@ is the initial + a rare surname</strong> ("Dan" @dtavolar = Daniel Tavolar).</li>
+                <li><strong class="text-slate-300">@ is the name without its accented letter</strong> (Flávio Prado × @flvioprado).</li>
+                <li><strong class="text-slate-300">E-mail without its short suffix is the @</strong> ("joaopexemplo.sp" × @joaopexemplo), first name + initials + surname ("paulorsilva") and inverted name ("silvapaulo").</li>
+              </ul>
+              <p>These clues only feed manual suggestions. The automatic merge stays limited to the cases under <strong class="text-slate-300">Settings → Normalization → Deduplication and Merge</strong>, each with its own switch. <strong class="text-slate-300">With / Without</strong> filters per clue, with counts, sit at the top of the list and apply to every calculated pair. Merging, deleting or ignoring removes the pair from the list immediately.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Can a merge mix the names of two contacts?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Not anymore. The winner's name is kept as one block: first, middle and last name from the same contact. Until 1.0.258 the automatic merge took each field from the first contact that had it, and "Carlos Modelo" became "Carlos Modelo Mercado Imobiliário Modelo" after absorbing a contact created by Instagram. The winner is the contact on iCloud and, between two, the older one; a "User" never wins.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>What is the "New" or "Changed" tag next to a field's source?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Since 1.0.260, every field on the contact page (e-mails, phones, social profiles, websites, addresses, dates, groups, messengers, related people, name, job title, company, nickname, notes and photo) shows, next to the source icon, a <strong class="text-slate-300">New</strong> tag when the item was added in the last 7 days, or <strong class="text-slate-300">Changed</strong> when its value changed in that period. An e-mail that did not exist and came from iCloud shows "New"; a job title or company LinkedIn updated shows "Changed". Hover the tag to see the origin and the date. In the contact list on the left, a green sparkle next to the name means the contact gained new fields in that period, and amber means only changes. A contact created in that period shows a blue person-with-plus icon instead. A contact merged in that period also shows a merge icon: pink for a manual merge, a teal robot for an automatic one. And the same purple merge icon shown on the contact page marks, in the list, that a merge suggestion involves the contact. It comes from the contact's history, so it works the same for every source. The 7-day window is the <code>novidades_dias</code> key in Settings.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Are deletions and restores recorded?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Yes. Every trip to and from the <strong class="text-slate-200">Trash</strong> creates an entry in the contact's history — <em>Sent to trash</em> or <em>Restored from trash</em> — stamped with who did it:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Deletion in the panel</strong> — single or in bulk</li>
+                <li><strong class="text-slate-300">Merge</strong> — the absorbed duplicate gets a "Merged into…" record pointing at the surviving contact</li>
+                <li><strong class="text-slate-300">Radars</strong> — a contact deleted directly in iCloud or Google Contacts is marked as detected by the radar</li>
+              </ul>
+              <p>Since deletion preserves the data, the record survives: if the contact is restored, the timeline tells the whole story. Restoring re-sends the contact to <strong class="text-slate-200">every connected provider</strong>, not just iCloud.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How long is the history kept?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>The interface shows the <strong class="text-slate-200">last 100 entries</strong> of each contact. Since 1.0.255, the <strong class="text-slate-200">last 10 entries of each contact are always kept</strong>, however old, and a merge record is kept for as long as the absorbed contact exists. Each record stores only a reference to the photo, which is kept once in its own table.</p>
+              <p>In the database, records older than 30 days are deleted by an automatic cleanup that runs every night at 03:30. Delivery confirmations, which can't be used to undo anything, are deleted after 2 days. The space is returned to the system immediately.</p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ── PLANOS ── -->
+    <section id="planos" class="scroll-mt-24">
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 bg-amber-950/50 border border-amber-800/40 rounded-full px-3 py-1 text-xs font-semibold text-amber-300 mb-4"><span>Plans</span></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3"><span>Free</span> <span class="gradient-text">and Pro</span></h2>
+        <p class="text-slate-400 text-sm max-w-2xl mx-auto leading-relaxed">Pricing, contact limit and license key.</p>
+      </div>
+      <div class="space-y-2">
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How much does it cost? What's the difference between Free and Pro?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>TrueContact is <strong class="text-slate-200">free up to 500 named contacts</strong> (people not in the trash; companies don't count). Within that range everything works: two-way iCloud + Google sync, enrichment from the networks, smart merge, history and the automatic birthday message on WhatsApp.</p><p><strong class="text-slate-200">Pro</strong> (US$ 9.90 a month or US$ 79 a year; R$ 49.90 / R$ 399 in Brazil; € 8.90 / € 75 in Europe) unlocks <strong class="text-slate-200">unlimited contacts</strong> and WhatsApp <strong class="text-slate-200">communication sequences</strong>: multi-step sequences, triggers (new job, reconnection, inactivity, new contact, labeled dates), media in messages, delivery report and automatic resend. The birthday sequence stays free.</p><p>Every new installation gets a <strong class="text-slate-200">14-day Pro trial</strong>, no card needed. Subscribe under <strong class="text-slate-200">Settings → Plan</strong> (payment opens in the browser via Stripe) or at <a href="/en/#planos" class="text-indigo-400 underline underline-offset-2">truecontacts.app/#planos</a>. There is no account or login: the license is a <strong class="text-slate-200">key</strong> like <code>TC-XXXX-XXXX-XXXX-XXXX</code>, valid on all your devices, shown on the confirmation page and in the footer of every invoice e-mail. On the confirmation page, <strong class="text-slate-200">Open in TrueContact</strong> opens the app with the key already filled in (just click Activate); if the app does not open, use <strong class="text-slate-200">Copy key</strong> and paste it under Settings → Plan. Cancel anytime under <strong class="text-slate-200">Manage subscription</strong>; full refund within 7 days of the first payment (<a href="/en/terms/#pagamento" class="text-indigo-400 underline underline-offset-2">terms</a>).</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>What happens if I go past 500 contacts without Pro?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Nothing is deleted and the app keeps opening. What gets <strong class="text-slate-200">paused</strong> is the automation: the enrichment cycle, the radar and the push to iCloud/Google, and the sequences (birthday included). You can still view, edit and manually enrich contacts. The header shows a <strong class="text-slate-200">Plan 🚨</strong> badge and <strong class="text-slate-200">Settings → Plan</strong> tells how many contacts count. Activating a Pro key (or deleting contacts until you are below 500) brings everything back on its own within a minute.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>I lost my license key. How do I get it back?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>It is in the footer of <strong class="text-slate-200">every invoice</strong> Stripe e-mailed you. If you can't find it, write to <a href="mailto:suporte@truecontacts.app" class="text-indigo-400 underline underline-offset-2">suporte@truecontacts.app</a> with the e-mail used at checkout. The same key can be pasted on as many computers as you use.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Does TrueContact see my contacts because of the subscription?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>No. The license server keeps only the key, the checkout e-mail, the Stripe identifiers, the plan and its validity. The app talks to it once a day, sending only the key. Contacts, messages, photos and settings stay on your computer (<a href="/en/privacy/#licenca-pro" class="text-indigo-400 underline underline-offset-2">privacy policy</a>).</p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ── PRIVACIDADE ── -->
+    <section id="privacidade" class="scroll-mt-24">
+      <span id="seguranca" class="block scroll-mt-24"></span>
+      <span id="atualizacoes" class="block scroll-mt-24"></span>
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 bg-cyan-950/50 border border-cyan-800/40 rounded-full px-3 py-1 text-xs font-semibold text-cyan-300 mb-4"><span>Privacy</span></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3"><span>Security</span> <span class="gradient-text">and updates</span></h2>
+        <p class="text-slate-400 text-sm max-w-2xl mx-auto leading-relaxed">Where data lives, what leaves your computer and how the app updates.</p>
+      </div>
+      <div class="space-y-2">
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Where is my data stored?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p><strong class="text-slate-200">100% on your own computer.</strong> TrueContact uses a local SQLite database — no contact, photo, note or message history is sent to external servers. There are no TrueContact servers.</p>
+              <div class="grid sm:grid-cols-2 gap-2">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p><code class="text-[10px]">~/Library/Application Support/truecontact/database.sqlite</code></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p><code class="text-[10px]">%APPDATA%\truecontact\database.sqlite</code></div>
+              </div>
+              <p class="text-xs text-slate-500">You can open, copy or back up this file with tools like <a href="https://sqlitebrowser.org/" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300">DB Browser for SQLite</a>.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>Does TrueContact send any data to the internet?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>TrueContact connects <strong class="text-slate-200">directly</strong> to the services you already use. Your contacts and messages never pass through TrueContact servers:</p>
+              <div class="space-y-2">
+                <div class="flex items-start gap-3 bg-slate-800/40 rounded-lg px-4 py-3"><svg class="w-4 h-4 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><div><p class="text-xs font-semibold text-slate-200">iCloud CardDAV</p><p class="text-xs text-slate-500">Direct connection to Apple's servers — your credentials never pass through TrueContact</p></div></div>
+                <div class="flex items-start gap-3 bg-slate-800/40 rounded-lg px-4 py-3"><svg class="w-4 h-4 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><div><p class="text-xs font-semibold text-slate-200">Google People API</p><p class="text-xs text-slate-500">Authentication via OAuth 2.0 — the token stays local and never passes through TrueContact servers</p></div></div>
+                <div class="flex items-start gap-3 bg-slate-800/40 rounded-lg px-4 py-3"><svg class="w-4 h-4 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><div><p class="text-xs font-semibold text-slate-200">LinkedIn</p><p class="text-xs text-slate-500">Reads public profiles like a normal browser — read-only, none of your data is sent</p></div></div>
+                <div class="flex items-start gap-3 bg-slate-800/40 rounded-lg px-4 py-3"><svg class="w-4 h-4 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><div><p class="text-xs font-semibold text-slate-200">WhatsApp Web</p><p class="text-xs text-slate-500">Direct connection to WhatsApp's servers — session authenticated locally</p></div></div>
+                <div class="flex items-start gap-3 bg-slate-800/40 rounded-lg px-4 py-3"><svg class="w-4 h-4 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><div><p class="text-xs font-semibold text-slate-200">GitHub Releases</p><p class="text-xs text-slate-500">Only checks a version number — no personal data involved</p></div></div>
+                <div class="flex items-start gap-3 bg-slate-800/40 rounded-lg px-4 py-3"><svg class="w-4 h-4 text-green-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><div><p class="text-xs font-semibold text-slate-200">License server</p><p class="text-xs text-slate-500">With a Pro key, it receives only the key, once a day</p></div></div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="bg-slate-900/60 border border-white/5 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-5 py-4 text-sm font-medium text-slate-200 hover:text-white transition-colors">
+            <span>How does automatic update work?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>TrueContact uses an <strong class="text-slate-200">OTA (Over-The-Air)</strong> update system — silent, automatic and secure. You don't need to do anything.</p>
+              <ol class="space-y-2">
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-violet-950 rounded-full flex items-center justify-center text-[9px] font-black text-violet-400 shrink-0 mt-0.5">1</span><span>When the app starts, it <strong class="text-slate-200">quietly checks</strong> if a newer version exists</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-violet-950 rounded-full flex items-center justify-center text-[9px] font-black text-violet-400 shrink-0 mt-0.5">2</span><span>If a new version is found, it <strong class="text-slate-200">downloads in the background</strong> without interrupting your work</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-violet-950 rounded-full flex items-center justify-center text-[9px] font-black text-violet-400 shrink-0 mt-0.5">3</span><span>A <strong class="text-slate-200">discreet notification</strong> asks if you want to install now or on next launch</span></li>
+                <li class="flex gap-3 text-xs"><span class="w-5 h-5 bg-violet-950 rounded-full flex items-center justify-center text-[9px] font-black text-violet-400 shrink-0 mt-0.5">4</span><span>The update is installed and the app <strong class="text-slate-200">restarts automatically</strong></span></li>
+              </ol>
+            </div>
+          </div>
+        </details>
+
+      </div>
+      <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">More questions</h3>
+      <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How does the WhatsApp session work — is it secure?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>When you connect WhatsApp through the QR Code, a <strong class="text-slate-200">local session file</strong> is generated on your computer. This file keeps the authentication without needing to enter credentials repeatedly.</p>
+              <div class="grid sm:grid-cols-2 gap-2">
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p><code class="text-[10px]">~/Library/Application Support/truecontact/whatsapp-session/</code></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p><code class="text-[10px]">%APPDATA%\truecontact\whatsapp-session\</code></div>
+              </div>
+              <div class="callout callout-warn text-xs text-slate-400">
+                <strong class="text-amber-400">Warning:</strong> Never share this folder with anyone. Anyone with access to these files can send messages in your name. If you suspect compromise, go to <strong class="text-slate-300">WhatsApp → Settings → Linked Devices</strong> and remove the TrueContact session.
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Are updates safe?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Yes. Each update file is <strong class="text-slate-200">cryptographically signed</strong> before being published. TrueContact verifies this signature before installing any update — if the signature doesn't match, the update is <strong class="text-red-400">automatically rejected</strong>. This protects you against corrupted or tampered files.</p>
+              <div class="callout text-xs text-slate-400"><strong class="text-indigo-300">Technical note:</strong> Updates are published in the public repository <code>osnipassos/truecontact-releases</code>. Source code is never published in that repository — only compiled and signed binaries.</div>
+              <p class="text-xs text-slate-500">You can always see the installed version in <strong class="text-slate-300">Settings → About TrueContact</strong>, at the bottom of the page.</p>
+            </div>
+          </div>
+        </details>
+
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>How do I delete all data and start from scratch?</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Go to <strong class="text-slate-300">Settings → General Settings → Reset database</strong>. TrueContact goes back to a freshly installed state and the setup wizard reappears:</p>
+              <ul class="space-y-1 text-slate-500 text-xs list-disc list-inside">
+                <li><strong class="text-slate-300">Deleted:</strong> all contacts, groups, queues, change history, message history and scheduled messages.</li>
+                <li><strong class="text-slate-300">Disconnected:</strong> iCloud, Google, WhatsApp, LinkedIn, Facebook, Instagram, X and the PeopleDataLabs key.</li>
+                <li><strong class="text-slate-300">Kept as is:</strong> your preferences (limits, normalization lists, schedule, language) and message templates.</li>
+              </ul>
+              <p>To avoid an accidental click, you have to type <strong class="text-slate-300">RESET</strong> to confirm.</p>
+              <p><strong class="text-slate-200">Nothing is deleted in iCloud or Google</strong> — only TrueContact's local database. When you reconnect your accounts, the contacts are imported from them again.</p>
+              <p>Before deleting, TrueContact saves a full copy of the current database in the same folder, named <code>truecontact.db.backup-antes-do-reset-&lt;date&gt;</code> — only the most recent one is kept. To roll back: with TrueContact closed, delete <code>truecontact.db-wal</code> and <code>truecontact.db-shm</code> (if present) and rename the copy to <code>truecontact.db</code>.</p>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- SUPORTE -->
+    <div class="bg-indigo-950/40 border border-indigo-800/30 rounded-2xl p-6 text-center">
+      <p class="text-sm font-medium text-slate-300 mb-1">Didn't find an answer?</p>
+      <p class="text-xs text-slate-500 mb-4">Open an issue on GitHub and we'll respond as soon as possible.</p>
+      <a href="https://github.com/osnipassos/truecontact-releases/issues" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"></path></svg>
+        <span>Open GitHub Issue</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 py-8 text-center text-sm text-slate-600">
+    <p>
+      © <span id="ano"></span> TrueContact ·
+      <a href="/en/" class="hover:text-slate-400 transition-colors">Home</a>
+      ·
+      <a href="/en/privacy/" class="hover:text-slate-400 transition-colors">Privacy</a>
+      ·
+      <a href="/en/terms/" class="hover:text-slate-400 transition-colors">Terms</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+  <script src="/assets/lang.js"></script>
+</body></html>
