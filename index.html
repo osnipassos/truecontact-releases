@@ -389,298 +389,89 @@
       </div>
     </div>
 
-    <!-- Feature 2: LinkedIn enrichment -->
-    <div class="grid sm:grid-cols-2 gap-12 items-center">
-      <div class="order-2 sm:order-1 bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
-        <div class="flex items-center justify-between mb-4">
-          <p class="text-xs font-bold text-white" data-pt="Enriquecimento LinkedIn" data-en="LinkedIn Enrichment">Enriquecimento LinkedIn</p>
-          <span class="px-2 py-0.5 bg-blue-950/60 rounded-full text-[10px] text-blue-400 border border-blue-900/40" data-pt="Automático" data-en="Automatic">Automático</span>
-        </div>
-        <div class="space-y-3">
-          <div class="bg-slate-800/60 rounded-xl p-4 border border-white/5">
-            <div class="flex items-center gap-3 mb-3">
-              <img src="https://i.pravatar.cc/80?img=15" alt="" class="w-10 h-10 rounded-full object-cover shrink-0">
-              <div>
-                <p class="text-xs font-bold text-white">Ricardo Alves</p>
-                <p class="text-[10px] text-slate-400" data-pt="Antes: sem informação" data-en="Before: no information">Antes: sem informação</p>
-              </div>
-            </div>
-            <div class="grid grid-cols-2 gap-2 text-[10px]">
-              <div class="bg-slate-700/40 rounded-lg p-2">
-                <p class="text-slate-500 mb-0.5" data-pt="Cargo" data-en="Job Title">Cargo</p>
-                <p class="text-indigo-300 font-medium" data-pt="Eng. de Software" data-en="Software Eng.">Eng. de Software</p>
-              </div>
-              <div class="bg-slate-700/40 rounded-lg p-2">
-                <p class="text-slate-500 mb-0.5" data-pt="Empresa" data-en="Company">Empresa</p>
-                <p class="text-indigo-300 font-medium">Nexum Tech</p>
-              </div>
-              <div class="bg-slate-700/40 rounded-lg p-2">
-                <p class="text-slate-500 mb-0.5">LinkedIn</p>
-                <p class="text-blue-400 font-medium">linkedin.com/in/...</p>
-              </div>
-              <div class="bg-slate-700/40 rounded-lg p-2">
-                <p class="text-slate-500 mb-0.5" data-pt="Foto" data-en="Photo">Foto</p>
-                <p class="text-green-400 font-medium" data-pt="Importada ✓" data-en="Imported ✓">Importada ✓</p>
-              </div>
+    <!-- Feature 2: Fontes de enriquecimento (principais + outras) -->
+    <div id="fontes" class="scroll-mt-24">
+      <div class="text-center mb-10">
+        <div class="inline-flex items-center gap-2 bg-indigo-950/50 border border-indigo-800/40 rounded-full px-3 py-1 text-xs font-semibold text-indigo-300 mb-5"><span data-pt="Fontes" data-en="Sources">Fontes</span></div>
+        <h2 class="text-3xl font-extrabold mb-4"><span data-pt="Enriquecimento" data-en="Automatic">Enriquecimento</span> <span class="gradient-text" data-pt="automático" data-en="enrichment">automático</span></h2>
+        <p class="text-slate-400 leading-relaxed max-w-2xl mx-auto" data-pt="Conecte as redes que você usa. O TrueContact encontra cada pessoa pelo telefone, e‑mail ou perfil e completa o que falta, sem apagar o que você escreveu." data-en="Connect the networks you use. TrueContact finds each person by phone, email or profile and fills in what is missing, without erasing what you wrote.">Conecte as redes que você usa. O TrueContact encontra cada pessoa pelo telefone, e‑mail ou perfil e completa o que falta, sem apagar o que você escreveu.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#3B9AE822;color:#3B9AE8"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">LinkedIn</h3>
+              <p class="text-xs text-slate-400" data-pt="O perfil profissional" data-en="The professional profile">O perfil profissional</p>
             </div>
           </div>
-          <p class="text-[10px] text-center text-slate-600" data-pt="↑ Dados enriquecidos automaticamente via LinkedIn" data-en="↑ Data automatically enriched via LinkedIn">↑ Dados enriquecidos automaticamente via LinkedIn</p>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Cargo, empresa e foto sempre atualizados" data-en="Job title, company and photo always up to date">Cargo, empresa e foto sempre atualizados</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Telefones, e-mails e sites do perfil" data-en="Phones, emails and websites from the profile">Telefones, e-mails e sites do perfil</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Data em que vocês se conectaram" data-en="The date you connected">Data em que vocês se conectaram</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Avisa de mudanças de cargo, convites e aniversários" data-en="Alerts for job changes, invitations and birthdays">Avisa de mudanças de cargo, convites e aniversários</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#4A93F822;color:#4A93F8"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">Facebook</h3>
+              <p class="text-xs text-slate-400" data-pt="Seus amigos" data-en="Your friends">Seus amigos</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Foto, cidade e aniversário" data-en="Photo, city and birthday">Foto, cidade e aniversário</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Telefone, e-mail e relacionamentos" data-en="Phone, email and relationships">Telefone, e-mail e relacionamentos</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Desde quando vocês são amigos" data-en="How long you have been friends">Desde quando vocês são amigos</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Avisa de mudanças de emprego e solicitações pendentes" data-en="Alerts for job changes and pending requests">Avisa de mudanças de emprego e solicitações pendentes</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#25D36622;color:#25D366"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">WhatsApp</h3>
+              <p class="text-xs text-slate-400" data-pt="Pelo número que você já tem" data-en="From the number you already have">Pelo número que você já tem</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Foto de perfil em alta resolução" data-en="High-resolution profile photo">Foto de perfil em alta resolução</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Contas comerciais: e-mail, endereço, site e redes" data-en="Business accounts: email, address, website and socials">Contas comerciais: e-mail, endereço, site e redes</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Conversas novas viram contatos, já com o nome" data-en="New chats become contacts, already named">Conversas novas viram contatos, já com o nome</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Números sem WhatsApp são identificados" data-en="Numbers without WhatsApp are flagged">Números sem WhatsApp são identificados</span></li>
+          </ul>
+        </div>
+        <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:#F0558F22;color:#F0558F"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></span>
+            <div>
+              <h3 class="text-base font-bold text-white">Instagram</h3>
+              <p class="text-xs text-slate-400" data-pt="Quem você segue" data-en="Who you follow">Quem você segue</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5">
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Foto, bio e sites" data-en="Photo, bio and websites">Foto, bio e sites</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Quem você segue vira contato" data-en="People you follow become contacts">Quem você segue vira contato</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Ou só os Amigos Próximos, se preferir" data-en="Or just your Close Friends, if you prefer">Ou só os Amigos Próximos, se preferir</span></li>
+            <li class="flex items-start gap-2.5 text-sm text-slate-300"><svg class="w-4 h-4 mt-0.5 text-green-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg><span data-pt="Nome e foto que você já tem não são trocados" data-en="The name and photo you already have are kept">Nome e foto que você já tem não são trocados</span></li>
+          </ul>
         </div>
       </div>
-      <div class="order-1 sm:order-2">
-        <div class="inline-flex items-center gap-2 bg-blue-950/50 border border-blue-800/40 rounded-full px-3 py-1 text-xs font-semibold text-blue-300 mb-5">
-          <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn Radar
+      <div class="mt-10">
+        <h3 class="text-sm font-semibold text-slate-400 text-center mb-5" data-pt="Outras fontes" data-en="Other sources">Outras fontes</h3>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4">
+          <div><p class="text-xs font-semibold text-slate-300">X</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Foto, bio e site" data-en="Photo, bio and website">Foto, bio e site</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Telegram</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Nome, foto, aniversário e @" data-en="Name, photo, birthday and handle">Nome, foto, aniversário e @</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">TikTok</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Nome, foto e site da bio" data-en="Name, photo and bio link">Nome, foto e site da bio</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Goodreads</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Foto, cidade e site" data-en="Photo, city and website">Foto, cidade e site</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Duolingo</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Nome, perfil e data de entrada" data-en="Name, profile and join date">Nome, perfil e data de entrada</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Gravatar</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Perfis a partir do e-mail" data-en="Profiles from the email">Perfis a partir do e-mail</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">Linktree</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Redes a partir dos links" data-en="Networks from the links">Redes a partir dos links</p></div>
+          <div><p class="text-xs font-semibold text-slate-300">People Data Labs</p><p class="text-xs text-slate-500 mt-0.5" data-pt="Redes a partir do telefone ou e-mail" data-en="Networks from the phone or email">Redes a partir do telefone ou e-mail</p></div>
         </div>
-        <h2 class="text-3xl font-extrabold mb-4"><span data-pt="Enriquecimento" data-en="Enrichment">Enriquecimento</span> <span class="gradient-text" data-pt="automático" data-en="automatic">automático</span></h2>
-        <p class="text-slate-400 leading-relaxed mb-6"
-           data-pt="O TrueContact visita o perfil do LinkedIn de cada contato e importa cargo, empresa, foto, sites, telefones e e-mails do modal de contato, e a data em que vocês se conectaram. Perfis são reconferidos periodicamente, e os radares de convites, mudanças de cargo e aniversários rodam todo dia. Sem você fazer nada."
-           data-en="TrueContact visits each contact's LinkedIn profile and imports job title, company, photo, websites, the phones and e-mails from the contact modal, and the date you connected. Profiles are rechecked periodically, and the invitation, job change and birthday radars run every day. Without you doing anything.">
-          O TrueContact visita o perfil do LinkedIn de cada contato e importa cargo, empresa, foto, sites, telefones e e-mails do modal de contato, e a data em que vocês se conectaram. Perfis são reconferidos periodicamente, e os radares de convites, mudanças de cargo e aniversários rodam todo dia. Sem você fazer nada.</p>
-        <ul class="space-y-3">
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Cargo e empresa sempre atualizados" data-en="Job title and company always up to date">Cargo e empresa sempre atualizados</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Alertas de mudança de cargo" data-en="Job change alerts">Alertas de mudança de cargo</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Fotos de perfil importadas para o iCloud" data-en="Profile photos imported to iCloud">Fotos de perfil importadas para o iCloud</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Novos contatos detectados automaticamente" data-en="New contacts detected automatically">Novos contatos detectados automaticamente</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Convites recebidos e aniversários do LinkedIn no painel do dia" data-en="Received invitations and LinkedIn birthdays on the day's panel">Convites recebidos e aniversários do LinkedIn no painel do dia</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Leitura interrompida nunca apaga nada: salva o que leu e tenta de novo" data-en="An interrupted read never deletes anything: it saves what it read and retries">Leitura interrompida nunca apaga nada: salva o que leu e tenta de novo</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="O nome oficial da pessoa vem do LinkedIn; a foto do LinkedIn é a preferencial" data-en="The person's official name comes from LinkedIn; the LinkedIn photo is the preferred one">O nome oficial da pessoa vem do LinkedIn; a foto do LinkedIn é a preferencial</span>
-          </li>
-        </ul>
       </div>
-    </div>
-
-    <!-- Feature 2a: Outras fontes -->
-    <div class="grid sm:grid-cols-2 gap-12 items-center">
-      <div>
-        <div class="inline-flex items-center gap-2 bg-pink-950/50 border border-pink-800/40 rounded-full px-3 py-1 text-xs font-semibold text-pink-300 mb-5">
-          <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-          <span data-pt="Outras fontes" data-en="Other sources">Outras fontes</span>
-        </div>
-        <h2 class="text-3xl font-extrabold mb-4"><span data-pt="Suas redes," data-en="Your networks,">Suas redes,</span> <span class="gradient-text" data-pt="uma agenda" data-en="one address book">uma agenda</span></h2>
-        <p class="text-slate-400 leading-relaxed mb-6"
-           data-pt="Instagram, X, Goodreads, TikTok, Duolingo e Telegram completam a ficha de quem já está na agenda e transformam em contato quem você segue. Gravatar, Linktree e o People Data Labs descobrem perfis a partir de um e-mail, de um link ou de um telefone. Cada fonte tem ritmo, limites e pausas próprios, e nenhuma delas troca o nome ou a foto que você já tem."
-           data-en="Instagram, X, Goodreads, TikTok, Duolingo and Telegram complete the record of people already in your address book and turn who you follow into contacts. Gravatar, Linktree and People Data Labs discover profiles from an e-mail, a link or a phone number. Each source has its own pace, limits and pauses, and none of them replaces the name or photo you already have.">
-          Instagram, X, Goodreads, TikTok, Duolingo e Telegram completam a ficha de quem já está na agenda e transformam em contato quem você segue. Gravatar, Linktree e o People Data Labs descobrem perfis a partir de um e-mail, de um link ou de um telefone. Cada fonte tem ritmo, limites e pausas próprios, e nenhuma delas troca o nome ou a foto que você já tem.
-        </p>
-        <ul class="space-y-3">
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Quem você segue vira contato; quem você exclui no TikTok deixa de ser seguido" data-en="Who you follow becomes a contact; who you delete on TikTok gets unfollowed">Quem você segue vira contato; quem você exclui no TikTok deixa de ser seguido</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Nome de rede só preenche contato novo; a foto do LinkedIn é a preferencial" data-en="A network name only fills a new contact; the LinkedIn photo is preferred">Nome de rede só preenche contato novo; a foto do LinkedIn é a preferencial</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Filtros Com / Sem por fonte na lista de contatos" data-en="With / Without filters per source in the contact list">Filtros Com / Sem por fonte na lista de contatos</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Toda fonte é opcional e pode ser pausada a qualquer momento" data-en="Every source is optional and can be paused at any time">Toda fonte é opcional e pode ser pausada a qualquer momento</span>
-          </li>
-        </ul>
-        <a href="#fontes" class="inline-flex items-center gap-1 mt-6 text-sm font-semibold text-indigo-400 hover:text-indigo-300 transition-colors"><span data-pt="Ver as dez fontes em detalhe" data-en="See all ten sources in detail">Ver as dez fontes em detalhe</span> →</a>
-      </div>
-      <div class="bg-slate-900/60 border border-white/5 rounded-2xl p-6 card-glow">
-        <div class="flex items-center justify-between mb-4">
-          <p class="text-xs font-bold text-white" data-pt="Fontes conectadas" data-en="Connected sources">Fontes conectadas</p>
-          <p class="text-[10px] text-green-400">● <span data-pt="Ciclo de 30 min" data-en="30-min cycle">Ciclo de 30 min</span></p>
-        </div>
-        <div class="space-y-2">
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
-            <span class="w-2 h-2 rounded-full bg-pink-500 shrink-0"></span>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Instagram</p><p class="text-[10px] text-slate-400" data-pt="Quem você segue, ou só os Amigos Próximos, vira contato" data-en="Who you follow, or just your Close Friends, becomes a contact">Quem você segue, ou só os Amigos Próximos, vira contato</p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
-            <span class="w-2 h-2 rounded-full bg-slate-200 shrink-0"></span>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">X</p><p class="text-[10px] text-slate-400" data-pt="Só quem o X confirma que você segue; nunca as sugestões" data-en="Only who X confirms you follow; never the suggestions">Só quem o X confirma que você segue; nunca as sugestões</p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
-            <span class="w-2 h-2 rounded-full bg-cyan-400 shrink-0"></span>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">TikTok</p><p class="text-[10px] text-slate-400" data-pt="2.067 seguidos lidos da lista, sem visitar perfil; unfollow ao excluir" data-en="2,067 followed read from the list, no profile visits; unfollow on delete">2.067 seguidos lidos da lista, sem visitar perfil; unfollow ao excluir</p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
-            <span class="w-2 h-2 rounded-full bg-amber-600 shrink-0"></span>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Goodreads</p><p class="text-[10px] text-slate-400" data-pt="156 amigos, com cidade e a estante de livros" data-en="156 friends, with city and bookshelf">156 amigos, com cidade e a estante de livros</p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
-            <span class="w-2 h-2 rounded-full bg-green-500 shrink-0"></span>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Duolingo</p><p class="text-[10px] text-slate-400" data-pt="Quem você segue e desde quando" data-en="Who you follow and since when">Quem você segue e desde quando</p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
-            <span class="w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Telegram</p><p class="text-[10px] text-slate-400" data-pt="Nome, foto e @ casados pelo telefone" data-en="Name, photo and handle matched by phone">Nome, foto e @ casados pelo telefone</p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-xl px-3 py-2.5">
-            <span class="w-2 h-2 rounded-full bg-indigo-400 shrink-0"></span>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Gravatar · Linktree · PDL</p><p class="text-[10px] text-slate-400" data-pt="Perfis descobertos pelo e-mail, pelos links e pela busca paga" data-en="Profiles discovered via e-mail, links and the paid lookup">Perfis descobertos pelo e-mail, pelos links e pela busca paga</p></div>
-          </div>
-        </div>
-        <p class="text-[10px] text-center text-slate-600 mt-4" data-pt="↑ Cada pessoa é encontrada pelo telefone, e-mail ou perfil antes de ser criada" data-en="↑ Every person is matched by phone, e-mail or profile before being created">↑ Cada pessoa é encontrada pelo telefone, e-mail ou perfil antes de ser criada</p>
-      </div>
-    </div>
-
-    <!-- Feature 2b: Facebook enrichment -->
-    <div class="grid sm:grid-cols-2 gap-12 items-center">
-      <div>
-        <div class="inline-flex items-center gap-2 bg-blue-950/50 border border-blue-800/40 rounded-full px-3 py-1 text-xs font-semibold text-blue-300 mb-5">
-          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          <span data-pt="Facebook" data-en="Facebook">Facebook</span>
-        </div>
-        <h2 class="text-3xl font-extrabold mb-4"><span data-pt="Agora também pelo" data-en="Now also from">Agora também pelo</span> <span class="gradient-text">Facebook</span></h2>
-        <p class="text-slate-400 leading-relaxed mb-6"
-           data-pt="A mesma automação que já existia no LinkedIn, agora na sua lista de amigos. O TrueContact visita os perfis, importa o que está público e avisa quando alguém troca de emprego ou faz aniversário."
-           data-en="The same automation that already existed for LinkedIn, now on your friends list. TrueContact visits the profiles, imports what is public and alerts you when someone changes jobs or has a birthday.">
-          A mesma automação que já existia no LinkedIn, agora na sua lista de amigos. O TrueContact visita os perfis,
-          importa o que está público e avisa quando alguém troca de emprego ou faz aniversário.
-        </p>
-        <ul class="space-y-3">
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Varredura diária de amigos e solicitações pendentes" data-en="Daily scan of friends and pending requests">Varredura diária de amigos e solicitações pendentes</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Telefone, e-mail e relacionamentos extraídos do perfil" data-en="Phone, email and relationships pulled from the profile">Telefone, e-mail e relacionamentos extraídos do perfil</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Radar de aniversários e mudanças de emprego" data-en="Birthday and job change radar">Radar de aniversários e mudanças de emprego</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Perfis memorializados e páginas de empresa reconhecidos" data-en="Memorialized profiles and company Pages recognized">Perfis memorializados e páginas de empresa reconhecidos</span>
-          </li>
-        </ul>
-      </div>
-
-      <div class="bg-slate-900/80 border border-white/10 rounded-2xl p-5 card-glow">
-        <div class="flex items-center gap-2 mb-4">
-          <div class="w-7 h-7 rounded-lg bg-[#1877F2]/20 flex items-center justify-center">
-            <svg class="w-4 h-4 text-[#1877F2]" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          </div>
-          <div>
-            <p class="text-xs font-bold text-white" data-pt="Radar de Amigos" data-en="Friends Radar">Radar de Amigos</p>
-            <p class="text-[10px] text-green-400">● <span data-pt="Varredura diária" data-en="Daily scan">Varredura diária</span></p>
-          </div>
-        </div>
-        <div class="space-y-2">
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <div class="w-7 h-7 rounded-full bg-gradient-to-br from-blue-500 to-indigo-600 shrink-0"></div>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Rafael Souza</p><p class="text-[10px] text-blue-400">→ <span data-pt="Foto e cidade importadas" data-en="Photo and city imported">Foto e cidade importadas</span></p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <div class="w-7 h-7 rounded-full bg-gradient-to-br from-emerald-500 to-teal-600 shrink-0"></div>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Patrícia Nunes</p><p class="text-[10px] text-blue-400">→ <span data-pt="Amigos desde 2011" data-en="Friends since 2011">Amigos desde 2011</span></p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <div class="w-7 h-7 rounded-full bg-gradient-to-br from-amber-500 to-orange-600 shrink-0"></div>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Diego Moreira</p><p class="text-[10px] text-amber-400">↑ <span data-pt="Mudou de emprego" data-en="Changed jobs">Mudou de emprego</span></p></div>
-          </div>
-          <div class="flex items-center gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <div class="w-7 h-7 rounded-full bg-gradient-to-br from-fuchsia-500 to-pink-600 shrink-0"></div>
-            <div class="flex-1 min-w-0"><p class="text-xs font-semibold text-slate-200">Camila Prado</p><p class="text-[10px] text-slate-400">◷ <span data-pt="Solicitação enviada — aguardando" data-en="Request sent — pending">Solicitação enviada — aguardando</span></p></div>
-          </div>
-        </div>
-        <p class="text-[10px] text-slate-600 mt-3 text-center"
-           data-pt="Ritmo controlado: poucos perfis por ciclo, para não acionar bloqueios"
-           data-en="Throttled pace: a few profiles per cycle, to avoid triggering blocks">Ritmo controlado: poucos perfis por ciclo, para não acionar bloqueios</p>
-      </div>
-    </div>
-
-    <!-- Feature 2c: Enriquecimento WhatsApp -->
-    <div class="grid sm:grid-cols-2 gap-12 items-center">
-      <div class="bg-slate-900/80 border border-white/10 rounded-2xl p-5 card-glow order-2 sm:order-1">
-        <div class="flex items-center gap-2 mb-4">
-          <div class="w-7 h-7 rounded-lg bg-[#25D366]/20 flex items-center justify-center">
-            <svg class="w-4 h-4 text-[#25D366]" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          </div>
-          <div>
-            <p class="text-xs font-bold text-white" data-pt="Perfil comercial lido" data-en="Business profile read">Perfil comercial lido</p>
-            <p class="text-[10px] text-slate-500">+55 48 99125-1454</p>
-          </div>
-        </div>
-        <div class="space-y-2">
-          <div class="flex items-center justify-between gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <p class="text-[9px] text-slate-500 uppercase tracking-wider shrink-0" data-pt="Nome" data-en="Name">Nome</p>
-            <p class="text-[10px] text-slate-200 font-medium truncate">AdB Assessoria do Bem</p>
-          </div>
-          <div class="flex items-center justify-between gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <p class="text-[9px] text-slate-500 uppercase tracking-wider shrink-0" data-pt="E-mail" data-en="Email">E-mail</p>
-            <p class="text-[10px] text-slate-200 font-medium truncate">contato@adbassessoria.com.br</p>
-          </div>
-          <div class="flex items-center justify-between gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <p class="text-[9px] text-slate-500 uppercase tracking-wider shrink-0" data-pt="Endereço" data-en="Address">Endereço</p>
-            <p class="text-[10px] text-slate-200 font-medium truncate">Florianópolis, SC</p>
-          </div>
-          <div class="flex items-center justify-between gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <p class="text-[9px] text-slate-500 uppercase tracking-wider shrink-0" data-pt="Site" data-en="Website">Site</p>
-            <p class="text-[10px] text-slate-200 font-medium truncate">adbassessoria.com.br</p>
-          </div>
-          <div class="flex items-center justify-between gap-3 bg-slate-800/50 rounded-lg px-3 py-2">
-            <p class="text-[9px] text-slate-500 uppercase tracking-wider shrink-0" data-pt="Sociais" data-en="Socials">Sociais</p>
-            <p class="text-[10px] text-[#1877F2] font-medium truncate">Facebook · Instagram</p>
-          </div>
-        </div>
-        <p class="text-[10px] text-slate-600 mt-3 text-center"
-           data-pt="Tudo entra como sugestão — os seus dados manuais continuam intactos"
-           data-en="Everything comes in as a suggestion — your manual data stays intact">Tudo entra como sugestão — os seus dados manuais continuam intactos</p>
-      </div>
-
-      <div class="order-1 sm:order-2">
-        <div class="inline-flex items-center gap-2 bg-emerald-950/50 border border-emerald-800/40 rounded-full px-3 py-1 text-xs font-semibold text-emerald-300 mb-5">
-          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          <span data-pt="WhatsApp" data-en="WhatsApp">WhatsApp</span>
-        </div>
-        <h2 class="text-3xl font-extrabold mb-4"><span data-pt="O WhatsApp também" data-en="WhatsApp">O WhatsApp também</span> <span class="gradient-text" data-pt="enriquece" data-en="enriches too">enriquece</span></h2>
-        <p class="text-slate-400 leading-relaxed mb-6"
-           data-pt="Ele deixou de ser só o canal de saída. O WhatsApp devolve a foto de perfil em alta resolução e, nas contas comerciais, o e-mail, o endereço, o site e os perfis de Facebook e Instagram do negócio — tudo pelo número que você já tinha na agenda."
-           data-en="It is no longer just the outbound channel. WhatsApp returns the high-resolution profile photo and, on business accounts, the email, address, website and the business's Facebook and Instagram profiles — all from the number already in your address book.">
-          Ele deixou de ser só o canal de saída. O WhatsApp devolve a foto de perfil em alta resolução e, nas contas
-          comerciais, o e-mail, o endereço, o site e os perfis de Facebook e Instagram do negócio — tudo pelo número
-          que você já tinha na agenda.
-        </p>
-        <ul class="space-y-3">
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Foto de perfil em alta resolução" data-en="High-resolution profile photo">Foto de perfil em alta resolução</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Contas comerciais: e-mail, endereço, site e sociais" data-en="Business accounts: email, address, website and socials">Contas comerciais: e-mail, endereço, site e sociais</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Conversas novas viram contatos, já com o nome" data-en="New chats become contacts, already named">Conversas novas viram contatos, já com o nome</span>
-          </li>
-          <li class="flex items-start gap-3 text-sm text-slate-300">
-            <span class="mt-0.5 w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center shrink-0"><svg class="w-3 h-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>
-            <span data-pt="Números sem WhatsApp são rotulados automaticamente" data-en="Numbers without WhatsApp are labeled automatically">Números sem WhatsApp são rotulados automaticamente</span>
-          </li>
-        </ul>
-      </div>
+      <p class="text-xs text-slate-500 text-center mt-10 max-w-2xl mx-auto" data-pt="Toda fonte é opcional, tem seu próprio ritmo e pode ser pausada a qualquer momento. Ninguém é duplicado." data-en="Every source is optional, runs at its own pace and can be paused at any time. Nobody gets duplicated.">Toda fonte é opcional, tem seu próprio ritmo e pode ser pausada a qualquer momento. Ninguém é duplicado.</p>
     </div>
 
     <!-- Feature 3: Aniversários e WhatsApp -->
@@ -988,7 +779,6 @@
 
   </section>
 
-  <!-- FONTES -->
   <!-- FEATURE: RÉGUAS DE COMUNICAÇÃO (CRM no WhatsApp) -->
   <section id="reguas" class="max-w-6xl mx-auto px-6 pb-24 scroll-mt-20">
     <div class="grid sm:grid-cols-2 gap-12 items-center">
@@ -1041,100 +831,6 @@
     </div>
   </section>
 
-  <section id="fontes" class="max-w-6xl mx-auto px-6 py-20 scroll-mt-20">
-    <div class="text-center mb-12">
-      <div class="inline-flex items-center gap-2 bg-indigo-950/50 border border-indigo-800/40 rounded-full px-3 py-1 text-xs font-semibold text-indigo-300 mb-5">
-        <span data-pt="Fontes" data-en="Sources">Fontes</span>
-      </div>
-      <h2 class="text-3xl font-extrabold mb-3"
-          data-pt="Dez fontes, <span class='gradient-text'>um só contato</span>"
-          data-en="Ten sources, <span class='gradient-text'>one single contact</span>">Dez fontes, <span class="gradient-text">um só contato</span></h2>
-      <p class="text-slate-400 max-w-2xl mx-auto"
-         data-pt="Conecte as redes que você usa. O TrueContact encontra cada pessoa pelo telefone, e-mail ou perfil, completa o que falta sem apagar o que você escreveu e leva tudo para o iCloud e o Google."
-         data-en="Connect the networks you use. TrueContact finds each person by phone, email or profile, fills in what is missing without erasing what you wrote, and takes everything to iCloud and Google.">Conecte as redes que você usa. O TrueContact encontra cada pessoa pelo telefone, e-mail ou perfil, completa o que falta sem apagar o que você escreveu e leva tudo para o iCloud e o Google.</p>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#0A66C222;color:#0A66C2;border:1px solid #0A66C255">in</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">LinkedIn</p>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Cargo, empresa, foto e aniversário — e avisa quando alguém troca de emprego ou aceita seu convite." data-en="Job title, company, photo and birthday — and alerts you when someone changes jobs or accepts your invite.">Cargo, empresa, foto e aniversário — e avisa quando alguém troca de emprego ou aceita seu convite.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#1877F222;color:#1877F2;border:1px solid #1877F255">f</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">Facebook</p>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Foto, aniversário, cidade e desde quando vocês são amigos." data-en="Photo, birthday, city and how long you have been friends.">Foto, aniversário, cidade e desde quando vocês são amigos.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#E1306C22;color:#E1306C;border:1px solid #E1306C55">IG</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">Instagram</p>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Foto, bio e sites. Quem você segue — ou só os Amigos Próximos — vira contato." data-en="Photo, bio and websites. People you follow — or just Close Friends — become contacts.">Foto, bio e sites. Quem você segue — ou só os Amigos Próximos — vira contato.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#e2e8f022;color:#e2e8f0;border:1px solid #e2e8f055">X</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">X</p>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Foto, bio e site dos perfis que você já tem na agenda." data-en="Photo, bio and website for the profiles already in your address book.">Foto, bio e site dos perfis que você já tem na agenda.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#25D36622;color:#25D366;border:1px solid #25D36655">W</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">WhatsApp</p>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Foto em alta resolução, dados de contas comerciais e quais números estão ativos." data-en="High-resolution photo, business account details and which numbers are active.">Foto em alta resolução, dados de contas comerciais e quais números estão ativos.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#26A5E422;color:#26A5E4;border:1px solid #26A5E455">T</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">Telegram</p>
-            <span class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300" data-pt="Nova" data-en="New">Nova</span>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Nome, foto, aniversário, e-mails da bio e o link t.me — tudo casado pelo telefone." data-en="Name, photo, birthday, bio emails and the t.me link — all matched by phone number.">Nome, foto, aniversário, e-mails da bio e o link t.me — tudo casado pelo telefone.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#C9A26A22;color:#C9A26A;border:1px solid #C9A26A55">g</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">Goodreads</p>
-            <span class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300" data-pt="Nova" data-en="New">Nova</span>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Foto, site e cidade. Seus amigos e quem você segue viram contatos." data-en="Photo, website and city. Your friends and the readers you follow become contacts.">Foto, site e cidade. Seus amigos e quem você segue viram contatos.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#FE2C5522;color:#FE2C55;border:1px solid #FE2C5555">♪</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">TikTok</p>
-            <span class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300" data-pt="Nova" data-en="New">Nova</span>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Nome, foto e o site da bio. Quem você segue vira contato, e quem você exclui deixa de ser seguido, sem visitar perfil."
-               data-en="Name, photo and the bio link. Who you follow becomes a contact, and who you delete gets unfollowed, without visiting any profile.">Nome, foto e o site da bio. Quem você segue vira contato.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#58CC0222;color:#58CC02;border:1px solid #58CC0255">D</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">Duolingo</p>
-            <span class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300" data-pt="Nova" data-en="New">Nova</span>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Nome, perfil e a data em que a pessoa entrou. Quem você segue vira contato." data-en="Name, profile and the date they joined. People you follow become contacts.">Nome, perfil e a data em que a pessoa entrou. Quem você segue vira contato.</p>
-        </div>
-        <div class="card-glow bg-slate-900/60 border border-white/5 rounded-2xl p-5 hover:border-indigo-800/40 transition-all">
-          <div class="flex items-center gap-3 mb-3">
-            <span class="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-black shrink-0" style="background:#A78BFA22;color:#A78BFA;border:1px solid #A78BFA55">PDL</span>
-            <p class="text-sm font-semibold text-white flex-1 min-w-0">People Data Labs</p>
-            <span class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300" data-pt="Nova" data-en="New">Nova</span>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed" data-pt="Descobre o LinkedIn e outras redes de quem só tem telefone ou e-mail na agenda." data-en="Finds the LinkedIn and other networks of contacts that only have a phone or email.">Descobre o LinkedIn e outras redes de quem só tem telefone ou e-mail na agenda.</p>
-        </div>
-    </div>
-    <p class="text-xs text-slate-500 text-center mt-8 max-w-2xl mx-auto"
-       data-pt="Cada fonte é opcional e tem seu próprio ritmo, com pausas entre os perfis para não chamar atenção. Telefones e e-mails sempre passam primeiro pela busca: ninguém é duplicado."
-       data-en="Every source is optional and has its own pace, with pauses between profiles so it never looks automated. Phones and emails always go through the lookup first: nobody gets duplicated.">Cada fonte é opcional e tem seu próprio ritmo, com pausas entre os perfis para não chamar atenção. Telefones e e-mails sempre passam primeiro pela busca: ninguém é duplicado.</p>
-  </section>
 
   <!-- GRID DE FEATURES SECUNDÁRIAS -->
   <section class="bg-slate-900/30 border-y border-white/5">
