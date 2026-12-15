@@ -1,28 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://truecontacts.app/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/" />
+  </url>
+  <url>
+    <loc>https://truecontacts.app/en/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/" />
   </url>
   <url>
     <loc>https://truecontacts.app/help/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/help/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/help/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/help/" />
+  </url>
+  <url>
+    <loc>https://truecontacts.app/en/help/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/help/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/help/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/help/" />
   </url>
   <url>
     <loc>https://truecontacts.app/parceiros.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/parceiros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/parceiros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/parceiros.html" />
+  </url>
+  <url>
+    <loc>https://truecontacts.app/en/parceiros.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/parceiros.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/parceiros.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/parceiros.html" />
   </url>
   <url>
     <loc>https://truecontacts.app/privacy/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/privacy/" />
+  </url>
+  <url>
+    <loc>https://truecontacts.app/en/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/privacy/" />
   </url>
   <url>
     <loc>https://truecontacts.app/terms/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/terms/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/terms/" />
+  </url>
+  <url>
+    <loc>https://truecontacts.app/en/terms/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/terms/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/terms/" />
   </url>
 </urlset>
