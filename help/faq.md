@@ -7,40 +7,18 @@
 
 ## Índice
 
-1. [Primeiros Passos](#1-primeiros-passos)
-2. [Segurança e Privacidade](#2-segurança-e-privacidade)
-3. [Sincronização de Contatos](#3-sincronização-de-contatos)
-4. [Conectar o Google Contacts](#4-conectar-o-google-contacts)
-5. [Conectar as fontes sociais (LinkedIn, Facebook, Instagram, X, Goodreads, TikTok, Duolingo e PDL)](#5-conectar-as-fontes-sociais-linkedin-facebook-instagram-x-goodreads-tiktok-duolingo-e-pdl)
-6. [Conectar o WhatsApp e o Telegram](#6-conectar-o-whatsapp-e-o-telegram)
-7. [Templates e Automações](#7-templates-e-automações)
-8. [Operações em Lote e Indicadores](#8-operações-em-lote-e-indicadores)
-9. [Histórico e Reversão](#9-histórico-e-reversão)
-10. [Atualizações](#10-atualizações)
+1. [Primeiros passos](#1-primeiros-passos)
+2. [Sincronização iCloud e Google](#2-sincronização-icloud-e-google)
+3. [Fontes de enriquecimento](#3-fontes-de-enriquecimento)
+4. [Outras fontes](#4-outras-fontes)
+5. [Mensagens automáticas no WhatsApp](#5-mensagens-automáticas-no-whatsapp)
+6. [Merge, histórico e desfazer](#6-merge-histórico-e-desfazer)
+7. [Planos e licença](#7-planos-e-licença)
+8. [Segurança, privacidade e atualizações](#8-segurança-privacidade-e-atualizações)
 
 ---
 
-## 1. Primeiros Passos
-
-### Quanto custa? O que muda entre Grátis e Pro?
-
-O TrueContact é **grátis até 500 contatos com nome** (pessoas fora da lixeira; empresas não contam). Nessa faixa, tudo funciona: sincronização bidirecional iCloud + Google, enriquecimento pelas redes, merge inteligente, histórico e a mensagem de aniversário automática no WhatsApp.
-
-O **Pro** (US$ 9,90 por mês ou US$ 79 por ano; R$ 49,90 / R$ 399 no Brasil; € 8,90 / € 75 na Europa) libera **contatos ilimitados** e as **réguas de comunicação** no WhatsApp: sequências com vários passos, gatilhos (novo cargo, reconexão, inatividade, contato novo, datas com rótulo), mídia nas mensagens, relatório de entregas e reenvio automático. A régua de aniversário continua grátis.
-
-Toda instalação nova tem **14 dias de teste do Pro**, sem cartão. Assine em **Configurações → Plano** (o pagamento abre no navegador, pela Stripe) ou em [truecontacts.app/#planos](https://truecontacts.app/#planos). Não existe conta nem login: a licença é uma **chave** no formato `TC-XXXX-XXXX-XXXX-XXXX`, que vale em todos os seus dispositivos e vem na tela de confirmação e no rodapé de cada fatura por e-mail. Na tela de confirmação, **Abrir no TrueContact** abre o app já com a chave preenchida (basta clicar em Ativar); se o app não abrir, use **Copiar chave** e cole em Configurações → Plano. Cancele quando quiser em **Gerenciar assinatura**; reembolso integral em até 7 dias após o primeiro pagamento ([termos](https://truecontacts.app/terms#pagamento)).
-
-### O que acontece se eu passar de 500 contatos sem o Pro?
-
-Nada é apagado e o app continua abrindo. O que fica **pausado** é a automação: o ciclo de enriquecimento, o radar e o envio ao iCloud/Google, e as réguas (inclusive a de aniversário). Você continua vendo, editando e enriquecendo manualmente os contatos. O cabeçalho mostra um selo **Plano 🚨** e a aba **Configurações → Plano** diz quantos contatos contam. Ativando uma chave Pro (ou excluindo contatos até ficar abaixo de 500), tudo volta sozinho em até 1 minuto.
-
-### Perdi a chave da licença. Como recupero?
-
-Ela está no rodapé de **todas as faturas** que a Stripe mandou por e-mail. Se não achar, escreva para [suporte@truecontacts.app](mailto:suporte@truecontacts.app) com o e-mail usado no pagamento. A mesma chave pode ser colada em quantos computadores você usar.
-
-### O TrueContact vê os meus contatos por causa da assinatura?
-
-Não. O servidor de licenças guarda só a chave, o e-mail do pagamento, os identificadores da Stripe, o plano e a validade. O app fala com ele uma vez por dia, enviando apenas a chave. Contatos, mensagens, fotos e configurações continuam só no seu computador ([política de privacidade](https://truecontacts.app/privacy#licenca-pro)).
+## 1. Primeiros passos
 
 ### O que é o TrueContact?
 
@@ -104,79 +82,35 @@ Se preferir configurar manualmente:
 5. **Criar templates de aniversário** — defina as mensagens automáticas que o sistema vai enviar
 6. **Deixar rodar** — o TrueContact faz tudo o resto em segundo plano
 
+### O painel inicial
+
+Quando nenhum contato está selecionado, o TrueContact mostra o painel do dia, com três cards:
+
+- **Aniversariantes de Hoje** — quem faz aniversário hoje, com o botão de parabéns direto no card
+- **Sem Grupo** — contatos que ainda não foram classificados; o botão *Grupo* atribui um grupo ali mesmo, com os grupos usados recentemente no topo da lista
+- **Convite Pendente** — contatos com perfil do LinkedIn mas sem data de conexão, ou seja, convites que provavelmente ainda não foram aceitos. O botão de descartar tira da lista quem você não quer mais ver
+
+**Cartão Sem grupo:** abre em **Outras**, escondendo os contatos criados pelas listas do TikTok, Duolingo e Goodreads, que costumam ser muitos. O filtro por origem mostra cada rede com a contagem, e inclui o Telegram. Cada linha traz o chip da rede de onde o contato veio, o botão de grupo e um botão de excluir. Atribuir um grupo tira o contato da lista na hora. No celular, aniversariantes, contatos sem grupo e convites do LinkedIn ficam numa faixa no topo da lista, e cada um abre o cartão em tela cheia.
+
+### Indicadores de fila no cabeçalho
+
+O cabeçalho do TrueContact mostra badges coloridos indicando contatos aguardando sincronização:
+
+| Badge | Cor | Significado |
+|---|---|---|
+| Ícone LinkedIn | Azul LinkedIn | Contatos na fila de enriquecimento LinkedIn |
+| Ícone Facebook | Azul Facebook | Contatos na fila de enriquecimento Facebook |
+| Ícone Instagram, X, Goodreads, TikTok e Duolingo | Cor de cada rede | Perfis na fila de cada uma dessas fontes |
+| Ícone WhatsApp | Verde | Números aguardando verificação no WhatsApp |
+| Ícone Telegram | Azul Telegram | Números aguardando verificação no Telegram (só aparece quando há fila) |
+| Ícone Google | Azul Google | Contatos aguardando sincronização com o Google Contacts |
+| Ícone Apple | Cinza | Contatos aguardando sincronização com o iCloud |
+
+Quando há itens em fila, o ícone da respectiva rede anima com um efeito pulsante. Os badges desaparecem quando a fila é processada. Uma fonte **desconectada** aparece com ⚠️ ao lado do logo — a fila dela continua acumulando e será processada quando reconectar. **Clicar em qualquer badge** abre as Configurações direto na aba daquela fonte.
+
 ---
 
-## 2. Segurança e Privacidade
-
-### Como apagar todos os dados e começar do zero?
-
-Em **Configurações → Configurações Gerais → Resetar banco de dados**. O TrueContact volta ao estado de recém-instalado e o assistente de configuração reaparece:
-
-- **É apagado:** todos os contatos, grupos, filas, histórico de alterações, histórico de mensagens e mensagens agendadas.
-- **É desconectado:** iCloud, Google, WhatsApp, LinkedIn, Facebook e a chave do PeopleDataLabs.
-- **Continua como está:** suas preferências (limites, listas de normalização, agenda, idioma) e os modelos de mensagem.
-
-Para evitar um clique acidental, é preciso digitar **RESETAR** para confirmar.
-
-**Nada é apagado no iCloud nem no Google** — só o banco local do TrueContact. Quando você reconectar as contas, os contatos voltam a ser importados de lá.
-
-Antes de apagar, o TrueContact salva uma cópia completa do banco atual na mesma pasta, com o nome `truecontact.db.backup-antes-do-reset-<data>` — só a mais recente é mantida. Para voltar atrás: com o TrueContact fechado, apague os arquivos `truecontact.db-wal` e `truecontact.db-shm` (se existirem) e renomeie a cópia para `truecontact.db`.
-
-### Os seus dados nunca saem do seu computador
-
-Esta é a promessa central do TrueContact: **os seus dados são seus e ficam no seu computador**.
-
-Toda a informação dos seus contatos — nomes, telefones, emails, notas, histórico de mensagens, fotos de perfil — é armazenada num banco de dados **SQLite local**, numa pasta de dados do aplicativo no seu disco rígido. Não existe nenhum servidor TrueContact que receba, processe ou armazene esses dados.
-
-O banco de dados encontra-se em:
-
-- **macOS:** `~/Library/Application Support/truecontact/database.sqlite`
-- **Windows:** `%APPDATA%\truecontact\database.sqlite`
-
-Você pode abrir, copiar ou fazer backup deste arquivo a qualquer momento com ferramentas como o [DB Browser for SQLite](https://sqlitebrowser.org/).
-
-### O que é enviado para a internet?
-
-O TrueContact apenas faz conexões com a internet para:
-
-| Conexão | Finalidade | Os seus dados passam pelos servidores TrueContact? |
-|---|---|---|
-| iCloud CardDAV | Sincronizar contatos com o iCloud | **Não** — conexão direta Apple |
-| Google People API | Sincronizar contatos com o Google Contacts | **Não** — conexão direta Google |
-| LinkedIn | Ler perfis públicos dos seus contatos | **Não** — só leitura, sem envio |
-| Facebook | Ler perfis e a sua lista de amigos | **Não** — só leitura, sem envio |
-| WhatsApp Web | Enviar mensagens e ler fotos de perfil | **Não** — conexão direta WhatsApp |
-| GitHub Releases | Verificar se há atualizações | **Não** — só verifica um número de versão |
-
-**Nenhuma dessas conexões passa pelos servidores TrueContact** — porque esses servidores simplesmente não existem.
-
-### Quanto espaço o TrueContact ocupa no disco?
-
-Depende do número de contatos e, sobretudo, das fotos de perfil. Para referência, uma base com **8.500 contatos e 8.000 fotos ocupa cerca de 1 GB**.
-
-O maior consumidor é o **histórico de alterações** — a cada mudança num contato, o TrueContact guarda uma cópia completa do estado anterior, para que você possa desfazer. Esses registros incluem a foto, e por isso crescem depressa: cerca de **30 MB por dia** numa base ativa.
-
-Para evitar que o arquivo cresça sem limite, o TrueContact faz uma **limpeza automática todas as madrugadas, às 03:30**:
-
-- snapshots com mais de **30 dias** são apagados;
-- confirmações de envio (*"Replicado com sucesso"*) são apagadas após **2 dias**, porque não servem para desfazer nada.
-
-O espaço é devolvido ao sistema imediatamente — o arquivo encolhe sozinho, sem qualquer ação da sua parte. Se o computador estiver suspenso às 03:30, a limpeza corre no arranque seguinte.
-
-A interface mostra sempre os **últimos 30 snapshots** de cada contato, portanto a limpeza não afeta o que você vê no dia a dia.
-
-Há ainda um **cache de miniaturas de fotos** (`media_cache/thumbs/`), criado para a lista de contatos abrir rápido: cerca de 3 KB por contato com foto (~25 MB numa base de 8.000 fotos). Ele se mantém sozinho — miniaturas de contatos excluídos são removidas diariamente, e o cache inteiro é regenerável: pode ser apagado a qualquer momento sem perda alguma.
-
-> **Ajustar ou desligar:** as chaves `retencao_historico_dias` e `retencao_historico_ruido_dias` controlam os dois prazos. O valor `0` desliga a regra correspondente — o histórico passa a ser salvo indefinidamente e o arquivo cresce sem limite.
-
-### Sessão do WhatsApp
-
-Quando você liga o WhatsApp ao TrueContact através do QR Code, é gerado um **arquivo de sessão local** que mantém a sua autenticação. Este arquivo fica em:
-
-- **macOS:** `~/Library/Application Support/truecontact/whatsapp-session/`
-- **Windows:** `%APPDATA%\truecontact\whatsapp-session\`
-
-> **Aviso:** Nunca compartilhe esta pasta com ninguém. Quem tiver acesso a estes arquivos pode enviar mensagens em seu nome. Se suspeitar de comprometimento, vá a **WhatsApp → Configurações → Dispositivos conectados** e remova a sessão TrueContact.
+## 2. Sincronização iCloud e Google
 
 ### App-Specific Password do iCloud
 
@@ -184,13 +118,15 @@ O TrueContact usa uma **App-Specific Password** para acessar o iCloud Contacts �
 
 Para gerar uma, vá a [appleid.apple.com](https://appleid.apple.com) → **Iniciar sessão e segurança → Senhas específicas de app**.
 
-### Token OAuth do Google
+### Passo a passo: autorização OAuth
 
-O TrueContact usa **OAuth 2.0** para acessar o Google Contacts — você autoriza o acesso sem nunca inserir sua senha do Google. O token de acesso é armazenado localmente e pode ser revogado a qualquer momento em [myaccount.google.com/permissions](https://myaccount.google.com/permissions) → TrueContact.
+**No TrueContact:**
 
----
-
-## 3. Sincronização de Contatos
+1. Abra o **Assistente de Configuração** (na primeira abertura) ou vá a **Configurações → Google Contacts**
+2. Clique em **"Conectar Google Contacts"**
+3. Uma janela de autenticação do Google será aberta no seu navegador
+4. Faça login com a sua conta Google e conceda as permissões solicitadas
+5. O TrueContact receberá o token automaticamente e iniciará a sincronização inicial
 
 ### Quanto tempo uma alteração leva para chegar ao iCloud e ao Google?
 
@@ -205,13 +141,17 @@ Duas garantias:
 
 A opção fica em **Configurações → Agendamento → Enviar alterações em seguida**, ligada por padrão. Desligada, tudo volta a esperar o radar.
 
-### O TrueContact confere se o iCloud e o Google aceitaram o que foi enviado?
+### Alterei um contato — por que todas as fontes dele foram atualizadas?
 
-Sim, desde a 1.0.255. Logo depois de cada envio, o TrueContact **lê o contato de volta** do provedor (no iCloud, baixa o cartão; no Google, usa a resposta da própria gravação) e compara com o que mandou.
+Quando o TrueContact detecta uma **alteração real** em um contato — uma edição feita no iPhone/iCloud, no Google Contacts, no próprio painel do TrueContact, ou um dado novo trazido por uma das redes (LinkedIn, Facebook, Instagram, X ou WhatsApp) — ele aproveita o momento e agenda uma atualização de **todas as outras fontes vinculadas** àquele contato: os perfis sociais entram na fila de enriquecimento e os telefones voltam para verificação no WhatsApp.
 
-O que o provedor devolveu sem é tratado como **recusa do provedor**, não como exclusão sua. Esse item fica marcado como "teimoso" para aquele provedor: continua no TrueContact, continua indo para os outros provedores, e nenhuma leitura futura daquele provedor o apaga. Exemplo real: um endereço com a cidade grafada "maceioal" foi recusado pelo Google e permaneceu no TrueContact e no iCloud.
+Isso mantém o contato inteiro em dia de uma vez só, com três proteções:
 
-O retrato que o TrueContact guarda de cada contato em cada provedor passou a ser sempre o **real**, lido do provedor, e não mais o que foi enviado. É esse retrato que decide, nas leituras seguintes, o que foi uma exclusão feita por você.
+- **Só alteração de verdade conta.** O eco da própria sincronização (por exemplo, o iCloud devolvendo um dado que o TrueContact acabou de enviar) é reconhecido e **não** dispara nada — o mesmo filtro que o painel de Histórico usa para não poluir a linha do tempo.
+- **No máximo uma vez por dia.** Uma fonte que já foi verificada hoje não volta para a fila, não importa quantas alterações aconteçam — sem laços infinitos entre as redes.
+- **Prioridade baixa.** Essas atualizações entram no fim da fila e respeitam os limites por ciclo de cada rede; um pedido seu feito diretamente no painel sempre passa na frente.
+
+No Histórico do contato, essas atualizações aparecem com a origem de quem as disparou (ex.: `cascata_apple` quando o gatilho foi uma edição no iCloud).
 
 ### Uma fonte pode apagar um dado meu só porque não o trouxe?
 
@@ -223,7 +163,64 @@ Não. Depois de uma auditoria completa do histórico em outubro de 2026, as regr
 - **Grupos seguem a mesma regra**, no Google e no iCloud: só sai do grupo quem o provedor já tinha listado numa leitura anterior. Se o seu iPhone regravar um grupo com menos membros do que o TrueContact enviou, os membros que o telefone não devolveu ficam no TrueContact e o grupo é reenviado.
 - **Conflito de versão no iCloud** (o cartão mudou no aparelho depois da última leitura) adia o envio e lê o aparelho primeiro, em vez de sobrescrever a sua edição.
 
-Tudo o que uma leitura remove continua aparecendo no histórico do contato, em vermelho, com a origem. Uma auditoria semanal confere se algo removido por iCloud ou Google ainda falta e se o outro provedor ainda o tem (veja a seção 9).
+Tudo o que uma leitura remove continua aparecendo no histórico do contato, em vermelho, com a origem.
+
+Todo domingo às 04:10 o TrueContact varre o histórico dos últimos 7 dias e lista o que o iCloud ou o Google removeram e **ainda falta** no contato, marcando como suspeito o item que o outro provedor ainda tem. Cada item suspeito aparece no log do painel.
+
+### Como os grupos ficam iguais no iPhone, no Google e no TrueContact?
+
+Um grupo é um só, com uma etiqueta correspondente no Google e um grupo no iCloud. Adicionar ou tirar um contato no TrueContact atualiza os dois provedores na hora. O que mudou em outubro de 2026:
+
+- **Grupo novo no iPhone vira etiqueta nova no Google.** Até a 1.0.256, o TrueContact tentava adivinhar se o grupo novo era um grupo antigo renomeado e podia renomear a etiqueta errada no Google. Essa adivinhação foi removida. Renomear um grupo no iPhone ou no Google continua sendo reconhecido como renomeação.
+- **O TrueContact só tira alguém de um grupo se o provedor já tinha listado essa pessoa** numa leitura anterior. Membros que você acabou de adicionar e o iPhone ainda não devolveu ficam, e o grupo é reenviado. Consequência: logo após instalar a 1.0.257, a primeira remoção feita no iPhone em cada grupo é desfeita uma vez; a partir da segunda leitura, vale.
+- **Um grupo do iCloud que o TrueContact não conhece** (por exemplo, uma cópia que sobrou de grupos duplicados) é importado com os membros que estão no aparelho, em vez de ser ignorado para sempre.
+- Se o Google recusar adicionar alguém a uma etiqueta, o motivo vai para o log do painel.
+
+### O que acontece na primeira conexão?
+
+Quando você conecta o Google Contacts pela primeira vez:
+
+1. O TrueContact lê todos os contatos existentes no Google
+2. Todos os contatos locais que ainda não estão no Google são **enfileirados para criação** (propagação total)
+3. A sincronização acontece gradualmente (máximo 80 contatos por ciclo) para respeitar os limites da API
+4. Um indicador de progresso aparece no cabeçalho do app (badge azul Google)
+
+### O TrueContact confere se o iCloud e o Google aceitaram o que foi enviado?
+
+Sim, desde a 1.0.255. Logo depois de cada envio, o TrueContact **lê o contato de volta** do provedor (no iCloud, baixa o cartão; no Google, usa a resposta da própria gravação) e compara com o que mandou.
+
+O que o provedor devolveu sem é tratado como **recusa do provedor**, não como exclusão sua. Esse item fica marcado como "teimoso" para aquele provedor: continua no TrueContact, continua indo para os outros provedores, e nenhuma leitura futura daquele provedor o apaga. Exemplo real: um endereço com a cidade grafada "maceioal" foi recusado pelo Google e permaneceu no TrueContact e no iCloud.
+
+O retrato que o TrueContact guarda de cada contato em cada provedor passou a ser sempre o **real**, lido do provedor, e não mais o que foi enviado. É esse retrato que decide, nas leituras seguintes, o que foi uma exclusão feita por você.
+
+### Apaguei um telefone/e-mail no iPhone ou no Google — ele some de todos os lugares?
+
+Sim, automaticamente. Quando você apaga um dado em um provedor conectado, o TrueContact
+detecta a exclusão na próxima leitura e a propaga para o Hub e para os demais provedores —
+a exclusão "cola", sem o dado teimar em voltar. A remoção fica registrada no histórico do
+contato, de onde pode ser revertida dentro do período de retenção.
+
+Há uma proteção embutida: quando um provedor **descarta repetidamente** um dado que o
+TrueContact devolve (o iCloud faz isso com certos endereços e mensageiros antigos), o
+sistema reconhece o padrão e **não** trata como exclusão sua — o dado fica preservado no
+Hub, apenas marcado. Nenhuma falha de leitura apaga nada: a detecção só acontece em
+leituras completas do provedor.
+
+### Posso criar um grupo novo direto na ficha do contato?
+
+Sim, desde a 1.0.257. No botão **+ Grupo** da ficha, digite o nome. Se não existir grupo com esse nome, a primeira linha da lista oferece **Criar grupo "Nome" e adicionar**. Enter também cria quando a busca não tem resultados. O grupo nasce no TrueContact, ganha o cartão no iCloud e a etiqueta no Google, e o contato já entra nele. Maiúsculas e espaços duplicados são ignorados na comparação, então "clientes vip" reaproveita um "Clientes VIP" existente.
+
+### Grupos sincronizados entre iCloud e Google
+
+Os grupos de contatos são sincronizados entre os dois provedores:
+
+- Um grupo criado no iCloud aparece automaticamente no Google Contacts
+- Membros adicionados/removidos de um grupo propagam para ambos os lados
+- Renomear um grupo num provedor atualiza automaticamente o outro
+
+### O que é o aviso "registros duplicados no Google" em Configurações?
+
+É a lista dos registros do Google Contatos que têm o mesmo telefone ou e-mail de um contato seu que já está ligado a **outro** registro do Google, mas com nome diferente. O TrueContact não mexe neles de propósito: aplicar o segundo registro apagaria do contato o que ele não tem, e apagá-lo no Google poderia tirar uma pessoa real. Clique em "Abrir no Google Contatos", confira os dois e funda ou apague o repetido lá; na leitura seguinte o aviso some. Enquanto existirem, a contagem do Google fica um pouco acima da local, e isso é esperado.
 
 ### Meus endereços foram corrigidos sozinhos. O que aconteceu?
 
@@ -245,44 +242,21 @@ O que as regras **não** fazem, de propósito: juntar duas ruas diferentes na me
 
 As mesmas regras valem para todo endereço que entra daqui em diante, de qualquer fonte.
 
-### Como os grupos ficam iguais no iPhone, no Google e no TrueContact?
-
-Um grupo é um só, com uma etiqueta correspondente no Google e um grupo no iCloud. Adicionar ou tirar um contato no TrueContact atualiza os dois provedores na hora. O que mudou em outubro de 2026:
-
-- **Grupo novo no iPhone vira etiqueta nova no Google.** Até a 1.0.256, o TrueContact tentava adivinhar se o grupo novo era um grupo antigo renomeado e podia renomear a etiqueta errada no Google. Essa adivinhação foi removida. Renomear um grupo no iPhone ou no Google continua sendo reconhecido como renomeação.
-- **O TrueContact só tira alguém de um grupo se o provedor já tinha listado essa pessoa** numa leitura anterior. Membros que você acabou de adicionar e o iPhone ainda não devolveu ficam, e o grupo é reenviado. Consequência: logo após instalar a 1.0.257, a primeira remoção feita no iPhone em cada grupo é desfeita uma vez; a partir da segunda leitura, vale.
-- **Um grupo do iCloud que o TrueContact não conhece** (por exemplo, uma cópia que sobrou de grupos duplicados) é importado com os membros que estão no aparelho, em vez de ser ignorado para sempre.
-- Se o Google recusar adicionar alguém a uma etiqueta, o motivo vai para o log do painel.
-
-### Posso criar um grupo novo direto na ficha do contato?
-
-Sim, desde a 1.0.257. No botão **+ Grupo** da ficha, digite o nome. Se não existir grupo com esse nome, a primeira linha da lista oferece **Criar grupo "Nome" e adicionar**. Enter também cria quando a busca não tem resultados. O grupo nasce no TrueContact, ganha o cartão no iCloud e a etiqueta no Google, e o contato já entra nele. Maiúsculas e espaços duplicados são ignorados na comparação, então "clientes vip" reaproveita um "Clientes VIP" existente.
-
-### Dá para buscar um contato pelo @ da rede social?
-
-Sim. A busca do topo encontra contatos pelo nome de usuário de qualquer rede, com ou sem o @. Também aceita nome do meio, palavras em qualquer ordem e sem acento.
-
-### O nome de um contato pode ser trocado por uma rede social?
-
-Não, com uma exceção. A regra vigente:
-
-- **Trocam o nome:** LinkedIn (fonte oficial do nome profissional), iCloud e Google (as suas agendas). O LinkedIn junta o nome atual com o dele e, quando o nome do LinkedIn já contém todas as palavras do atual, vale o do LinkedIn inteiro, na ordem dele.
-- **Facebook** troca o nome só quando o contato não tem LinkedIn.
-- **Todo o resto só dá nome ao contato que cria:** X, Instagram, TikTok, Goodreads, Duolingo, Telegram e WhatsApp. O nome de exibição dessas redes costuma ser apelido ou marca ("Eltonminetto.dev", "Heitor Kuser Mercado Imobiliário Global").
-- **O merge nunca mistura nomes.** O nome do contato que vence o merge é mantido inteiro: primeiro nome, nome do meio e sobrenome vêm do mesmo contato. Até a 1.0.258 o merge automático pegava campo a campo, e um nome do meio vazio podia receber o do outro contato.
-- Redes sociais também **não marcam nem desmarcam um contato existente como empresa**; só o contato que elas mesmas criam. Uma conta de empresa no X ou uma página comercial no Facebook não transformam a sua agenda.
-
 ### Por que um site aparece riscado com ⚠️ no contato?
 
 O TrueContact testa os sites dos contatos e risca os que **comprovadamente não existem**: domínio que não existe mais ou página que responde "não encontrada" (404). Sites que só bloqueiam acesso automático (proteção anti-robô como a do Cloudflare), que estão fora do ar momentaneamente ou com certificado vencido **não** são riscados — o site existe, só não deixou o TrueContact ver. Sites riscados são testados de novo toda madrugada e voltam ao normal sozinhos se responderem. Nada é apagado.
 
-### Qual foto o TrueContact usa quando várias redes têm foto?
+### Normalização de números de telefone
 
-A do **LinkedIn** é a preferencial. Se o contato tem perfil no LinkedIn e já tem foto, nenhuma outra fonte (Goodreads, Telegram, Duolingo, TikTok, X, WhatsApp…) troca essa foto — elas só preenchem quando o contato está sem foto. Uma foto escolhida por você (no iPhone, no Google, no painel ou no merge) continua sendo respeitada, e o botão de enriquecimento manual pode trocar a foto quando você pedir.
+Para unir corretamente um contato do iCloud com a sua conta WhatsApp, o sistema precisa comparar números de telefone. O mesmo número pode estar salvo de formas muito diferentes:
 
-### Como filtrar os contatos por fonte (Instagram, Duolingo, WhatsApp…)?
+| Formato no iCloud | Formato no WhatsApp |
+|---|---|
+| `(11) 98765-4321` | `5511987654321` |
+| `+55 11 9 8765-4321` | `5511987654321` |
+| `11 8765-4321` (sem 9º dígito) | `5511987654321` |
 
-Abra **Filtros** na lista de contatos. No bloco **Fontes** há, para cada fonte, um par **Com** e **Sem**: LinkedIn, Facebook, Instagram, X (Twitter), Goodreads, TikTok, Duolingo, WhatsApp, Telegram e PDL. Para as redes sociais vale ter o perfil daquela rede no contato; para o WhatsApp, ter um telefone confirmado no WhatsApp; para o PDL, o contato já ter sido consultado. Os filtros se combinam — por exemplo, **Com Duolingo** + **Sem LinkedIn** lista quem veio só do Duolingo.
+O TrueContact normaliza automaticamente todos estes formatos, incluindo a adição do **9º dígito** para números brasileiros mais antigos.
 
 ### O que dá para ajustar na aba Normalização?
 
@@ -294,44 +268,19 @@ A aba **Configurações → Normalização** reúne tudo o que o TrueContact lim
 - **Histórico e retenção** — o horário em que a manutenção diária roda (03:30 por padrão), por quantos dias os snapshots e as confirmações de envio ficam no histórico (0 desliga a limpeza) e quanto um e-mail ou site marcado espera antes de ser re-testado.
 - **Revalidação automática** — na manutenção das 03:30, o TrueContact re-testa os e-mails e sites que estão marcados como "não responde" e **remove a marcação** dos que voltaram a funcionar. Nada é apagado: um e-mail com domínio fora do ar continua no contato, apenas tachado e com um aviso — apagar é sempre decisão sua, no painel. Perfis sociais que a rede responde como inexistentes (404) também são só marcados, nunca removidos. A única remoção da seção é a opção (desligada por padrão) de mover contatos completamente vazios para a lixeira, que é reversível.
 
+### Limpeza automática dos dados
 
-### Excluí, fundi ou restaurei um contato — isso fica registrado em algum lugar?
+Contatos acumulados ao longo de anos trazem sujeira: o mesmo telefone gravado duas vezes em formatos diferentes, e-mails com espaços e caracteres inválidos, datas sem ano duplicando datas completas, endereços que contêm apenas o nome do país.
 
-Sim. A partir da versão seguinte à 1.0.129, o painel de **Histórico** de cada contato registra também os eventos de ciclo de vida, com ícone e origem próprios:
+O TrueContact corrige isso sozinho, tanto na entrada quanto no que já está gravado:
 
-- **Enviado para a lixeira** — seja pela exclusão no painel, por um merge (o contato duplicado que foi absorvido ganha o registro "Fundido em…") ou pelos radares, quando o contato é apagado diretamente no iCloud ou no Google Contacts.
-- **Restaurado da lixeira** — tanto pela restauração manual quanto ao desfazer um merge.
+- **Telefones** — prefixo internacional antigo, código de operadora e dois números colados num só campo são desfeitos; duplicados que só diferem no nono dígito são unificados
+- **E-mails** — validação real do endereço e rótulo (casa/trabalho) inferido pelo domínio
+- **Datas** — uma data sem ano é descartada quando a mesma data com ano já existe com o mesmo rótulo
+- **Endereços** — um endereço que só declara o país é descartado quando outro já declara o mesmo país
+- **Redes sociais** — URLs equivalentes são deduplicadas, e slugs que deixaram de existir (404) são marcados
 
-Outras melhorias no mesmo pacote:
-
-- **Fundir contatos não exige mais o iCloud.** Antes, o contato vencedor precisava ter mapeamento Apple; agora o merge funciona com contatos que existem só no Google ou só no TrueContact.
-- **Restaurar e reverter atualizam todos os serviços.** Qualquer recuperação (restauração da lixeira, reversão de histórico, desfazer merge) reenvia o contato para **todos** os provedores conectados — iCloud e Google — e não apenas para o iCloud.
-- **Reverter é fiel.** O registro de uma reversão agora retrata exatamente o estado em que o contato ficou, incluindo o que foi removido — reversões futuras partem do retrato certo.
-
-### Apaguei um telefone/e-mail no iPhone ou no Google — ele some de todos os lugares?
-
-Sim, automaticamente. Quando você apaga um dado em um provedor conectado, o TrueContact
-detecta a exclusão na próxima leitura e a propaga para o Hub e para os demais provedores —
-a exclusão "cola", sem o dado teimar em voltar. A remoção fica registrada no histórico do
-contato, de onde pode ser revertida dentro do período de retenção.
-
-Há uma proteção embutida: quando um provedor **descarta repetidamente** um dado que o
-TrueContact devolve (o iCloud faz isso com certos endereços e mensageiros antigos), o
-sistema reconhece o padrão e **não** trata como exclusão sua — o dado fica preservado no
-Hub, apenas marcado. Nenhuma falha de leitura apaga nada: a detecção só acontece em
-leituras completas do provedor.
-
-### Alterei um contato — por que todas as fontes dele foram atualizadas?
-
-Quando o TrueContact detecta uma **alteração real** em um contato — uma edição feita no iPhone/iCloud, no Google Contacts, no próprio painel do TrueContact, ou um dado novo trazido por uma das redes (LinkedIn, Facebook, Instagram, X ou WhatsApp) — ele aproveita o momento e agenda uma atualização de **todas as outras fontes vinculadas** àquele contato: os perfis sociais entram na fila de enriquecimento e os telefones voltam para verificação no WhatsApp.
-
-Isso mantém o contato inteiro em dia de uma vez só, com três proteções:
-
-- **Só alteração de verdade conta.** O eco da própria sincronização (por exemplo, o iCloud devolvendo um dado que o TrueContact acabou de enviar) é reconhecido e **não** dispara nada — o mesmo filtro que o painel de Histórico usa para não poluir a linha do tempo.
-- **No máximo uma vez por dia.** Uma fonte que já foi verificada hoje não volta para a fila, não importa quantas alterações aconteçam — sem laços infinitos entre as redes.
-- **Prioridade baixa.** Essas atualizações entram no fim da fila e respeitam os limites por ciclo de cada rede; um pedido seu feito diretamente no painel sempre passa na frente.
-
-No Histórico do contato, essas atualizações aparecem com a origem de quem as disparou (ex.: `cascata_apple` quando o gatilho foi uma edição no iCloud).
+Cada uma dessas correções fica registrada no histórico do contato, com o ícone de limpeza automática — nada acontece em silêncio.
 
 ### Arquitetura Hub-and-Spoke
 
@@ -357,108 +306,9 @@ O processo de sincronização funciona assim:
 
 > **Regra fundamental:** O TrueContact **nunca apaga dados manuais**. Se adicionar uma nota ou um email a um contato no iPhone, essa informação é preservada mesmo que o LinkedIn devolva um campo vazio.
 
-### De onde veio cada dado?
+### Token OAuth do Google
 
-Com tantas fontes escrevendo no mesmo contato, saber a procedência de cada campo deixa de ser detalhe. Por isso **cada campo exibe um pequeno ícone de origem** — no nome, na foto, no cargo, na empresa, nos telefones, e-mails, endereços, datas, notas, grupos e relacionamentos:
-
-| Ícone | Significa |
-|---|---|
-| Apple | Veio do iCloud Contacts |
-| Google | Veio do Google Contacts |
-| LinkedIn | Importado do perfil do LinkedIn |
-| Facebook | Importado do perfil do Facebook |
-| WhatsApp | Veio do WhatsApp (foto, nome ou perfil Business) |
-| Lápis | Editado manualmente por você |
-| Setas convergindo | Resultado de uma fusão de contatos |
-
-Passe o mouse sobre o ícone para ver o nome da fonte. É esse mesmo rastro que permite ao sistema decidir quem pode sobrescrever o quê — e permite a você identificar rapidamente um dado que chegou errado de uma rede social.
-
-### Limpeza automática dos dados
-
-Contatos acumulados ao longo de anos trazem sujeira: o mesmo telefone gravado duas vezes em formatos diferentes, e-mails com espaços e caracteres inválidos, datas sem ano duplicando datas completas, endereços que contêm apenas o nome do país.
-
-O TrueContact corrige isso sozinho, tanto na entrada quanto no que já está gravado:
-
-- **Telefones** — prefixo internacional antigo, código de operadora e dois números colados num só campo são desfeitos; duplicados que só diferem no nono dígito são unificados
-- **E-mails** — validação real do endereço e rótulo (casa/trabalho) inferido pelo domínio
-- **Datas** — uma data sem ano é descartada quando a mesma data com ano já existe com o mesmo rótulo
-- **Endereços** — um endereço que só declara o país é descartado quando outro já declara o mesmo país
-- **Redes sociais** — URLs equivalentes são deduplicadas, e slugs que deixaram de existir (404) são marcados
-
-Cada uma dessas correções fica registrada no histórico do contato, com o ícone de limpeza automática — nada acontece em silêncio.
-
-### Grupos sincronizados entre iCloud e Google
-
-Os grupos de contatos são sincronizados entre os dois provedores:
-
-- Um grupo criado no iCloud aparece automaticamente no Google Contacts
-- Membros adicionados/removidos de um grupo propagam para ambos os lados
-- Renomear um grupo num provedor atualiza automaticamente o outro
-
-### Redes Sociais suportadas
-
-O TrueContact normaliza e armazena perfis de:
-
-| Rede | Formato armazenado |
-|---|---|
-| LinkedIn | `linkedin.com/in/<slug>` |
-| Instagram | `instagram.com/<handle>` |
-| **Threads** | `threads.net/@<handle>` |
-| Twitter/X | `twitter.com/<handle>` |
-| GitHub | `github.com/<handle>` |
-| TikTok | `tiktok.com/@<handle>` |
-| Facebook | `facebook.com/<slug>` |
-| YouTube | `youtube.com/@<handle>` |
-| Pinterest | `pinterest.com/<handle>` |
-| Gravatar | `gravatar.com/<handle>` |
-| Goodreads | `goodreads.com/<vanity>` ou `goodreads.com/user/show/<id>-<nome>` |
-| Duolingo | `duolingo.com/profile/<usuario>` |
-| Telegram | `t.me/<usuario>` ou, sem @usuário, `t.me/+<número>` |
-
-### Normalização de números de telefone
-
-Para unir corretamente um contato do iCloud com a sua conta WhatsApp, o sistema precisa comparar números de telefone. O mesmo número pode estar salvo de formas muito diferentes:
-
-| Formato no iCloud | Formato no WhatsApp |
-|---|---|
-| `(11) 98765-4321` | `5511987654321` |
-| `+55 11 9 8765-4321` | `5511987654321` |
-| `11 8765-4321` (sem 9º dígito) | `5511987654321` |
-
-O TrueContact normaliza automaticamente todos estes formatos, incluindo a adição do **9º dígito** para números brasileiros mais antigos.
-
-### Por que não vejo a foto de alguns contatos do WhatsApp?
-
-**O WhatsApp respeita as configurações de privacidade de cada usuário.** Se um contato configurou a sua foto de perfil para ser visível apenas para os seus próprios contatos (ou para ninguém), o WhatsApp não disponibiliza essa foto a nenhum aplicativo. O TrueContact mostra um **ícone de privacidade** nesse caso — isso é comportamento correto, não um bug.
-
-> **Dica:** Se quiser ver a foto real de um contato específico, peça-lhe que abra as configurações de privacidade do WhatsApp → Foto de perfil → "Todos os Meus Contatos".
-
----
-
-## 4. Conectar o Google Contacts
-
-### O que é o aviso "registros duplicados no Google" em Configurações?
-
-É a lista dos registros do Google Contatos que têm o mesmo telefone ou e-mail de um contato seu que já está ligado a **outro** registro do Google, mas com nome diferente. O TrueContact não mexe neles de propósito: aplicar o segundo registro apagaria do contato o que ele não tem, e apagá-lo no Google poderia tirar uma pessoa real. Clique em "Abrir no Google Contatos", confira os dois e funda ou apague o repetido lá; na leitura seguinte o aviso some. Enquanto existirem, a contagem do Google fica um pouco acima da local, e isso é esperado.
-
-### Passo a passo: autorização OAuth
-
-**No TrueContact:**
-
-1. Abra o **Assistente de Configuração** (na primeira abertura) ou vá a **Configurações → Google Contacts**
-2. Clique em **"Conectar Google Contacts"**
-3. Uma janela de autenticação do Google será aberta no seu navegador
-4. Faça login com a sua conta Google e conceda as permissões solicitadas
-5. O TrueContact receberá o token automaticamente e iniciará a sincronização inicial
-
-### O que acontece na primeira conexão?
-
-Quando você conecta o Google Contacts pela primeira vez:
-
-1. O TrueContact lê todos os contatos existentes no Google
-2. Todos os contatos locais que ainda não estão no Google são **enfileirados para criação** (propagação total)
-3. A sincronização acontece gradualmente (máximo 80 contatos por ciclo) para respeitar os limites da API
-4. Um indicador de progresso aparece no cabeçalho do app (badge azul Google)
+O TrueContact usa **OAuth 2.0** para acessar o Google Contacts — você autoriza o acesso sem nunca inserir sua senha do Google. O token de acesso é armazenado localmente e pode ser revogado a qualquer momento em [myaccount.google.com/permissions](https://myaccount.google.com/permissions) → TrueContact.
 
 ### Revogar o acesso
 
@@ -472,198 +322,19 @@ Isso não apaga os contatos do seu Google Contacts — apenas interrompe a sincr
 
 ---
 
-## 5. Conectar as fontes sociais (LinkedIn, Facebook, Instagram, X, Goodreads, TikTok, Duolingo e PDL)
+## 3. Fontes de enriquecimento
 
-### Como funciona a fonte GitHub?
+### Como conectar o LinkedIn ou o Facebook
 
-Em Configurações → Fontes → GitHub, clique em "Conectar GitHub" e faça login no GitHub na janela do navegador (senha, código do aplicativo ou passkey). Uma vez por dia o TrueContact lê quem você segue (e, se você escolher, quem segue você) e cria um contato para cada pessoa que ainda não existe. Cada perfil é lido pela página do GitHub com a sua sessão: nome, foto, e-mail público (o GitHub só o mostra para quem está logado), empresa, local, site, os links sociais do perfil e os links pessoais do README, como LinkedIn, X, YouTube, Medium e dev.to, além da data de criação da conta. Logos de tecnologias, selos, repositórios e páginas de empresas citadas no README ficam de fora, assim como as organizações que você segue e o avatar padrão do GitHub. O nome só cria o contato, a foto, a empresa e o endereço só preenchem o que está vazio, e nada vai para as notas. Quem já é seu contato é achado pelo @ do GitHub, pelo e-mail ou por outro perfil social, nunca pelo nome; o resto vira contato próprio e o merge decide.
+Para as duas, o processo é o mesmo:
 
-### Como funciona a fonte Slack?
+1. Abra as **Configurações** e vá à seção **LinkedIn** ou **Facebook**
+2. Clique em **"Conectar"**
+3. Uma janela de navegador se abre na página de login da rede
+4. Faça login normalmente, incluindo a verificação em duas etapas, se houver
+5. Assim que a rede confirmar a sessão, a janela fecha e o TrueContact assume dali em diante
 
-Em Configurações → Fontes → Slack, clique em "Conectar Slack" e faça login no Slack Web na janela do navegador (código por e-mail, senha ou SSO). Não é preciso criar app nem token. A cada ciclo, todos os membros do workspace viram contatos e ficam atualizados: nome, @, e-mail, telefone, cargo, foto e os campos personalizados do perfil (links, local, aniversário). Quem já é contato é achado pelo e-mail ou pelo telefone e nunca é duplicado. Cargo, empresa (o nome do workspace) e foto só são trocados quando vieram do próprio Slack; o que veio de outra fonte ou foi digitado por você fica. Dá para escolher o workspace, incluir ou não os convidados e escolher um dos seus grupos para todos os membros ativos. Contas desativadas também viram contato, sem empresa, cargo e grupo. Bots e apps ficam de fora. A leitura do workspace no ciclo é feita uma vez por dia por padrão (campo "Intervalo de sincronização"), porque cada leitura abre um navegador; o botão Sincronizar lê na hora.
-
-### Como funciona a fonte Snapchat?
-
-Em Configurações → Fontes → Snapchat, clique em "Conectar Snapchat" e faça login no Snapchat Web na janela do navegador (usuário, senha e o código que o Snapchat manda para o celular). Uma vez por dia o TrueContact lê a sua lista de amigos e os pedidos de amizade que você enviou e cria um contato para cada um que ainda não existe — o objetivo é limpar a lista e ter o @ de todos. O perfil de cada pessoa é lido pela página pública do Snapchat, sem abrir o navegador: nome de exibição e, em perfis públicos, foto, bio e site. O Bitmoji nunca vira foto, o nome só cria o contato e a foto só preenche quem ainda não tem. Cada amigo e cada pedido vira um contato próprio, nunca ligado a outro só pelo nome: o nome de um pedido é o da sua agenda, e o @ é de quem tem hoje aquele número. Quem já é seu contato é juntado pelo merge automático ou aparece nas sugestões de merge.
-
-### Como funciona a fonte Chess.com?
-
-Em Configurações → Fontes → Chess.com, clique em "Conectar Chess.com" e faça login na janela do navegador. Uma vez por dia o TrueContact lê as suas listas — amigos e os pedidos de amizade que você enviou — e cria um contato para cada pessoa que ainda não existe (quem já é contato nunca é duplicado; em "Adicionar como contato" dá para escolher só amigos). Cada perfil é lido pela API pública do Chess.com, sem abrir o navegador: nome, foto, cidade e país (como endereço, só para quem ainda não tem), a data de cadastro no Chess.com, o título de xadrez, a Twitch de quem é streamer, a bio e os links de outras redes da página do perfil. O nome do Chess.com só cria o contato, a foto só preenche quem não tem. Da bio entram só os links; as notas do contato nunca são alteradas.
-
-### Como funciona a fonte Discord?
-
-Desde a 1.0.265. Em Configurações → Fontes → Discord, clique em "Conectar Discord" e faça login na janela do navegador (e-mail e senha, QR pelo app do celular ou login social). Uma vez por dia o TrueContact lê a sua lista de amigos e cria um contato para cada amigo que ainda não existe (quem já é contato nunca é duplicado). Depois, perfil a perfil, com pausa de 20 a 45 segundos entre eles, lê o @, o nome de exibição, a foto, os links da bio e as **contas verificadas de outras redes** que a pessoa ligou ao Discord: GitHub, X, Instagram, TikTok, Facebook, YouTube, Twitch, Reddit, Spotify, Steam, Bluesky, Mastodon, Roblox, Xbox, eBay e PayPal viram perfis sociais do contato, com a URL do próprio serviço; PlayStation, Epic Games, Battle.net, Riot e afins, que não têm página pública, ficam registrados só com o @; um domínio próprio vira site e o Skype vira mensageiro. Essas contas também servem para reconhecer um contato que você já tinha por outra rede. "Amigos desde" entra como data do contato. O nome do Discord só é usado para criar o contato (costuma ser apelido), e a foto só preenche quem ainda não tem foto. O nome de exibição vai para o apelido só quando ele está vazio. As notas do contato nunca são alteradas.
-
-### O TikTok deixa de seguir automaticamente quem eu excluo?
-
-Sim, se você quiser. Ao excluir um contato **sem grupo** que **veio do TikTok** e que você segue, o TrueContact agenda o unfollow. Ele é feito **na sua própria lista "Seguindo"**, sem visitar o perfil de ninguém, porque visitar perfis é o que dispara o captcha. A lista é lida uma vez por sessão, e cada alvo encontrado recebe o clique, com pausa de 8 a 20 segundos entre um e outro.
-
-Limites, os dois em **Configurações → Fontes → TikTok**: "Unfollows por ciclo" (padrão 10) e "Unfollows por dia" (padrão 100). Quem não coube hoje fica para amanhã, e uma sessão que terminou no meio da lista retoma de onde parou. Restaurar o contato da lixeira cancela o unfollow pendente. Quem passou por esse processo nunca mais é recriado pela lista "Seguindo".
-
-A sessão do botão **Resolver captcha na tela virtual** também faz os unfollows pendentes, com você presente para resolver um captcha se ele aparecer. Ela visita ainda os perfis do TikTok que estão na fila (o número ao lado do ícone do TikTok): depois de um captcha, o ciclo automático deixa de abrir perfis por alguns dias, e é nessa sessão que eles são lidos.
-
-### Por que o TikTok abre o navegador só duas vezes por dia?
-
-Porque cada abertura do navegador automatizado é exposição ao anti-robô do TikTok. O limite fica em **Configurações → Fontes → TikTok → Sessões por dia** (padrão 2). Esgotado, o selo do TikTok no topo continua mostrando a fila, mas o ciclo registra "2 of 2 browser session(s) used today" e espera a meia-noite. O botão Resolver captcha e o Enriquecer manual não contam.
-
-Outras proteções: pausa crescente depois de um bloqueio (24 horas no primeiro em 7 dias, 72 no segundo, 7 dias do terceiro em diante; o Resolver captcha libera na hora); captcha só conta quando o desafio está visível de verdade, porque o TikTok monta um contêiner vazio depois de cada clique; e o ciclo não abre o TikTok enquanto a sessão do Resolver captcha estiver usando o mesmo navegador.
-
-A recomendação continua sendo manter **Visitar perfis automaticamente** desligado: todos os captchas registrados vieram de visitas a perfil, nenhum da leitura da lista, e a lista "Seguindo" já cria os contatos sem navegador.
-
-### O X estava criando contatos de perfis que eu não sigo. Foi corrigido?
-
-Sim, na 1.0.248. A página "Seguindo" do X também devolve as sugestões "Quem seguir", e o TrueContact aceitava todo perfil que a página trazia. Agora só entra quem o X confirma como seguido (ou seguidor, na lista de seguidores). Perfis criados antes dessa correção a partir de sugestões podem ser excluídos normalmente.
-
-### Amigos Próximos do Instagram: como o TrueContact sabe quem está na lista?
-
-Lendo a lista como ela aparece na tela de Amigos Próximos do próprio Instagram, linha a linha: o controle marcado tem um ícone diferente do vazio, e é por ele que o TrueContact decide. Os dados brutos da página não servem: eles misturam a folha de compartilhar e a bandeja de stories, e por isso, até a 1.0.249, contatos como Netflix Brasil ou ClickBus entravam como amigos próximos sem estar na lista. Se a tela mudar e nenhum marcador for reconhecido, o TrueContact não enfileira ninguém e salva o HTML para diagnóstico, em vez de adivinhar.
-
-### O LinkedIn leu o perfil pela metade. Perco os dados?
-
-Não. Se empresa e cargo, a foto ou uma das listas (telefones, e-mails, sites, endereço) não foi lida por lentidão da página, o perfil é salvo com o que foi lido, **nada do que já existia é apagado**, e o item volta para a fila. O próximo ciclo tenta completar, e na terceira vez aceita o que tiver. O histórico mostra a leitura como "Partial read, retrying next cycle" em vez de erro.
-
-O LinkedIn mudou o layout em outubro de 2026 (o nome saiu do título da página), e o TrueContact passou a ler o nome pelo título da aba. Se o mesmo campo deixar de ser lido em três perfis seguidos, o log avisa que o layout provavelmente mudou de novo.
-
-### Uma página comercial pode transformar meu contato em empresa?
-
-Não mais. X, Facebook e Instagram só marcam como empresa o contato que **eles mesmos criaram**, e nunca desmarcam. A marca de empresa de um contato existente é sua (botão Empresa/Pessoa na ficha), do iCloud ou de uma URL de empresa do LinkedIn, e um perfil pessoal do LinkedIn (`/in/`) sempre prevalece: a pessoa continua pessoa mesmo com a página da empresa junto. A empresa de uma página vai para o campo organização, nunca para o nome. Um contato marcado como empresa fica só com a organização, sem nome de pessoa.
-
-### Por que os contatos do TikTok vêm só com nome, @ e foto?
-
-O TikTok pede um captcha a cada um ou dois perfis abertos automaticamente — visitar os mais de dois mil perfis que você segue levaria meses. Por isso o TrueContact cria os contatos **direto da lista "Seguindo"**, que já traz o nome, o @usuário e a foto de cada pessoa, sem abrir perfil nenhum (e sem captcha). A bio e os links da bio, que só aparecem no perfil, podem ser buscados para um contato específico pelo botão **Enriquecer** no cartão do TikTok.
-
-
-### O que significam o ⚠️ e o 🚨 nos selos de fila do topo?
-
-- **⚠️** — a fonte não está conectada: a fila acumula, mas nada é processado até você conectar a conta em **Configurações → Fontes**.
-- **🚨** — a fonte precisa de ação sua: a sessão foi perdida ou a rede pediu um **captcha** / bloqueou temporariamente e a fonte está pausada. Passe o mouse sobre o 🚨 para ver o motivo e até quando vai a pausa; clique no selo para abrir a aba da fonte e usar **Conectar** ou **Resolver captcha na tela virtual**. O selo aparece mesmo quando a fila está vazia.
-
-### Acabei de conectar uma fonte e a fila dela está enorme. É normal?
-
-É. Na primeira conexão, o TrueContact lê a lista inteira (amigos, quem você segue) e
-coloca na fila todo mundo que ainda não é contato — centenas de perfis de uma vez. Essa
-**carga inicial** acontece uma única vez por fonte. A fila anda um pouco a cada ciclo
-(as fontes se revezam e cada uma tem uma fatia de tempo, para nenhuma ficar parada) e,
-depois de esvaziar, só entram os perfis novos do dia. O mesmo vale para o envio ao
-iCloud e ao Google: quando muitos contatos mudam de uma vez, o envio é feito em lotes
-para respeitar os limites da Apple e do Google, e os números do cabeçalho caem ao longo
-de algumas horas.
-
-### O que é o People Data Labs (PDL) e para que serve?
-
-O PDL é um serviço que **descobre perfis** — principalmente o LinkedIn — a partir de um
-telefone ou e-mail. O TrueContact o usa só para contatos que **não têm nenhuma rede
-social**: todo dia consulta alguns deles (3 por padrão) e, quando encontra, grava o
-perfil e as outras fontes passam a enriquecer o contato normalmente. Cada contato é
-consultado uma vez só (e de novo apenas depois de meses), porque cada consulta gasta
-crédito. Para ativar, crie uma chave gratuita em
-[dashboard.peopledatalabs.com](https://dashboard.peopledatalabs.com/api-keys) (o plano
-gratuito dá cerca de 100 consultas por mês) e cole em **Configurações → Fontes → PDL**.
-No cartão de um contato, o botão **Descobrir via PDL** faz a consulta na hora.
-
-### Como conectar o Duolingo e o que ele traz
-
-Em **Configurações → Fontes → Duolingo**, clique em **Conectar Duolingo** e entre na
-janela que abre (e-mail/senha ou login social). De cada contato, o TrueContact traz
-**nome, o perfil** (`duolingo.com/profile/...`) e a **data de entrada** ("Por aqui
-desde"), que vira o evento "Duolingo". A **foto só é usada quando é um upload real E o
-contato ainda não tem nenhuma** — os avatares de desenho do Duolingo nunca substituem
-uma foto verdadeira. Com *Adicionar como contato* ligado, quem você segue (ou só os
-mútuos) vira contato novo — **inclusive quem usa só o primeiro nome** (no Duolingo isso é
-comum; você decide depois se faz merge ou exclui) — e ninguém é duplicado.
-
-### O TikTok ficou "pausado" por captcha. O que fazer?
-
-O TikTok é a fonte mais desconfiada: de tempos em tempos ele mostra um quebra-cabeça
-("arraste a peça para encaixar") no seu próprio perfil, e enquanto ele não é resolvido
-nenhum clique funciona — a varredura de quem você segue nem chega a abrir a lista. Quando
-isso acontece, o TrueContact **pausa o TikTok** e mostra o motivo em **Configurações →
-Fontes → TikTok**, com o botão **Resolver captcha na tela virtual**. Clique nele: a tela
-virtual aparece logo abaixo, na própria aba, com o navegador já logado no seu perfil;
-resolva o quebra-cabeça
-e, assim que o modal some, a pausa é levantada e **a leitura de quem você segue acontece
-na hora, nessa mesma janela** (deixe-a aberta; leva alguns minutos). É de propósito: abrir
-outra sessão automatizada logo depois faz o TikTok pedir o captcha de novo. Não é preciso
-desconectar nem fazer login de novo.
-
-### Como conectar o TikTok e o que ele traz
-
-Em **Configurações → Fontes → TikTok**, clique em **Conectar TikTok** e faça o login na
-janela que abre (resolva o captcha, se aparecer). Do perfil de cada contato, o TrueContact
-traz **nome, foto e o link da bio** — o TikTok não expõe aniversário, cidade nem data de
-cadastro publicamente.
-
-- **Adicionar como contato:** pode criar contatos de *quem você segue* ou só dos *mútuos*
-  (quem você segue e te segue de volta). A primeira varredura lê a lista inteira; as
-  diárias param cedo assim que só encontram perfis já conhecidos.
-- Perfis **só com o primeiro nome ou apelido também entram** (você decide depois se faz merge ou exclui) e quem já é contato nunca é duplicado.
-- Como o TikTok é agressivo contra automação, há **carência de 24 horas** após o login e
-  pausa automática ao menor sinal de captcha ou limitação.
-
-### O TrueContact consulta o Gravatar dos meus contatos?
-
-Sim. Pelo e-mail de cada contato, o TrueContact verifica se existe um perfil público no
-**Gravatar**. Quando existe, acrescenta o nome de usuário do Gravatar, as redes que a pessoa
-verificou lá (X, LinkedIn, GitHub, YouTube…) e a foto — **a foto só entra em contatos que ainda
-não têm foto**. Cerca de 1 em cada 10 e-mails tem perfil. Ajuste em **Configurações → Fontes →
-Gravatar** (ligar/desligar, e-mails por ciclo e de quanto em quanto tempo consultar de novo).
-
-### O que o TrueContact faz com Linktree, about.me e cartões digitais nos meus contatos?
-
-Quando um contato tem como site uma página de links — **Linktree, about.me, bio.site, taplink** ou
-um cartão digital como **taggo.one** e **meucontato.io** — o TrueContact lê essa página pública e
-acrescenta ao contato as redes sociais, o WhatsApp e o e-mail que a pessoa colocou lá. Nada que
-você já tinha é substituído, e tudo fica no histórico como "Agregador de links". Ajuste em
-**Configurações → Fontes → Agregadores de links** (ligar/desligar, páginas por ciclo e de quanto em
-quanto tempo reler). Links do WhatsApp (wa.me) e do Telegram (t.me) gravados como site viram
-automaticamente telefone e perfil do Telegram.
-
-### Como conectar o Goodreads e o que ele traz
-
-O Goodreads é a fonte mais recente. Em **Configurações → Fontes → Goodreads**, clique em
-**Conectar Goodreads** e faça o login na janela do navegador que abre (e-mail/senha ou via
-Amazon). A sessão fica guardada localmente, como nas outras fontes.
-
-Do perfil de cada contato, o TrueContact traz **nome, foto, site pessoal, cidade,
-aniversário** (quando o perfil o torna público) e a **data de entrada no Goodreads**, que
-aparece nos eventos do contato como "Goodreads" — do mesmo jeito que a data de conexão do
-LinkedIn.
-
-- **Endereço personalizado do perfil:** quando a pessoa criou um endereço próprio no Goodreads
-  (ex.: `goodreads.com/luanamasoni`), é ele que fica no contato, no lugar do endereço genérico
-  com número (`goodreads.com/user/show/132179255-lua`). Esse nome de usuário ajuda a achar
-  duplicados: um perfil "Lua" com o endereço `luanamasoni` aparece nas sugestões de merge
-  junto da "Luana Masoni" que você já tinha no iPhone. Os perfis já salvos são lidos de novo
-  aos poucos, a cada ciclo, para trocar o endereço.
-- **Amigos e quem sigo como contatos:** com as opções *Adicionar amigos como contatos* e
-  *Adicionar quem sigo como contatos* ligadas (padrão), a lista de amigos e a de leitores
-  que você segue ("People You're Following") são varridas uma vez por dia e quem ainda não
-  é contato vira contato novo. Autores seguidos ficam de fora; perfis **só com o primeiro nome
-  também entram** (você decide depois no merge) e quem já é contato nunca é duplicado — contatos parecidos entram nas
-  sugestões de merge normais. Solicitações de amizade pendentes entram automaticamente
-  quando a pessoa aceita.
-- **Reverificação:** cada perfil é reconferido a cada 365 dias (ajustável), e o botão de
-  enriquecimento no painel do contato visita o perfil na hora.
-- **Perfis privados** são respeitados: o TrueContact lê só o que o perfil mostra.
-
-### De quantos em quantos dias cada fonte é reconferida?
-
-Cada fonte tem o seu próprio intervalo, ajustável na aba dela em **Configurações**:
-
-| Fonte | Padrão | Onde ajustar |
-|---|---|---|
-| LinkedIn | 365 dias | Fontes → LinkedIn |
-| Facebook | 7 dias | Fontes → Facebook |
-| Instagram | 180 dias | Fontes → Instagram |
-| X (Twitter) | 180 dias | Fontes → X |
-| Goodreads | 365 dias | Fontes → Goodreads |
-| TikTok | 180 dias | Fontes → TikTok |
-| Duolingo | 180 dias | Fontes → Duolingo |
-| WhatsApp | 30 dias | Fontes → WhatsApp |
-
-O contador reinicia a cada enriquecimento, manual ou automático — reduzir o intervalo deixa
-os dados mais frescos, mas aumenta o volume de visitas e, com ele, o risco de a rede limitar
-a conta. Os limites por ciclo de cada aba continuam valendo em cima disso.
+A sessão fica salva localmente, como acontece no seu próprio navegador. Se a rede encerrar a sessão — troca de senha, logout remoto, inatividade — o app avisa nas Configurações e basta reconectar.
 
 ### Como conectar o Instagram e o X (Twitter)
 
@@ -681,17 +352,13 @@ e pronto — a sessão fica guardada localmente.
 
 As duas redes são **fontes de enriquecimento**: o TrueContact lê perfis públicos para preencher os seus contatos, mas nunca publica, comenta ou envia nada em seu nome.
 
-### Como conectar
+### O que o TrueContact importa do WhatsApp
 
-Para qualquer uma das duas, o processo é o mesmo:
+Ao conectar, o TrueContact percorre as suas conversas e usa o que encontra para enriquecer os contatos que já existem — foto de perfil, nome de exibição e, em contas comerciais, os dados do perfil Business (site, e-mail, endereço, categoria).
 
-1. Abra as **Configurações** e vá à seção **LinkedIn** ou **Facebook**
-2. Clique em **"Conectar"**
-3. Uma janela de navegador se abre na página de login da rede
-4. Faça login normalmente, incluindo a verificação em duas etapas, se houver
-5. Assim que a rede confirmar a sessão, a janela fecha e o TrueContact assume dali em diante
+Quando chega uma mensagem de um número que não está na sua base, um contato novo é criado com esse telefone. Antes de criar, o sistema procura o número entre os contatos existentes, incluindo a variação com e sem o nono dígito — o objetivo é enriquecer quem já existe, não gerar duplicados.
 
-A sessão fica salva localmente, como acontece no seu próprio navegador. Se a rede encerrar a sessão — troca de senha, logout remoto, inatividade — o app avisa nas Configurações e basta reconectar.
+> **Nunca são criados contatos anônimos.** Se o WhatsApp não fornecer nenhum nome para o número, o contato não é criado — um registro só com um telefone e sem nome só ia sujar a sua agenda.
 
 ### O que cada radar faz
 
@@ -713,67 +380,136 @@ Tanto o LinkedIn quanto o Facebook são agressivos contra automação. O TrueCon
 
 Se o TrueContact detectar um bloqueio ou limitação de taxa, ele **encerra a sessão sozinha** e mostra um aviso nas Configurações, em vez de insistir e agravar a situação.
 
+### Por que não vejo a foto de alguns contatos do WhatsApp?
+
+**O WhatsApp respeita as configurações de privacidade de cada usuário.** Se um contato configurou a sua foto de perfil para ser visível apenas para os seus próprios contatos (ou para ninguém), o WhatsApp não disponibiliza essa foto a nenhum aplicativo. O TrueContact mostra um **ícone de privacidade** nesse caso — isso é comportamento correto, não um bug.
+
+> **Dica:** Se quiser ver a foto real de um contato específico, peça-lhe que abra as configurações de privacidade do WhatsApp → Foto de perfil → "Todos os Meus Contatos".
+
+### De onde veio cada dado?
+
+Com tantas fontes escrevendo no mesmo contato, saber a procedência de cada campo deixa de ser detalhe. Por isso **cada campo exibe um pequeno ícone de origem** — no nome, na foto, no cargo, na empresa, nos telefones, e-mails, endereços, datas, notas, grupos e relacionamentos:
+
+| Ícone | Significa |
+|---|---|
+| Apple | Veio do iCloud Contacts |
+| Google | Veio do Google Contacts |
+| LinkedIn | Importado do perfil do LinkedIn |
+| Facebook | Importado do perfil do Facebook |
+| WhatsApp | Veio do WhatsApp (foto, nome ou perfil Business) |
+| Lápis | Editado manualmente por você |
+| Setas convergindo | Resultado de uma fusão de contatos |
+
+Passe o mouse sobre o ícone para ver o nome da fonte. É esse mesmo rastro que permite ao sistema decidir quem pode sobrescrever o quê — e permite a você identificar rapidamente um dado que chegou errado de uma rede social.
+
+### De quantos em quantos dias cada fonte é reconferida?
+
+Cada fonte tem o seu próprio intervalo, ajustável na aba dela em **Configurações**:
+
+| Fonte | Padrão | Onde ajustar |
+|---|---|---|
+| LinkedIn | 365 dias | Fontes → LinkedIn |
+| Facebook | 7 dias | Fontes → Facebook |
+| Instagram | 180 dias | Fontes → Instagram |
+| X (Twitter) | 180 dias | Fontes → X |
+| Goodreads | 365 dias | Fontes → Goodreads |
+| TikTok | 180 dias | Fontes → TikTok |
+| Duolingo | 180 dias | Fontes → Duolingo |
+| WhatsApp | 30 dias | Fontes → WhatsApp |
+
+O contador reinicia a cada enriquecimento, manual ou automático — reduzir o intervalo deixa
+os dados mais frescos, mas aumenta o volume de visitas e, com ele, o risco de a rede limitar
+a conta. Os limites por ciclo de cada aba continuam valendo em cima disso.
+
+### Enriquecer um contato manualmente
+
+Não precisa esperar o ciclo automático. No painel do contato, o botão de enriquecimento ao lado do perfil social visita aquele perfil na hora e traz o que encontrar.
+
+### Acabei de conectar uma fonte e a fila dela está enorme. É normal?
+
+É. Na primeira conexão, o TrueContact lê a lista inteira (amigos, quem você segue) e
+coloca na fila todo mundo que ainda não é contato — centenas de perfis de uma vez. Essa
+**carga inicial** acontece uma única vez por fonte. A fila anda um pouco a cada ciclo
+(as fontes se revezam e cada uma tem uma fatia de tempo, para nenhuma ficar parada) e,
+depois de esvaziar, só entram os perfis novos do dia. O mesmo vale para o envio ao
+iCloud e ao Google: quando muitos contatos mudam de uma vez, o envio é feito em lotes
+para respeitar os limites da Apple e do Google, e os números do cabeçalho caem ao longo
+de algumas horas.
+
+### O que significam o ⚠️ e o 🚨 nos selos de fila do topo?
+
+- **⚠️** — a fonte não está conectada: a fila acumula, mas nada é processado até você conectar a conta em **Configurações → Fontes**.
+- **🚨** — a fonte precisa de ação sua: a sessão foi perdida ou a rede pediu um **captcha** / bloqueou temporariamente e a fonte está pausada. Passe o mouse sobre o 🚨 para ver o motivo e até quando vai a pausa; clique no selo para abrir a aba da fonte e usar **Conectar** ou **Resolver captcha na tela virtual**. O selo aparece mesmo quando a fila está vazia.
+
+### O LinkedIn leu o perfil pela metade. Perco os dados?
+
+Não. Se empresa e cargo, a foto ou uma das listas (telefones, e-mails, sites, endereço) não foi lida por lentidão da página, o perfil é salvo com o que foi lido, **nada do que já existia é apagado**, e o item volta para a fila. O próximo ciclo tenta completar, e na terceira vez aceita o que tiver. O histórico mostra a leitura como "Partial read, retrying next cycle" em vez de erro.
+
+O LinkedIn mudou o layout em outubro de 2026 (o nome saiu do título da página), e o TrueContact passou a ler o nome pelo título da aba. Se o mesmo campo deixar de ser lido em três perfis seguidos, o log avisa que o layout provavelmente mudou de novo.
+
+### Amigos Próximos do Instagram: como o TrueContact sabe quem está na lista?
+
+Lendo a lista como ela aparece na tela de Amigos Próximos do próprio Instagram, linha a linha: o controle marcado tem um ícone diferente do vazio, e é por ele que o TrueContact decide. Os dados brutos da página não servem: eles misturam a folha de compartilhar e a bandeja de stories, e por isso, até a 1.0.249, contatos como Netflix Brasil ou ClickBus entravam como amigos próximos sem estar na lista. Se a tela mudar e nenhum marcador for reconhecido, o TrueContact não enfileira ninguém e salva o HTML para diagnóstico, em vez de adivinhar.
+
+### O nome de um contato pode ser trocado por uma rede social?
+
+Não, com uma exceção. A regra vigente:
+
+- **Trocam o nome:** LinkedIn (fonte oficial do nome profissional), iCloud e Google (as suas agendas). O LinkedIn junta o nome atual com o dele e, quando o nome do LinkedIn já contém todas as palavras do atual, vale o do LinkedIn inteiro, na ordem dele.
+- **Facebook** troca o nome só quando o contato não tem LinkedIn.
+- **Todo o resto só dá nome ao contato que cria:** X, Instagram, TikTok, Goodreads, Duolingo, Telegram e WhatsApp. O nome de exibição dessas redes costuma ser apelido ou marca ("Eltonminetto.dev", "Carlos Modelo Mercado Imobiliário Global").
+- **O merge nunca mistura nomes.** O nome do contato que vence o merge é mantido inteiro: primeiro nome, nome do meio e sobrenome vêm do mesmo contato. Até a 1.0.258 o merge automático pegava campo a campo, e um nome do meio vazio podia receber o do outro contato.
+- Redes sociais também **não marcam nem desmarcam um contato existente como empresa**; só o contato que elas mesmas criam. Uma conta de empresa no X ou uma página comercial no Facebook não transformam a sua agenda.
+
+### Qual foto o TrueContact usa quando várias redes têm foto?
+
+A do **LinkedIn** é a preferencial. Se o contato tem perfil no LinkedIn e já tem foto, nenhuma outra fonte (Goodreads, Telegram, Duolingo, TikTok, X, WhatsApp…) troca essa foto — elas só preenchem quando o contato está sem foto. Uma foto escolhida por você (no iPhone, no Google, no painel ou no merge) continua sendo respeitada, e o botão de enriquecimento manual pode trocar a foto quando você pedir.
+
+### Uma página comercial pode transformar meu contato em empresa?
+
+Não mais. X, Facebook e Instagram só marcam como empresa o contato que **eles mesmos criaram**, e nunca desmarcam. A marca de empresa de um contato existente é sua (botão Empresa/Pessoa na ficha), do iCloud ou de uma URL de empresa do LinkedIn, e um perfil pessoal do LinkedIn (`/in/`) sempre prevalece: a pessoa continua pessoa mesmo com a página da empresa junto. A empresa de uma página vai para o campo organização, nunca para o nome. Um contato marcado como empresa fica só com a organização, sem nome de pessoa.
+
 ### Casos especiais que o sistema reconhece
 
 - **Páginas de empresa** — perfis que são páginas comerciais são marcados como empresa, e não como pessoa
 - **Perfis memorializados** — perfis de pessoas falecidas são detectados e removidos da fila de raspagem após o processamento
 - **Perfis apagados** — quando um endereço deixa de existir (erro 404), o perfil é marcado como inativo em vez de ser tentado indefinidamente
 
-### Enriquecer um contato manualmente
+### Dá para buscar um contato pelo @ da rede social?
 
-Não precisa esperar o ciclo automático. No painel do contato, o botão de enriquecimento ao lado do perfil social visita aquele perfil na hora e traz o que encontrar.
+Sim. A busca do topo encontra contatos pelo nome de usuário de qualquer rede, com ou sem o @. Também aceita nome do meio, palavras em qualquer ordem e sem acento.
+
+### Como filtrar os contatos por fonte (Instagram, Duolingo, WhatsApp…)?
+
+Abra **Filtros** na lista de contatos. No bloco **Fontes** há, para cada fonte, um par **Com** e **Sem**: LinkedIn, Facebook, Instagram, X (Twitter), Goodreads, TikTok, Duolingo, WhatsApp, Telegram e PDL. Para as redes sociais vale ter o perfil daquela rede no contato; para o WhatsApp, ter um telefone confirmado no WhatsApp; para o PDL, o contato já ter sido consultado. Os filtros se combinam — por exemplo, **Com Duolingo** + **Sem LinkedIn** lista quem veio só do Duolingo.
+
+### Redes Sociais suportadas
+
+O TrueContact normaliza e armazena perfis de:
+
+| Rede | Formato armazenado |
+|---|---|
+| LinkedIn | `linkedin.com/in/<slug>` |
+| Instagram | `instagram.com/<handle>` |
+| **Threads** | `threads.net/@<handle>` |
+| Twitter/X | `twitter.com/<handle>` |
+| GitHub | `github.com/<handle>` |
+| TikTok | `tiktok.com/@<handle>` |
+| Facebook | `facebook.com/<slug>` |
+| YouTube | `youtube.com/@<handle>` |
+| Pinterest | `pinterest.com/<handle>` |
+| Gravatar | `gravatar.com/<handle>` |
+| Goodreads | `goodreads.com/<vanity>` ou `goodreads.com/user/show/<id>-<nome>` |
+| Duolingo | `duolingo.com/profile/<usuario>` |
+| Telegram | `t.me/<usuario>` ou, sem @usuário, `t.me/+<número>` |
 
 ---
 
-## 6. Conectar o WhatsApp e o Telegram
+## 4. Outras fontes
 
-### Como reconectar com quem nunca trocou mensagem, ver as últimas conversas na ficha e cadastrar feriados?
+### O X estava criando contatos de perfis que eu não sigo. Foi corrigido?
 
-- **Régua "Reconexão":** já vem criada em Configurações → Réguas de comunicação, **desligada** e **com aprovação por envio**. O gatilho *Nunca trocou mensagem* pega quem tem WhatsApp confirmado, perfil em alguma rede (LinkedIn, Instagram…) e nunca trocou mensagem com você, existindo na base há pelo menos N dias (padrão 30). Entra aos poucos (3× o limite diário da régua por rodada, descontando quem ainda está aguardando) e uma vez na vida. Escreva os textos na categoria `reconexao`, ligue a régua e aprove cada envio na lista de inscrições ou na ficha.
-- **Textos iniciais:** as réguas "Novo cargo" e "Reconexão" já vêm com três textos cada (categorias `novo_cargo` e `reconexao`), no idioma da tela. Edite ou apague à vontade; elas continuam desligadas até você ligar.
-- **Contato novo na base:** inscreve quem apareceu na base há no máximo N dias (padrão 7), de qualquer fonte ou só de uma (LinkedIn, WhatsApp, iCloud, Google, Instagram…). A fonte é a do primeiro registro do histórico do contato. Uma vez na vida. Útil para uma mensagem de boas-vindas a quem chegou pelo LinkedIn.
-- **Aniversário de uma data (conexão, membro desde…):** todo ano, no dia em que uma data com o rótulo escolhido completa anos: "LinkedIn" = aniversário de conexão, "Discord" ou "GitHub" = membro desde, "Casamento"… O campo sugere os rótulos que existem na sua base. Datas sem ano real ficam de fora. Variáveis extras: `{{anos}}` (quantos anos completa) e `{{rotulo}}`.
-- **Mídia no passo:** cada passo pode levar uma imagem, um vídeo, um áudio ou um arquivo (botão *Anexar* no passo, miniatura para imagens). O texto do template vai como legenda; num áudio, vai logo depois. A mídia também sai no reenvio sem recibo e no "Testar comigo".
-- **Últimas mensagens na ficha:** as mensagens que o TrueContact enviou antes de 09/12/2026 (aniversários, ficha, agendadas) foram copiadas para o cartão "Últimas mensagens". Mensagens recebidas antes dessa data só aparecem se o WhatsApp mandar a sincronização completa de novo, o que acontece ao ler o QR outra vez.
-- **Últimas mensagens na ficha:** o cartão "Réguas e último contato" ganhou "Últimas mensagens (N)": as últimas trocas no WhatsApp com aquela pessoa, em balões (recebidas à esquerda, enviadas à direita, com um robô nas automáticas). Guardamos só as 30 mais recentes por contato, no seu próprio banco; áudio, imagem e documento aparecem pelo tipo (e pela legenda, se houver).
-- **Feriados extras:** em Limites globais, o campo "Feriados extras" aceita datas separadas por vírgula: `24/12` vale todo ano, `15/08/2027` só naquele ano. Somam-se aos feriados nacionais para as réguas com "Pular feriados nacionais".
-
-
-### Que gatilhos automáticos as réguas têm, e como sei se a mensagem foi entregue?
-
-Além de *Aniversário*, *Entrou no grupo* e *Manual*, há três gatilhos que observam o que acontece com o contato:
-
-- **Novo cargo (LinkedIn):** o gatilho inscreve quem **começou um cargo novo** há no máximo N dias (padrão 30), e só pelo LinkedIn: além de o cargo ou a empresa terem mudado, a **data de início** do cargo atual, lida da seção Experiência ("nov de 2026 - o momento"), tem de cair nessa janela. Quem só editou ou completou o currículo retroativamente não recebe mensagem. No máximo uma vez a cada 90 dias por contato. Os templates podem usar `{{cargo_anterior}}` e `{{empresa_anterior}}` ("Vi que você saiu da {{empresa_anterior}}, parabéns pelo novo cargo!"). Uma régua **"Novo cargo"** já vem criada, **desligada** e sem textos: escreva os templates na categoria `novo_cargo` e ligue-a.
-- **Sem conversa há N dias:** quem já trocou mensagem com você no WhatsApp e está em silêncio há mais tempo que isso (padrão 180 dias). Um silêncio novo depois de uma conversa nova conta como ocorrência nova. Quem nunca trocou mensagem fica de fora.
-- **Depois de outra régua:** quem concluiu a régua anterior (todos os passos enviados) e não respondeu, N dias depois do último envio. Serve para encadear uma régua de seguimento sem misturar os passos.
-
-Sobre a entrega: cada mensagem de régua guarda o recibo que o WhatsApp devolve, e a lista mostra "N entregues · N lidas" ao lado de "N envios". Em cada passo há a opção **"Reenviar se não entregou em 24 h"**: o mesmo texto sai de novo uma única vez quando o celular da pessoa ficou desligado ou o número mudou, nunca se ela já respondeu. O botão **Relatório** de cada régua mostra enviadas, entregues, lidas, quem respondeu, reenvios, inscrições por estado, saídas por motivo e os envios por dia dos últimos 30 dias.
-
-
-### O que são as réguas de comunicação e como criar uma?
-
-Uma régua é uma sequência de mensagens automáticas no WhatsApp, disparada por um gatilho. A regra que vale sempre: **a mesma régua nunca repete para o mesmo contato** (o aniversário conta por ano). Elas ficam em **Configurações → Réguas de comunicação**, e a antiga tela "Templates de Mensagens" vive dentro dela.
-
-- **Gatilhos:** *Aniversário* (régua de sistema, que você só liga/desliga e ajusta a janela), *Entrou no grupo* (todo membro do grupo escolhido entra, inclusive os atuais quando a régua é ativada) e *Manual* (você inscreve pela ficha do contato ou selecionando vários na lista e clicando em "Iniciar régua").
-- **Passos:** cada passo tem uma espera (dias e horas depois do anterior), uma **categoria de templates** (um template é sorteado a cada envio; crie a categoria no próprio passo e escreva os textos na seção de templates logo abaixo) e a opção "só se não respondeu ao passo anterior".
-- **Proteções do número:** janela de envio, só dias úteis, pular feriados nacionais, teto diário global (padrão 50) e por régua, quarentena entre réguas (padrão 7 dias), "pular se conversou nos últimos N dias" e, se quiser, **aprovação** antes de cada envio. Quem não tem telefone com WhatsApp, está na lixeira, é empresa ou divide o número com um contato mais antigo fica de fora, e a simulação mostra isso.
-- **Simular** lista quem receberia hoje e por que os outros ficaram de fora; **Testar comigo** manda o 1º passo ao seu próprio número; **Inscrições** mostra quem está em cada etapa, com "Aprovar" e "Tirar da régua".
-- **Na ficha do contato**, o cartão "Réguas e último contato" mostra a última mensagem recebida, o último envio manual e o último envio automático, as réguas em que a pessoa está e o botão "Iniciar régua". **Na lista**, um balão verde ao lado da data mostra quando foi a última troca no WhatsApp, e o filtro "Sem contato no WhatsApp há N dias" acha quem está parado.
-- **Variáveis** nos templates: `{{nome_amigavel}}`, `{{primeiro_nome}}`, `{{nome}}`, `{{empresa}}`, `{{cargo}}`, `{{cidade}}`, `{{grupo}}` e `{{dias_sem_contato}}`.
-
-Não há opção de descadastro: as réguas são para a sua rede de contatos, não para marketing. Cada envio fica no histórico do contato como "Régua <nome>, passo N de M".
-
-
-### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
-
-Não. Desde a versão 1.0.291, uma queda de rede nunca apaga a sessão do WhatsApp. Só três situações exigem um QR Code novo: você saiu do dispositivo pelo celular, o WhatsApp recusou a sessão, ou houve incompatibilidade de multi-dispositivo. Tudo o mais é transitório, e o app reconecta sozinho:
-
-- **Falha de rede do seu lado** (DNS, Wi-Fi oscilando, rota perdida): o app tenta de novo a cada 10 segundos, sem aumentar a espera, até a rede voltar. Além disso, ele guarda o último endereço conhecido de cada servidor (WhatsApp, iCloud, Google) e usa esse endereço quando a resolução de nomes falha, então uma falha de DNS passageira nem chega a derrubar a conexão.
-- **Erro vindo do servidor do WhatsApp** (conexão encerrada, reinício pedido): reconecta em segundos, com a espera crescendo até 5 minutos se o erro se repetir.
-- **Mais de 10 falhas seguidas:** a tela de Configurações passa a mostrar "Sem conexão com o WhatsApp… continuo tentando", mas o app não desiste e a sessão fica intacta.
-
-Em versões anteriores, 6 falhas seguidas de qualquer tipo apagavam a sessão e o QR Code tinha de ser lido novamente. Era isso que acontecia nas quedas de internet, e já não acontece.
-
+Sim, na 1.0.248. A página "Seguindo" do X também devolve as sugestões "Quem seguir", e o TrueContact aceitava todo perfil que a página trazia. Agora só entra quem o X confirma como seguido (ou seguidor, na lista de seguidores). Perfis criados antes dessa correção a partir de sugestões podem ser excluídos normalmente.
 
 ### Como conectar o Telegram e o que ele traz
 
@@ -797,6 +533,147 @@ iCloud/Google. Com a opção de verificação ligada, o TrueContact também conf
 pequenos **quais telefones da sua agenda têm Telegram** (a importação de teste é
 desfeita na hora, sem poluir sua agenda do Telegram).
 
+### Como conectar o TikTok e o que ele traz
+
+Em **Configurações → Fontes → TikTok**, clique em **Conectar TikTok** e faça o login na
+janela que abre (resolva o captcha, se aparecer). Do perfil de cada contato, o TrueContact
+traz **nome, foto e o link da bio** — o TikTok não expõe aniversário, cidade nem data de
+cadastro publicamente.
+
+- **Adicionar como contato:** pode criar contatos de *quem você segue* ou só dos *mútuos*
+  (quem você segue e te segue de volta). A primeira varredura lê a lista inteira; as
+  diárias param cedo assim que só encontram perfis já conhecidos.
+- Perfis **só com o primeiro nome ou apelido também entram** (você decide depois se faz merge ou exclui) e quem já é contato nunca é duplicado.
+- Como o TikTok é agressivo contra automação, há **carência de 24 horas** após o login e
+  pausa automática ao menor sinal de captcha ou limitação.
+
+### O TikTok deixa de seguir automaticamente quem eu excluo?
+
+Sim, se você quiser. Ao excluir um contato **sem grupo** que **veio do TikTok** e que você segue, o TrueContact agenda o unfollow. Ele é feito **na sua própria lista "Seguindo"**, sem visitar o perfil de ninguém, porque visitar perfis é o que dispara o captcha. A lista é lida uma vez por sessão, e cada alvo encontrado recebe o clique, com pausa de 8 a 20 segundos entre um e outro.
+
+Limites, os dois em **Configurações → Fontes → TikTok**: "Unfollows por ciclo" (padrão 10) e "Unfollows por dia" (padrão 100). Quem não coube hoje fica para amanhã, e uma sessão que terminou no meio da lista retoma de onde parou. Restaurar o contato da lixeira cancela o unfollow pendente. Quem passou por esse processo nunca mais é recriado pela lista "Seguindo".
+
+A sessão do botão **Resolver captcha na tela virtual** também faz os unfollows pendentes, com você presente para resolver um captcha se ele aparecer. Ela visita ainda os perfis do TikTok que estão na fila (o número ao lado do ícone do TikTok): depois de um captcha, o ciclo automático deixa de abrir perfis por alguns dias, e é nessa sessão que eles são lidos.
+
+### O TikTok ficou "pausado" por captcha. O que fazer?
+
+O TikTok é a fonte mais desconfiada: de tempos em tempos ele mostra um quebra-cabeça
+("arraste a peça para encaixar") no seu próprio perfil, e enquanto ele não é resolvido
+nenhum clique funciona — a varredura de quem você segue nem chega a abrir a lista. Quando
+isso acontece, o TrueContact **pausa o TikTok** e mostra o motivo em **Configurações →
+Fontes → TikTok**, com o botão **Resolver captcha na tela virtual**. Clique nele: a tela
+virtual aparece logo abaixo, na própria aba, com o navegador já logado no seu perfil;
+resolva o quebra-cabeça
+e, assim que o modal some, a pausa é levantada e **a leitura de quem você segue acontece
+na hora, nessa mesma janela** (deixe-a aberta; leva alguns minutos). É de propósito: abrir
+outra sessão automatizada logo depois faz o TikTok pedir o captcha de novo. Não é preciso
+desconectar nem fazer login de novo.
+
+### Por que o TikTok abre o navegador só duas vezes por dia?
+
+Porque cada abertura do navegador automatizado é exposição ao anti-robô do TikTok. O limite fica em **Configurações → Fontes → TikTok → Sessões por dia** (padrão 2). Esgotado, o selo do TikTok no topo continua mostrando a fila, mas o ciclo registra "2 of 2 browser session(s) used today" e espera a meia-noite. O botão Resolver captcha e o Enriquecer manual não contam.
+
+Outras proteções: pausa crescente depois de um bloqueio (24 horas no primeiro em 7 dias, 72 no segundo, 7 dias do terceiro em diante; o Resolver captcha libera na hora); captcha só conta quando o desafio está visível de verdade, porque o TikTok monta um contêiner vazio depois de cada clique; e o ciclo não abre o TikTok enquanto a sessão do Resolver captcha estiver usando o mesmo navegador.
+
+A recomendação continua sendo manter **Visitar perfis automaticamente** desligado: todos os captchas registrados vieram de visitas a perfil, nenhum da leitura da lista, e a lista "Seguindo" já cria os contatos sem navegador.
+
+### Por que os contatos do TikTok vêm só com nome, @ e foto?
+
+O TikTok pede um captcha a cada um ou dois perfis abertos automaticamente — visitar os mais de dois mil perfis que você segue levaria meses. Por isso o TrueContact cria os contatos **direto da lista "Seguindo"**, que já traz o nome, o @usuário e a foto de cada pessoa, sem abrir perfil nenhum (e sem captcha). A bio e os links da bio, que só aparecem no perfil, podem ser buscados para um contato específico pelo botão **Enriquecer** no cartão do TikTok.
+
+### Como conectar o Goodreads e o que ele traz
+
+O Goodreads é a fonte mais recente. Em **Configurações → Fontes → Goodreads**, clique em
+**Conectar Goodreads** e faça o login na janela do navegador que abre (e-mail/senha ou via
+Amazon). A sessão fica guardada localmente, como nas outras fontes.
+
+Do perfil de cada contato, o TrueContact traz **nome, foto, site pessoal, cidade,
+aniversário** (quando o perfil o torna público) e a **data de entrada no Goodreads**, que
+aparece nos eventos do contato como "Goodreads" — do mesmo jeito que a data de conexão do
+LinkedIn.
+
+- **Endereço personalizado do perfil:** quando a pessoa criou um endereço próprio no Goodreads
+  (ex.: `goodreads.com/luanamasoni`), é ele que fica no contato, no lugar do endereço genérico
+  com número (`goodreads.com/user/show/132179255-lua`). Esse nome de usuário ajuda a achar
+  duplicados: um perfil "Lua" com o endereço `luanamasoni` aparece nas sugestões de merge
+  junto da "Luana Tavolar" que você já tinha no iPhone. Os perfis já salvos são lidos de novo
+  aos poucos, a cada ciclo, para trocar o endereço.
+- **Amigos e quem sigo como contatos:** com as opções *Adicionar amigos como contatos* e
+  *Adicionar quem sigo como contatos* ligadas (padrão), a lista de amigos e a de leitores
+  que você segue ("People You're Following") são varridas uma vez por dia e quem ainda não
+  é contato vira contato novo. Autores seguidos ficam de fora; perfis **só com o primeiro nome
+  também entram** (você decide depois no merge) e quem já é contato nunca é duplicado — contatos parecidos entram nas
+  sugestões de merge normais. Solicitações de amizade pendentes entram automaticamente
+  quando a pessoa aceita.
+- **Reverificação:** cada perfil é reconferido a cada 365 dias (ajustável), e o botão de
+  enriquecimento no painel do contato visita o perfil na hora.
+- **Perfis privados** são respeitados: o TrueContact lê só o que o perfil mostra.
+
+### Como conectar o Duolingo e o que ele traz
+
+Em **Configurações → Fontes → Duolingo**, clique em **Conectar Duolingo** e entre na
+janela que abre (e-mail/senha ou login social). De cada contato, o TrueContact traz
+**nome, o perfil** (`duolingo.com/profile/...`) e a **data de entrada** ("Por aqui
+desde"), que vira o evento "Duolingo". A **foto só é usada quando é um upload real E o
+contato ainda não tem nenhuma** — os avatares de desenho do Duolingo nunca substituem
+uma foto verdadeira. Com *Adicionar como contato* ligado, quem você segue (ou só os
+mútuos) vira contato novo — **inclusive quem usa só o primeiro nome** (no Duolingo isso é
+comum; você decide depois se faz merge ou exclui) — e ninguém é duplicado.
+
+### Como funciona a fonte GitHub?
+
+Em Configurações → Fontes → GitHub, clique em "Conectar GitHub" e faça login no GitHub na janela do navegador (senha, código do aplicativo ou passkey). Uma vez por dia o TrueContact lê quem você segue (e, se você escolher, quem segue você) e cria um contato para cada pessoa que ainda não existe. Cada perfil é lido pela página do GitHub com a sua sessão: nome, foto, e-mail público (o GitHub só o mostra para quem está logado), empresa, local, site, os links sociais do perfil e os links pessoais do README, como LinkedIn, X, YouTube, Medium e dev.to, além da data de criação da conta. Logos de tecnologias, selos, repositórios e páginas de empresas citadas no README ficam de fora, assim como as organizações que você segue e o avatar padrão do GitHub. O nome só cria o contato, a foto, a empresa e o endereço só preenchem o que está vazio, e nada vai para as notas. Quem já é seu contato é achado pelo @ do GitHub, pelo e-mail ou por outro perfil social, nunca pelo nome; o resto vira contato próprio e o merge decide.
+
+### Como funciona a fonte Slack?
+
+Em Configurações → Fontes → Slack, clique em "Conectar Slack" e faça login no Slack Web na janela do navegador (código por e-mail, senha ou SSO). Não é preciso criar app nem token. A cada ciclo, todos os membros do workspace viram contatos e ficam atualizados: nome, @, e-mail, telefone, cargo, foto e os campos personalizados do perfil (links, local, aniversário). Quem já é contato é achado pelo e-mail ou pelo telefone e nunca é duplicado. Cargo, empresa (o nome do workspace) e foto só são trocados quando vieram do próprio Slack; o que veio de outra fonte ou foi digitado por você fica. Dá para escolher o workspace, incluir ou não os convidados e escolher um dos seus grupos para todos os membros ativos. Contas desativadas também viram contato, sem empresa, cargo e grupo. Bots e apps ficam de fora. A leitura do workspace no ciclo é feita uma vez por dia por padrão (campo "Intervalo de sincronização"), porque cada leitura abre um navegador; o botão Sincronizar lê na hora.
+
+### Como funciona a fonte Discord?
+
+Desde a 1.0.265. Em Configurações → Fontes → Discord, clique em "Conectar Discord" e faça login na janela do navegador (e-mail e senha, QR pelo app do celular ou login social). Uma vez por dia o TrueContact lê a sua lista de amigos e cria um contato para cada amigo que ainda não existe (quem já é contato nunca é duplicado). Depois, perfil a perfil, com pausa de 20 a 45 segundos entre eles, lê o @, o nome de exibição, a foto, os links da bio e as **contas verificadas de outras redes** que a pessoa ligou ao Discord: GitHub, X, Instagram, TikTok, Facebook, YouTube, Twitch, Reddit, Spotify, Steam, Bluesky, Mastodon, Roblox, Xbox, eBay e PayPal viram perfis sociais do contato, com a URL do próprio serviço; PlayStation, Epic Games, Battle.net, Riot e afins, que não têm página pública, ficam registrados só com o @; um domínio próprio vira site e o Skype vira mensageiro. Essas contas também servem para reconhecer um contato que você já tinha por outra rede. "Amigos desde" entra como data do contato. O nome do Discord só é usado para criar o contato (costuma ser apelido), e a foto só preenche quem ainda não tem foto. O nome de exibição vai para o apelido só quando ele está vazio. As notas do contato nunca são alteradas.
+
+### Como funciona a fonte Snapchat?
+
+Em Configurações → Fontes → Snapchat, clique em "Conectar Snapchat" e faça login no Snapchat Web na janela do navegador (usuário, senha e o código que o Snapchat manda para o celular). Uma vez por dia o TrueContact lê a sua lista de amigos e os pedidos de amizade que você enviou e cria um contato para cada um que ainda não existe — o objetivo é limpar a lista e ter o @ de todos. O perfil de cada pessoa é lido pela página pública do Snapchat, sem abrir o navegador: nome de exibição e, em perfis públicos, foto, bio e site. O Bitmoji nunca vira foto, o nome só cria o contato e a foto só preenche quem ainda não tem. Cada amigo e cada pedido vira um contato próprio, nunca ligado a outro só pelo nome: o nome de um pedido é o da sua agenda, e o @ é de quem tem hoje aquele número. Quem já é seu contato é juntado pelo merge automático ou aparece nas sugestões de merge.
+
+### Como funciona a fonte Chess.com?
+
+Em Configurações → Fontes → Chess.com, clique em "Conectar Chess.com" e faça login na janela do navegador. Uma vez por dia o TrueContact lê as suas listas — amigos e os pedidos de amizade que você enviou — e cria um contato para cada pessoa que ainda não existe (quem já é contato nunca é duplicado; em "Adicionar como contato" dá para escolher só amigos). Cada perfil é lido pela API pública do Chess.com, sem abrir o navegador: nome, foto, cidade e país (como endereço, só para quem ainda não tem), a data de cadastro no Chess.com, o título de xadrez, a Twitch de quem é streamer, a bio e os links de outras redes da página do perfil. O nome do Chess.com só cria o contato, a foto só preenche quem não tem. Da bio entram só os links; as notas do contato nunca são alteradas.
+
+### O TrueContact consulta o Gravatar dos meus contatos?
+
+Sim. Pelo e-mail de cada contato, o TrueContact verifica se existe um perfil público no
+**Gravatar**. Quando existe, acrescenta o nome de usuário do Gravatar, as redes que a pessoa
+verificou lá (X, LinkedIn, GitHub, YouTube…) e a foto — **a foto só entra em contatos que ainda
+não têm foto**. Cerca de 1 em cada 10 e-mails tem perfil. Ajuste em **Configurações → Fontes →
+Gravatar** (ligar/desligar, e-mails por ciclo e de quanto em quanto tempo consultar de novo).
+
+### O que o TrueContact faz com Linktree, about.me e cartões digitais nos meus contatos?
+
+Quando um contato tem como site uma página de links — **Linktree, about.me, bio.site, taplink** ou
+um cartão digital como **taggo.one** e **meucontato.io** — o TrueContact lê essa página pública e
+acrescenta ao contato as redes sociais, o WhatsApp e o e-mail que a pessoa colocou lá. Nada que
+você já tinha é substituído, e tudo fica no histórico como "Agregador de links". Ajuste em
+**Configurações → Fontes → Agregadores de links** (ligar/desligar, páginas por ciclo e de quanto em
+quanto tempo reler). Links do WhatsApp (wa.me) e do Telegram (t.me) gravados como site viram
+automaticamente telefone e perfil do Telegram.
+
+### O que é o People Data Labs (PDL) e para que serve?
+
+O PDL é um serviço que **descobre perfis** — principalmente o LinkedIn — a partir de um
+telefone ou e-mail. O TrueContact o usa só para contatos que **não têm nenhuma rede
+social**: todo dia consulta alguns deles (3 por padrão) e, quando encontra, grava o
+perfil e as outras fontes passam a enriquecer o contato normalmente. Cada contato é
+consultado uma vez só (e de novo apenas depois de meses), porque cada consulta gasta
+crédito. Para ativar, crie uma chave gratuita em
+[dashboard.peopledatalabs.com](https://dashboard.peopledatalabs.com/api-keys) (o plano
+gratuito dá cerca de 100 consultas por mês) e cole em **Configurações → Fontes → PDL**.
+No cartão de um contato, o botão **Descobrir via PDL** faz a consulta na hora.
+
+---
+
+## 5. Mensagens automáticas no WhatsApp
+
 ### Passo a passo: leitura do QR Code (WhatsApp)
 
 **No TrueContact:**
@@ -815,33 +692,6 @@ desfeita na hora, sem poluir sua agenda do Telegram).
 5. Aguarde a confirmação
 
 > **Nota:** O TrueContact aparece como "Chrome em [nome do computador]" na lista de dispositivos conectados. O WhatsApp permite até 4 dispositivos ao mesmo tempo.
-
-### Resolver problemas de conexão
-
-**O QR Code expira antes de conseguir ler:**
-Clique em "Atualizar QR Code" nas Configurações. O código é regenerado instantaneamente.
-
-**"Sessão desligada" aparece nas Configurações:**
-O WhatsApp desconecta dispositivos inativos por mais de 14 dias. Repita o processo de conexão.
-
-**O WhatsApp diz "Número de dispositivos atingido":**
-Remova um dispositivo existente em **WhatsApp → Configurações → Dispositivos conectados** e tente novamente.
-
-### O que o TrueContact importa do WhatsApp
-
-Ao conectar, o TrueContact percorre as suas conversas e usa o que encontra para enriquecer os contatos que já existem — foto de perfil, nome de exibição e, em contas comerciais, os dados do perfil Business (site, e-mail, endereço, categoria).
-
-Quando chega uma mensagem de um número que não está na sua base, um contato novo é criado com esse telefone. Antes de criar, o sistema procura o número entre os contatos existentes, incluindo a variação com e sem o nono dígito — o objetivo é enriquecer quem já existe, não gerar duplicados.
-
-> **Nunca são criados contatos anônimos.** Se o WhatsApp não fornecer nenhum nome para o número, o contato não é criado — um registro só com um telefone e sem nome só ia sujar a sua agenda.
-
-### Por que alguns contatos aparecem sem foto mesmo com WhatsApp?
-
-Veja [Por que não vejo a foto de alguns contatos do WhatsApp?](#por-que-não-vejo-a-foto-de-alguns-contatos-do-whatsapp) na seção de sincronização — é uma configuração de privacidade do outro lado, não uma falha do app.
-
----
-
-## 7. Templates e Automações
 
 ### O que são templates?
 
@@ -901,59 +751,94 @@ O agendamento aceita **texto, imagem, áudio, vídeo e documento**. Mensagens ag
 
 No painel inicial, o card **Aniversariantes de Hoje** mostra, ao lado de cada pessoa, o mesmo botão de parabéns que existe dentro do contato: **🎂 Parabéns** enquanto a mensagem não saiu, **✅ Enviado** depois. Assim dá para percorrer a lista do dia sem abrir contato por contato. Quem não tem telefone cadastrado continua mostrando a data.
 
+### O que são as réguas de comunicação e como criar uma?
+
+Uma régua é uma sequência de mensagens automáticas no WhatsApp, disparada por um gatilho. A regra que vale sempre: **a mesma régua nunca repete para o mesmo contato** (o aniversário conta por ano). Elas ficam em **Configurações → Réguas de comunicação**, e a antiga tela "Templates de Mensagens" vive dentro dela.
+
+- **Gatilhos:** *Aniversário* (régua de sistema, que você só liga/desliga e ajusta a janela), *Entrou no grupo* (todo membro do grupo escolhido entra, inclusive os atuais quando a régua é ativada) e *Manual* (você inscreve pela ficha do contato ou selecionando vários na lista e clicando em "Iniciar régua").
+- **Passos:** cada passo tem uma espera (dias e horas depois do anterior), uma **categoria de templates** (um template é sorteado a cada envio; crie a categoria no próprio passo e escreva os textos na seção de templates logo abaixo) e a opção "só se não respondeu ao passo anterior".
+- **Proteções do número:** janela de envio, só dias úteis, pular feriados nacionais, teto diário global (padrão 50) e por régua, quarentena entre réguas (padrão 7 dias), "pular se conversou nos últimos N dias" e, se quiser, **aprovação** antes de cada envio. Quem não tem telefone com WhatsApp, está na lixeira, é empresa ou divide o número com um contato mais antigo fica de fora, e a simulação mostra isso.
+- **Simular** lista quem receberia hoje e por que os outros ficaram de fora; **Testar comigo** manda o 1º passo ao seu próprio número; **Inscrições** mostra quem está em cada etapa, com "Aprovar" e "Tirar da régua".
+- **Na ficha do contato**, o cartão "Réguas e último contato" mostra a última mensagem recebida, o último envio manual e o último envio automático, as réguas em que a pessoa está e o botão "Iniciar régua". **Na lista**, um balão verde ao lado da data mostra quando foi a última troca no WhatsApp, e o filtro "Sem contato no WhatsApp há N dias" acha quem está parado.
+- **Variáveis** nos templates: `{{nome_amigavel}}`, `{{primeiro_nome}}`, `{{nome}}`, `{{empresa}}`, `{{cargo}}`, `{{cidade}}`, `{{grupo}}` e `{{dias_sem_contato}}`.
+
+Não há opção de descadastro: as réguas são para a sua rede de contatos, não para marketing. Cada envio fica no histórico do contato como "Régua <nome>, passo N de M".
+
+### Que gatilhos automáticos as réguas têm, e como sei se a mensagem foi entregue?
+
+Além de *Aniversário*, *Entrou no grupo* e *Manual*, há três gatilhos que observam o que acontece com o contato:
+
+- **Novo cargo (LinkedIn):** o gatilho inscreve quem **começou um cargo novo** há no máximo N dias (padrão 30), e só pelo LinkedIn: além de o cargo ou a empresa terem mudado, a **data de início** do cargo atual, lida da seção Experiência ("nov de 2026 - o momento"), tem de cair nessa janela. Quem só editou ou completou o currículo retroativamente não recebe mensagem. No máximo uma vez a cada 90 dias por contato. Os templates podem usar `{{cargo_anterior}}` e `{{empresa_anterior}}` ("Vi que você saiu da {{empresa_anterior}}, parabéns pelo novo cargo!"). Uma régua **"Novo cargo"** já vem criada, **desligada** e sem textos: escreva os templates na categoria `novo_cargo` e ligue-a.
+- **Sem conversa há N dias:** quem já trocou mensagem com você no WhatsApp e está em silêncio há mais tempo que isso (padrão 180 dias). Um silêncio novo depois de uma conversa nova conta como ocorrência nova. Quem nunca trocou mensagem fica de fora.
+- **Depois de outra régua:** quem concluiu a régua anterior (todos os passos enviados) e não respondeu, N dias depois do último envio. Serve para encadear uma régua de seguimento sem misturar os passos.
+
+Sobre a entrega: cada mensagem de régua guarda o recibo que o WhatsApp devolve, e a lista mostra "N entregues · N lidas" ao lado de "N envios". Em cada passo há a opção **"Reenviar se não entregou em 24 h"**: o mesmo texto sai de novo uma única vez quando o celular da pessoa ficou desligado ou o número mudou, nunca se ela já respondeu. O botão **Relatório** de cada régua mostra enviadas, entregues, lidas, quem respondeu, reenvios, inscrições por estado, saídas por motivo e os envios por dia dos últimos 30 dias.
+
+### Como reconectar com quem nunca trocou mensagem, ver as últimas conversas na ficha e cadastrar feriados?
+
+- **Régua "Reconexão":** já vem criada em Configurações → Réguas de comunicação, **desligada** e **com aprovação por envio**. O gatilho *Nunca trocou mensagem* pega quem tem WhatsApp confirmado, perfil em alguma rede (LinkedIn, Instagram…) e nunca trocou mensagem com você, existindo na base há pelo menos N dias (padrão 30). Entra aos poucos (3× o limite diário da régua por rodada, descontando quem ainda está aguardando) e uma vez na vida. Escreva os textos na categoria `reconexao`, ligue a régua e aprove cada envio na lista de inscrições ou na ficha.
+- **Textos iniciais:** as réguas "Novo cargo" e "Reconexão" já vêm com três textos cada (categorias `novo_cargo` e `reconexao`), no idioma da tela. Edite ou apague à vontade; elas continuam desligadas até você ligar.
+- **Contato novo na base:** inscreve quem apareceu na base há no máximo N dias (padrão 7), de qualquer fonte ou só de uma (LinkedIn, WhatsApp, iCloud, Google, Instagram…). A fonte é a do primeiro registro do histórico do contato. Uma vez na vida. Útil para uma mensagem de boas-vindas a quem chegou pelo LinkedIn.
+- **Aniversário de uma data (conexão, membro desde…):** todo ano, no dia em que uma data com o rótulo escolhido completa anos: "LinkedIn" = aniversário de conexão, "Discord" ou "GitHub" = membro desde, "Casamento"… O campo sugere os rótulos que existem na sua base. Datas sem ano real ficam de fora. Variáveis extras: `{{anos}}` (quantos anos completa) e `{{rotulo}}`.
+- **Mídia no passo:** cada passo pode levar uma imagem, um vídeo, um áudio ou um arquivo (botão *Anexar* no passo, miniatura para imagens). O texto do template vai como legenda; num áudio, vai logo depois. A mídia também sai no reenvio sem recibo e no "Testar comigo".
+- **Últimas mensagens na ficha:** as mensagens que o TrueContact enviou antes de 09/12/2026 (aniversários, ficha, agendadas) foram copiadas para o cartão "Últimas mensagens". Mensagens recebidas antes dessa data só aparecem se o WhatsApp mandar a sincronização completa de novo, o que acontece ao ler o QR outra vez.
+- **Últimas mensagens na ficha:** o cartão "Réguas e último contato" ganhou "Últimas mensagens (N)": as últimas trocas no WhatsApp com aquela pessoa, em balões (recebidas à esquerda, enviadas à direita, com um robô nas automáticas). Guardamos só as 30 mais recentes por contato, no seu próprio banco; áudio, imagem e documento aparecem pelo tipo (e pela legenda, se houver).
+- **Feriados extras:** em Limites globais, o campo "Feriados extras" aceita datas separadas por vírgula: `24/12` vale todo ano, `15/08/2027` só naquele ano. Somam-se aos feriados nacionais para as réguas com "Pular feriados nacionais".
+
+### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
+
+Não. Desde a versão 1.0.291, uma queda de rede nunca apaga a sessão do WhatsApp. Só três situações exigem um QR Code novo: você saiu do dispositivo pelo celular, o WhatsApp recusou a sessão, ou houve incompatibilidade de multi-dispositivo. Tudo o mais é transitório, e o app reconecta sozinho:
+
+- **Falha de rede do seu lado** (DNS, Wi-Fi oscilando, rota perdida): o app tenta de novo a cada 10 segundos, sem aumentar a espera, até a rede voltar. Além disso, ele guarda o último endereço conhecido de cada servidor (WhatsApp, iCloud, Google) e usa esse endereço quando a resolução de nomes falha, então uma falha de DNS passageira nem chega a derrubar a conexão.
+- **Erro vindo do servidor do WhatsApp** (conexão encerrada, reinício pedido): reconecta em segundos, com a espera crescendo até 5 minutos se o erro se repetir.
+- **Mais de 10 falhas seguidas:** a tela de Configurações passa a mostrar "Sem conexão com o WhatsApp… continuo tentando", mas o app não desiste e a sessão fica intacta.
+
+Em versões anteriores, 6 falhas seguidas de qualquer tipo apagavam a sessão e o QR Code tinha de ser lido novamente. Era isso que acontecia nas quedas de internet, e já não acontece.
+
+### Resolver problemas de conexão
+
+**O QR Code expira antes de conseguir ler:**
+Clique em "Atualizar QR Code" nas Configurações. O código é regenerado instantaneamente.
+
+**"Sessão desligada" aparece nas Configurações:**
+O WhatsApp desconecta dispositivos inativos por mais de 14 dias. Repita o processo de conexão.
+
+**O WhatsApp diz "Número de dispositivos atingido":**
+Remova um dispositivo existente em **WhatsApp → Configurações → Dispositivos conectados** e tente novamente.
+
 ---
 
-## 8. Operações em Lote e Indicadores
+## 6. Merge, histórico e desfazer
 
-### Que pistas novas a tela de sugestões de merge usa?
+### Contatos Duplicados (Merge Inteligente)
 
-A tela pontua cada par de 0 a 100 e mostra as pistas que encontrou. Pistas acrescentadas em outubro de 2026:
+O TrueContact detecta automaticamente contatos duplicados comparando:
+- Nome (fuzzy matching)
+- Email
+- Telefone (normalizado)
+- Perfis de redes sociais
 
-- **Só um tem grupo** (+20): você agrupa quem conhece, e o contato sem grupo costuma ser a cópia que uma rede criou depois. O contrário, **os dois têm grupo** (−15), é pista contra.
-- **@ é o nome abreviado em ordem** ("Cristiane" @crisluzsa = Cristiane Luz Salustiano) e **@ é a inicial do nome + um sobrenome raro** ("Dan" @dfamano = Daniel Famano).
-- **@ é o nome sem a letra acentuada** (Tércio Gaspar × @trciogaspar).
-- **E-mail sem o sufixo curto é o @** ("fabriciovmartins.sp" × @fabriciovmartins), **primeiro nome + iniciais + sobrenome** ("julioaoliveira") e **nome invertido** ("santosigor").
-- **Nome ou @ colado** com o início do primeiro nome e um sobrenome raro ("Gusjahnz" × Gustavo Jahnz).
+Quando novos duplicados são detectados, uma **notificação nativa** é enviada com a contagem. Clique na notificação para abrir diretamente a tela de Merge.
 
-Essas pistas só alimentam a sugestão manual. O merge automático continua restrito aos casos da seção **Configurações → Normalização → Deduplicação e Merge**, cada um com o seu interruptor. Um contato cujo nome é só "User" ou o próprio @ não gera sugestão por nome.
-
-### Como filtrar as sugestões por pista?
-
-No topo da lista de sugestões há filtros **Com / Sem** para cada pista, com a contagem de pares, no mesmo estilo dos filtros de fonte da lista de contatos. O filtro vale sobre a lista inteira de pares calculados, não só sobre os primeiros mil exibidos. O botão de merge na ficha do contato é um link: Command ou Ctrl + clique abre a comparação em outra aba.
-
-### Fiz merge e o par continuou na lista. Foi corrigido?
-
-Sim. O recálculo das sugestões roda em segundo plano e pode esperar o ciclo de leitura terminar. Até a 1.0.253, nesse intervalo o par recém-fundido continuava na tela e um segundo clique dava erro. Agora fundir, excluir ou ignorar tira o par da lista na hora, e a lista é podada a cada 15 segundos de pares com contato na lixeira.
-
-### O merge pode misturar o nome de dois contatos?
-
-Não mais. O nome do contato vencedor é mantido como um bloco: primeiro nome, nome do meio e sobrenome vêm do mesmo contato. Até a 1.0.258 o merge automático pegava cada campo do primeiro contato que o tinha preenchido, e "Heitor Kuser" virou "Heitor Kuser Mercado Imobiliário Kuser" ao absorver um contato criado pelo Instagram. O vencedor é o contato que está no iCloud e, entre dois, o mais antigo; um contato com nome genérico ("User") nunca vence.
-
-### Como funciona o cartão "Sem grupo" da tela inicial?
-
-Ele abre em **Outras**, escondendo os contatos criados pelas listas do TikTok, Duolingo e Goodreads, que costumam ser muitos. O filtro por origem mostra cada rede com a contagem, e inclui o Telegram. Cada linha traz o chip da rede de onde o contato veio, o botão de grupo e um botão de excluir. Atribuir um grupo tira o contato da lista na hora. No celular, aniversariantes, contatos sem grupo e convites do LinkedIn ficam numa faixa no topo da lista, e cada um abre o cartão em tela cheia.
-
-### O merge junta os nomes dos dois contatos?
-
-Sim, quando um nome acrescenta algo ao outro. No comparador do **Merge Inteligente**, logo abaixo da linha **Nome**, aparece a linha **Nome combinado** já marcada — por exemplo, "Andressa Maltaca" com "Andressa Gonçalves" vira **Andressa Gonçalves Maltaca**. A junção usa a mesma higienização de nomes do restante do app: não repete partes, ignora diminutivos ("Dan" dentro de "Daniel") e preserva conectivos quando um nome já contém o outro ("Priscilla Freitas" com "Priscilla Bilecki de Freitas" fica "Priscilla Bilecki de Freitas"). As partes novas entram antes do último sobrenome do nome que você escolheu na linha Nome, para o contato continuar sendo conhecido pelo mesmo sobrenome. Desmarque a caixa para gravar só o nome escolhido.
+Casos sem qualquer ambiguidade — contatos com exatamente o mesmo nome e nenhum dado conflitante entre si — são fundidos automaticamente pelo **auto-merge de alta fidelidade**. Também entram nele contatos com o nome completo idêntico e o mesmo nome de usuário em outra rede (ex.: "Eduardo Tavolar" com LinkedIn @eduardotavolar e "Eduardo Tavolar" com TikTok @eduardotavolar), desde que não tenham usuários diferentes numa mesma rede. E entram ainda os de nome completo idêntico quando o primeiro nome e o sobrenome são raros na sua base (ex.: "Estefânia Tavolar") e nada entre os dois se contradiz — empresa, aniversário, cidade ou DDD diferentes impedem o merge. O mesmo vale quando o e-mail de um contato é o nome de usuário do outro numa rede (ex.: exemplo777@gmail.com e o TikTok @exemplo777) e os nomes batem. O auto-merge vem ligado por padrão. Em **Configurações → Normalização → Deduplicação e Merge** você pode desligá-lo por inteiro ou regra por regra: cada linha mostra um exemplo e quantos pares ela fundiria agora, e o histórico de cada merge diz qual regra o fez. Todo merge automático fica registrado no histórico e pode ser desfeito.
 
 ### Como o TrueContact decide a confiança de uma sugestão de merge?
 
 Cada sugestão da tela **Merge Inteligente** recebe uma **pontuação de 0 a 100** e uma faixa: **Alta** (75 ou mais), **Média** (40 a 74) ou **Baixa**. A pontuação soma as pistas encontradas, que aparecem como etiquetas abaixo do par:
 
 - **mesmo e-mail / mesmo telefone** — identificador forte, sempre 100.
-- **nome completo idêntico**, **nome e sobrenome iguais**, **nome parcial** ("Vitor Celestino" dentro de "Vitor de Oliveira Celestino") ou só **mesmo primeiro nome**.
-- **@usuário em outra rede** — o mesmo nome de usuário em redes diferentes (ex.: `@espeiorin` no Duolingo e no LinkedIn). É a pista mais forte depois de e-mail e telefone.
-- **e-mail de um é o @usuário do outro** — `abeloliveiraj@gmail.com` num contato e o Duolingo `@abeloliveiraj` em outro viram sugestão mesmo com nomes diferentes. E-mails genéricos (`contato@`, `info@`) e os que começam por um primeiro nome comum (`ricardo@`) não contam.
+- **nome completo idêntico**, **nome e sobrenome iguais**, **nome parcial** ("Vitor Modelo" dentro de "Vitor de Oliveira Modelo") ou só **mesmo primeiro nome**.
+- **@usuário em outra rede** — o mesmo nome de usuário em redes diferentes (ex.: `@mesmonome` no Duolingo e no LinkedIn). É a pista mais forte depois de e-mail e telefone.
+- **e-mail de um é o @usuário do outro** — `joaoexemplo7@gmail.com` num contato e o Duolingo `@joaoexemplo7` em outro viram sugestão mesmo com nomes diferentes. E-mails genéricos (`contato@`, `info@`) e os que começam por um primeiro nome comum (`ricardo@`) não contam.
 - **Telegram do mesmo telefone** — quando o Telegram de um contato foi achado pelo número e esse número está no telefone de outro contato, é a mesma pessoa (nota 100).
-- **mesmo @usuário com nomes diferentes** — o par é sugerido mesmo quando os nomes não batem: "Alexandre" (Duolingo `@fracazo`) com "Alex Fracazo" (LinkedIn `@fracazo`), ou "Doug" com "Douglas Etges" (`@douglasetges`). Um primeiro nome compatível ("Alex" ≈ "Alexandre") soma; um primeiro nome sem relação pesa contra. Handles que são só o primeiro nome, só dígitos ou lixo de página não contam.
-- **@usuário tem o sobrenome** ou **@usuário é o nome** (`@marlonmoser` para Marlon Moser).
-- **sobrenome raro** — "Renan Saad" com "Renan Cararo Saad" pesa muito mais que "Bruno Oliveira" com "Bruno Nascimento de Oliveira": a pontuação conta quantos contatos da sua base têm aquele sobrenome.
-- **primeiro nome raro** — o mesmo vale para o primeiro nome: "Priscilla Freitas" com "Priscilla Bilecki de Freitas" sobe para Alta porque só há três Priscillas na base, enquanto "Rodrigo" não ajuda em nada.
+- **mesmo @usuário com nomes diferentes** — o par é sugerido mesmo quando os nomes não batem: "Alexandre" (Duolingo `@alextavolar`) com "Alex Tavolar" (LinkedIn `@alextavolar`), ou "Doug" com "Douglas Modelo" (`@douglasmodelo`). Um primeiro nome compatível ("Alex" ≈ "Alexandre") soma; um primeiro nome sem relação pesa contra. Handles que são só o primeiro nome, só dígitos ou lixo de página não contam.
+- **@usuário tem o sobrenome** ou **@usuário é o nome** (`@mariomodelo` para Mario Modelo).
+- **sobrenome raro** — "Renan Tavolar" com "Renan Lima Tavolar" pesa muito mais que "Bruno Oliveira" com "Bruno Nascimento de Oliveira": a pontuação conta quantos contatos da sua base têm aquele sobrenome.
+- **primeiro nome raro** — o mesmo vale para o primeiro nome: "Priscilla Freitas" com "Priscilla Modelo de Freitas" sobe para Alta porque só há três Priscillas na base, enquanto "Rodrigo" não ajuda em nada.
 - **nome idêntico de uma palavra** — "Rodrigo" com "Rodrigo", sem sobrenome dos dois lados, vale quase nada (15) e fica na faixa Baixa, salvo outra pista.
-- **nome do meio diferente** — pista negativa: "Felipe Augusto Gomes" e "Felipe Cohen Gomes" têm o mesmo primeiro e último nome, mas o meio contradiz. Iniciais contam como compatíveis ("Augusto C. Ligeiro" = "Augusto César Ligeiro").
-- **@usuário é o próprio nome** (`@renansaad`) — handle de nome real, não apelido: pequeno reforço.
-- **mesma empresa**, **mesmo aniversário**, **mesmo cargo** e **mesmo domínio** (site ou e-mail corporativo, ex.: `@roberthalf.com.br`).
+- **nome do meio diferente** — pista negativa: "Felipe Augusto Gomes" e "Felipe Lima Gomes" têm o mesmo primeiro e último nome, mas o meio contradiz. Iniciais contam como compatíveis ("Augusto C. Modelo" = "Augusto César Modelo").
+- **@usuário é o próprio nome** (`@renantavolar`) — handle de nome real, não apelido: pequeno reforço.
+- **mesma empresa**, **mesmo aniversário**, **mesmo cargo** e **mesmo domínio** (site ou e-mail corporativo, ex.: `@empresa.com.br`).
 - **mesma cidade** — só pesa em cidades pouco comuns na sua base: em Curitiba ou São Paulo, onde está boa parte da rede, morar na mesma cidade não diz nada.
 - **pistas contra** — empresas diferentes, aniversários diferentes, cidades diferentes ou telefones de DDD diferente baixam a nota. Foram medidas com o seu próprio histórico: aparecem em boa parte dos pares que você ignorou e quase nunca nos que você fundiu.
 - **abrir o contato** — no comparador, o nome de cada contato no topo abre a ficha dele no TrueContact numa nova aba, sem perder o merge em andamento (no app desktop, abre na mesma janela).
@@ -963,7 +848,86 @@ Dois contatos com **@usuário diferente na mesma rede** nunca são sugeridos: s�
 
 Por padrão a lista mostra só as faixas Alta e Média, ordenadas pela pontuação. O link **Mostrar N de baixa confiança** revela o resto. Contatos de uma só palavra que combinam com vários candidatos aparecem **agrupados**: um cartão com o contato e a lista de candidatos ranqueados, e o botão **Ignorar todos os candidatos** descarta o grupo de uma vez. Confirmar o merge de um candidato remove automaticamente as outras sugestões que envolviam o contato fundido.
 
-O **auto-merge** continua restrito aos casos sem ambiguidade (ver abaixo); a pontuação só orienta a revisão manual.
+O **auto-merge** continua restrito aos casos sem ambiguidade (ver acima); a pontuação só orienta a revisão manual.
+
+### O merge junta os nomes dos dois contatos?
+
+Sim, quando um nome acrescenta algo ao outro. No comparador do **Merge Inteligente**, logo abaixo da linha **Nome**, aparece a linha **Nome combinado** já marcada — por exemplo, "Juliana Tavolar" com "Juliana Gonçalves" vira **Juliana Gonçalves Tavolar**. A junção usa a mesma higienização de nomes do restante do app: não repete partes, ignora diminutivos ("Dan" dentro de "Daniel") e preserva conectivos quando um nome já contém o outro ("Priscilla Freitas" com "Priscilla Modelo de Freitas" fica "Priscilla Modelo de Freitas"). As partes novas entram antes do último sobrenome do nome que você escolheu na linha Nome, para o contato continuar sendo conhecido pelo mesmo sobrenome. Desmarque a caixa para gravar só o nome escolhido.
+
+### O merge pode misturar o nome de dois contatos?
+
+Não mais. O nome do contato vencedor é mantido como um bloco: primeiro nome, nome do meio e sobrenome vêm do mesmo contato. Até a 1.0.258 o merge automático pegava cada campo do primeiro contato que o tinha preenchido, e "Carlos Modelo" virou "Carlos Modelo Mercado Imobiliário Modelo" ao absorver um contato criado pelo Instagram. O vencedor é o contato que está no iCloud e, entre dois, o mais antigo; um contato com nome genérico ("User") nunca vence.
+
+### Merge em lote
+
+Também é possível selecionar múltiplos contatos e enviá-los diretamente para o **Merge Inteligente**:
+
+1. Selecione 2 ou mais contatos na sidebar
+2. Clique em **"Fazer Merge"**
+3. O sistema abre a tela de merge com os contatos pré-selecionados
+
+### Como fazer merge pelo celular?
+
+No celular, a tela de merge mostra **um cartão por campo** em vez da tabela: no topo
+fica a prévia do contato final (foto, nome, cargo), com a legenda de quem é **A** e quem
+é **B**. Toque na opção que quer manter — valores que os dois contatos têm aparecem uma
+vez só, com as duas letras. Telefones, e-mails e redes vêm todos marcados (o padrão é
+somar tudo); desmarque o que não quiser. Campos iguais nos dois ficam recolhidos em
+"N campos iguais". **Ignorar** e **Confirmar Merge** ficam sempre visíveis no rodapé.
+
+### Como filtrar as sugestões por pista?
+
+No topo da lista de sugestões há filtros **Com / Sem** para cada pista, com a contagem de pares, no mesmo estilo dos filtros de fonte da lista de contatos. O filtro vale sobre a lista inteira de pares calculados, não só sobre os primeiros mil exibidos. O botão de merge na ficha do contato é um link: Command ou Ctrl + clique abre a comparação em outra aba.
+
+### Que pistas novas a tela de sugestões de merge usa?
+
+A tela pontua cada par de 0 a 100 e mostra as pistas que encontrou. Pistas acrescentadas em outubro de 2026:
+
+- **Só um tem grupo** (+20): você agrupa quem conhece, e o contato sem grupo costuma ser a cópia que uma rede criou depois. O contrário, **os dois têm grupo** (−15), é pista contra.
+- **@ é o nome abreviado em ordem** ("Mariana" @marluzsa = Mariana Luz Sampaio) e **@ é a inicial do nome + um sobrenome raro** ("Dan" @dtavolar = Daniel Tavolar).
+- **@ é o nome sem a letra acentuada** (Flávio Prado × @flvioprado).
+- **E-mail sem o sufixo curto é o @** ("joaopexemplo.sp" × @joaopexemplo), **primeiro nome + iniciais + sobrenome** ("paulorsilva") e **nome invertido** ("silvapaulo").
+- **Nome ou @ colado** com o início do primeiro nome e um sobrenome raro ("Gustavolar" × Gustavo Tavolar).
+
+Essas pistas só alimentam a sugestão manual. O merge automático continua restrito aos casos da seção **Configurações → Normalização → Deduplicação e Merge**, cada um com o seu interruptor. Um contato cujo nome é só "User" ou o próprio @ não gera sugestão por nome.
+
+### Fiz merge e o par continuou na lista. Foi corrigido?
+
+Sim. O recálculo das sugestões roda em segundo plano e pode esperar o ciclo de leitura terminar. Até a 1.0.253, nesse intervalo o par recém-fundido continuava na tela e um segundo clique dava erro. Agora fundir, excluir ou ignorar tira o par da lista na hora, e a lista é podada a cada 15 segundos de pares com contato na lixeira.
+
+### A linha do tempo de cada contato
+
+Todo contato tem uma aba de **Histórico** que registra tudo o que aconteceu com ele: sincronizações, enriquecimentos, edições manuais, merges, limpezas automáticas e mensagens enviadas pelo WhatsApp.
+
+Cada entrada mostra:
+
+- **Quando** aconteceu, com data e hora
+- **De onde veio** — ícone da fonte (Apple, Google, LinkedIn, Facebook, WhatsApp, edição manual, merge ou limpeza automática)
+- **O que mudou** — campos acrescentados em verde, removidos em vermelho e alterados com o valor antes e depois
+
+Entradas que não alteraram nada — uma sincronização que apenas confirmou o que já existia — ficam recolhidas por padrão, para que só as mudanças reais chamem atenção. Um botão no topo da aba exibe todas.
+
+### Reverter para um estado anterior
+
+Se um radar sobrescreveu algo que não devia, você não precisa reconstruir o contato à mão:
+
+1. Abra o contato e vá à aba **Histórico**
+2. Encontre a entrada imediatamente **anterior** ao problema
+3. Clique em **"Reverter para este estado"** e confirme
+
+O contato volta exatamente àquele estado — inclusive campos que tinham sido acrescentados depois são removidos, não apenas os que tinham sido perdidos. A reversão é propagada para o iCloud e o Google como qualquer outra alteração.
+
+### Como desfazer um merge, e por que às vezes é recusado?
+
+Merges têm um botão próprio: **"Desfazer merge"**. Além de devolver o contato vencedor ao estado anterior, ele **restaura os contatos que tinham sido absorvidos**, com os grupos e relacionamentos que existiam na época.
+
+Isso funciona mesmo quando o vencedor é um contato antigo sem histórico recente: o próprio
+registro do merge guarda como ele estava antes. A exceção são merges feitos antes dessa
+guarda existir (12/10/2026 ou antes) em contatos cujo histórico já expirou: nesses casos o
+desfazer é **parcial** — o duplicado volta da lixeira, o vencedor mantém o que absorveu e o
+painel avisa, para você remover à mão o que não quiser.
+
+**Quando o botão recusa:** o contato absorvido já não está na lixeira, porque foi excluído em definitivo ou a lixeira foi esvaziada. Sem ele, não há o que restaurar, e o botão responde com o erro "contatos fundidos não estão mais na lixeira" em vez de refazer um merge pela metade. Desfazer um merge remove do vencedor **só o que o merge acrescentou**, comparando o retrato de antes com o de depois.
 
 ### Lixeira: recuperar contatos excluídos
 
@@ -996,118 +960,129 @@ Na lista lateral (sidebar), você pode selecionar e excluir vários contatos ao 
 
 > **Atenção:** A exclusão enfileira a remoção nos provedores conectados (iCloud e Google). No TrueContact os contatos vão para a **Lixeira** e podem ser restaurados; a exclusão só se torna definitiva ao limpar a lixeira.
 
-### Merge em lote
+### Excluí, fundi ou restaurei um contato — isso fica registrado em algum lugar?
 
-Também é possível selecionar múltiplos contatos e enviá-los diretamente para o **Merge Inteligente**:
+Sim. A partir da versão seguinte à 1.0.129, o painel de **Histórico** de cada contato registra também os eventos de ciclo de vida, com ícone e origem próprios:
 
-1. Selecione 2 ou mais contatos na sidebar
-2. Clique em **"Fazer Merge"**
-3. O sistema abre a tela de merge com os contatos pré-selecionados
+- **Enviado para a lixeira** — seja pela exclusão no painel, por um merge (o contato duplicado que foi absorvido ganha o registro "Fundido em…") ou pelos radares, quando o contato é apagado diretamente no iCloud ou no Google Contacts.
+- **Restaurado da lixeira** — tanto pela restauração manual quanto ao desfazer um merge.
 
-### O painel inicial
+Outras melhorias no mesmo pacote:
 
-Quando nenhum contato está selecionado, o TrueContact mostra o painel do dia, com três cards:
-
-- **Aniversariantes de Hoje** — quem faz aniversário hoje, com o botão de parabéns direto no card
-- **Sem Grupo** — contatos que ainda não foram classificados; o botão *Grupo* atribui um grupo ali mesmo, com os grupos usados recentemente no topo da lista
-- **Convite Pendente** — contatos com perfil do LinkedIn mas sem data de conexão, ou seja, convites que provavelmente ainda não foram aceitos. O botão de descartar tira da lista quem você não quer mais ver
-
-### Indicadores de fila no cabeçalho
-
-O cabeçalho do TrueContact mostra badges coloridos indicando contatos aguardando sincronização:
-
-| Badge | Cor | Significado |
-|---|---|---|
-| Ícone LinkedIn | Azul LinkedIn | Contatos na fila de enriquecimento LinkedIn |
-| Ícone Facebook | Azul Facebook | Contatos na fila de enriquecimento Facebook |
-| Ícone Instagram, X, Goodreads, TikTok e Duolingo | Cor de cada rede | Perfis na fila de cada uma dessas fontes |
-| Ícone WhatsApp | Verde | Números aguardando verificação no WhatsApp |
-| Ícone Telegram | Azul Telegram | Números aguardando verificação no Telegram (só aparece quando há fila) |
-| Ícone Google | Azul Google | Contatos aguardando sincronização com o Google Contacts |
-| Ícone Apple | Cinza | Contatos aguardando sincronização com o iCloud |
-
-Quando há itens em fila, o ícone da respectiva rede anima com um efeito pulsante. Os badges desaparecem quando a fila é processada. Uma fonte **desconectada** aparece com ⚠️ ao lado do logo — a fila dela continua acumulando e será processada quando reconectar. **Clicar em qualquer badge** abre as Configurações direto na aba daquela fonte.
-
-### Como fazer merge pelo celular?
-
-No celular, a tela de merge mostra **um cartão por campo** em vez da tabela: no topo
-fica a prévia do contato final (foto, nome, cargo), com a legenda de quem é **A** e quem
-é **B**. Toque na opção que quer manter — valores que os dois contatos têm aparecem uma
-vez só, com as duas letras. Telefones, e-mails e redes vêm todos marcados (o padrão é
-somar tudo); desmarque o que não quiser. Campos iguais nos dois ficam recolhidos em
-"N campos iguais". **Ignorar** e **Confirmar Merge** ficam sempre visíveis no rodapé.
-
-### Contatos Duplicados (Merge Inteligente)
-
-O TrueContact detecta automaticamente contatos duplicados comparando:
-- Nome (fuzzy matching)
-- Email
-- Telefone (normalizado)
-- Perfis de redes sociais
-
-Quando novos duplicados são detectados, uma **notificação nativa** é enviada com a contagem. Clique na notificação para abrir diretamente a tela de Merge.
-
-Casos sem qualquer ambiguidade — contatos com exatamente o mesmo nome e nenhum dado conflitante entre si — são fundidos automaticamente pelo **auto-merge de alta fidelidade**. Também entram nele contatos com o nome completo idêntico e o mesmo nome de usuário em outra rede (ex.: "Edward Konig" com LinkedIn @edwardkonig e "Edward Konig" com TikTok @edwardkonig), desde que não tenham usuários diferentes numa mesma rede. E entram ainda os de nome completo idêntico quando o primeiro nome e o sobrenome são raros na sua base (ex.: "Estefanie Mosko") e nada entre os dois se contradiz — empresa, aniversário, cidade ou DDD diferentes impedem o merge. O mesmo vale quando o e-mail de um contato é o nome de usuário do outro numa rede (ex.: fagosi777@gmail.com e o TikTok @fagosi777) e os nomes batem. O auto-merge vem ligado por padrão. Em **Configurações → Normalização → Deduplicação e Merge** você pode desligá-lo por inteiro ou regra por regra: cada linha mostra um exemplo e quantos pares ela fundiria agora, e o histórico de cada merge diz qual regra o fez. Todo merge automático fica registrado no histórico e pode ser desfeito.
-
----
-
-## 9. Histórico e Reversão
+- **Fundir contatos não exige mais o iCloud.** Antes, o contato vencedor precisava ter mapeamento Apple; agora o merge funciona com contatos que existem só no Google ou só no TrueContact.
+- **Restaurar e reverter atualizam todos os serviços.** Qualquer recuperação (restauração da lixeira, reversão de histórico, desfazer merge) reenvia o contato para **todos** os provedores conectados — iCloud e Google — e não apenas para o iCloud.
+- **Reverter é fiel.** O registro de uma reversão agora retrata exatamente o estado em que o contato ficou, incluindo o que foi removido — reversões futuras partem do retrato certo.
 
 ### O que é o selo "Novo" ou "Alterado" ao lado da fonte de um campo?
 
 Desde a 1.0.260, cada campo da ficha (e-mails, telefones, redes sociais, sites, endereços, datas, grupos, mensageiros, relacionados, nome, cargo, empresa, apelido, notas e foto) mostra, ao lado do ícone da fonte, um selo **Novo** quando o item foi acrescentado nos últimos 7 dias, ou **Alterado** quando o valor mudou nesse período. Exemplos: um e-mail que não existia e chegou pelo iCloud aparece como "Novo"; um cargo ou empresa que o LinkedIn atualizou aparece como "Alterado". Passe o mouse sobre o selo para ver a origem e a data da mudança. Na lista de contatos, à esquerda, um brilho verde ao lado do nome indica que o contato ganhou campos novos nesse período, e âmbar que só houve alterações. Um contato criado nesse período aparece com um ícone azul de pessoa com "+", que substitui o brilho. Um contato que passou por merge nesse período mostra também um ícone de merge: rosa quando foi manual, um robô verde-azulado quando foi automático. E o mesmo ícone roxo de merge que aparece na ficha indica, na lista, que existe uma sugestão de merge envolvendo o contato. O selo vem do histórico do contato, então vale igual para qualquer fonte. A janela de 7 dias é a chave `novidades_dias` em Configurações.
 
-### Existe uma auditoria do que os provedores removeram?
+### Por quanto tempo o histórico é mantido?
 
-Sim, desde a 1.0.255. Todo domingo às 04:10 o TrueContact varre o histórico dos últimos 7 dias e lista o que o iCloud ou o Google removeram e **ainda falta** no contato, marcando como suspeito o item que o outro provedor ainda tem. O resultado fica em `/api/diagnostico/perdas`, e cada item suspeito vai para o log do painel com um aviso. Para rodar fora de hora: `POST /api/auditoria/perdas` com `{ "dias": 7 }`. A auditoria roda num processo separado e não trava o painel.
-
-### Por que "Desfazer merge" às vezes é recusado?
-
-Porque o contato absorvido já não está na lixeira: foi excluído em definitivo ou a lixeira foi esvaziada. Sem ele, não há o que restaurar, e o botão responde com o erro "contatos fundidos não estão mais na lixeira" em vez de refazer um merge pela metade. Desfazer merge também passou a remover do vencedor **só o que o merge acrescentou**, comparando o retrato de antes com o de depois.
+A interface mostra as **últimas 100 entradas** de cada contato. No banco, a limpeza das madrugadas apaga os registros com mais de 30 dias, com duas exceções desde a 1.0.255: as **últimas 10 entradas de cada contato ficam sempre**, por mais antigas que sejam, e o **registro de um merge é mantido enquanto o contato absorvido existir**, para que o botão Desfazer merge continue funcionando. Veja também [Quanto espaço o TrueContact ocupa no disco?](#quanto-espaço-o-truecontact-ocupa-no-disco).
 
 ### As fotos no histórico ocupam muito espaço?
 
 Não mais. Cada registro do histórico guarda só uma referência à foto, e a foto fica uma única vez numa tabela própria. Antes, a foto inteira era copiada em texto dentro de cada registro, em cerca de 3,6 vezes o tamanho original, e o histórico chegou a ocupar metade do banco. Os registros antigos são convertidos aos poucos pelo radar, e as fotos órfãs saem na manutenção das 03:30.
 
-### A linha do tempo de cada contato
+---
 
-Todo contato tem uma aba de **Histórico** que registra tudo o que aconteceu com ele: sincronizações, enriquecimentos, edições manuais, merges, limpezas automáticas e mensagens enviadas pelo WhatsApp.
+## 7. Planos e licença
 
-Cada entrada mostra:
+### Quanto custa? O que muda entre Grátis e Pro?
 
-- **Quando** aconteceu, com data e hora
-- **De onde veio** — ícone da fonte (Apple, Google, LinkedIn, Facebook, WhatsApp, edição manual, merge ou limpeza automática)
-- **O que mudou** — campos acrescentados em verde, removidos em vermelho e alterados com o valor antes e depois
+O TrueContact é **grátis até 500 contatos com nome** (pessoas fora da lixeira; empresas não contam). Nessa faixa, tudo funciona: sincronização bidirecional iCloud + Google, enriquecimento pelas redes, merge inteligente, histórico e a mensagem de aniversário automática no WhatsApp.
 
-Entradas que não alteraram nada — uma sincronização que apenas confirmou o que já existia — ficam recolhidas por padrão, para que só as mudanças reais chamem atenção. Um botão no topo da aba exibe todas.
+O **Pro** (US$ 9,90 por mês ou US$ 79 por ano; R$ 49,90 / R$ 399 no Brasil; € 8,90 / € 75 na Europa) libera **contatos ilimitados** e as **réguas de comunicação** no WhatsApp: sequências com vários passos, gatilhos (novo cargo, reconexão, inatividade, contato novo, datas com rótulo), mídia nas mensagens, relatório de entregas e reenvio automático. A régua de aniversário continua grátis.
 
-### Reverter para um estado anterior
+Toda instalação nova tem **14 dias de teste do Pro**, sem cartão. Assine em **Configurações → Plano** (o pagamento abre no navegador, pela Stripe) ou em [truecontacts.app/#planos](https://truecontacts.app/#planos). Não existe conta nem login: a licença é uma **chave** no formato `TC-XXXX-XXXX-XXXX-XXXX`, que vale em todos os seus dispositivos e vem na tela de confirmação e no rodapé de cada fatura por e-mail. Na tela de confirmação, **Abrir no TrueContact** abre o app já com a chave preenchida (basta clicar em Ativar); se o app não abrir, use **Copiar chave** e cole em Configurações → Plano. Cancele quando quiser em **Gerenciar assinatura**; reembolso integral em até 7 dias após o primeiro pagamento ([termos](https://truecontacts.app/terms#pagamento)).
 
-Se um radar sobrescreveu algo que não devia, você não precisa reconstruir o contato à mão:
+### O que acontece se eu passar de 500 contatos sem o Pro?
 
-1. Abra o contato e vá à aba **Histórico**
-2. Encontre a entrada imediatamente **anterior** ao problema
-3. Clique em **"Reverter para este estado"** e confirme
+Nada é apagado e o app continua abrindo. O que fica **pausado** é a automação: o ciclo de enriquecimento, o radar e o envio ao iCloud/Google, e as réguas (inclusive a de aniversário). Você continua vendo, editando e enriquecendo manualmente os contatos. O cabeçalho mostra um selo **Plano 🚨** e a aba **Configurações → Plano** diz quantos contatos contam. Ativando uma chave Pro (ou excluindo contatos até ficar abaixo de 500), tudo volta sozinho em até 1 minuto.
 
-O contato volta exatamente àquele estado — inclusive campos que tinham sido acrescentados depois são removidos, não apenas os que tinham sido perdidos. A reversão é propagada para o iCloud e o Google como qualquer outra alteração.
+### Perdi a chave da licença. Como recupero?
 
-### Desfazer um merge
+Ela está no rodapé de **todas as faturas** que a Stripe mandou por e-mail. Se não achar, escreva para [suporte@truecontacts.app](mailto:suporte@truecontacts.app) com o e-mail usado no pagamento. A mesma chave pode ser colada em quantos computadores você usar.
 
-Merges têm um botão próprio: **"Desfazer merge"**. Além de devolver o contato vencedor ao estado anterior, ele **restaura os contatos que tinham sido absorvidos**, com os grupos e relacionamentos que existiam na época.
+### O TrueContact vê os meus contatos por causa da assinatura?
 
-Isso funciona mesmo quando o vencedor é um contato antigo sem histórico recente: o próprio
-registro do merge guarda como ele estava antes. A exceção são merges feitos antes dessa
-guarda existir (12/10/2026 ou antes) em contatos cujo histórico já expirou: nesses casos o
-desfazer é **parcial** — o duplicado volta da lixeira, o vencedor mantém o que absorveu e o
-painel avisa, para você remover à mão o que não quiser.
-
-### Por quanto tempo o histórico é mantido?
-
-A interface mostra as **últimas 100 entradas** de cada contato. No banco, a limpeza das madrugadas apaga os registros com mais de 30 dias, com duas exceções desde a 1.0.255: as **últimas 10 entradas de cada contato ficam sempre**, por mais antigas que sejam, e o **registro de um merge é mantido enquanto o contato absorvido existir**, para que o botão Desfazer merge continue funcionando. Veja também [Quanto espaço o TrueContact ocupa no disco?](#quanto-espaço-o-truecontact-ocupa-no-disco).
+Não. O servidor de licenças guarda só a chave, o e-mail do pagamento, os identificadores da Stripe, o plano e a validade. O app fala com ele uma vez por dia, enviando apenas a chave. Contatos, mensagens, fotos e configurações continuam só no seu computador ([política de privacidade](https://truecontacts.app/privacy#licenca-pro)).
 
 ---
 
-## 10. Atualizações
+## 8. Segurança, privacidade e atualizações
+
+### Os seus dados nunca saem do seu computador
+
+Esta é a promessa central do TrueContact: **os seus dados são seus e ficam no seu computador**.
+
+Toda a informação dos seus contatos — nomes, telefones, emails, notas, histórico de mensagens, fotos de perfil — é armazenada num banco de dados **SQLite local**, numa pasta de dados do aplicativo no seu disco rígido. Não existe nenhum servidor TrueContact que receba, processe ou armazene esses dados.
+
+O banco de dados encontra-se em:
+
+- **macOS:** `~/Library/Application Support/truecontact/database.sqlite`
+- **Windows:** `%APPDATA%\truecontact\database.sqlite`
+
+Você pode abrir, copiar ou fazer backup deste arquivo a qualquer momento com ferramentas como o [DB Browser for SQLite](https://sqlitebrowser.org/).
+
+### O que é enviado para a internet?
+
+O TrueContact faz conexões com a internet para:
+
+| Conexão | Finalidade | Os seus dados passam pelos servidores TrueContact? |
+|---|---|---|
+| iCloud CardDAV | Sincronizar contatos com o iCloud | **Não** — conexão direta Apple |
+| Google People API | Sincronizar contatos com o Google Contacts | **Não** — conexão direta Google |
+| LinkedIn | Ler perfis públicos dos seus contatos | **Não** — só leitura, sem envio |
+| Facebook | Ler perfis e a sua lista de amigos | **Não** — só leitura, sem envio |
+| WhatsApp Web | Enviar mensagens e ler fotos de perfil | **Não** — conexão direta WhatsApp |
+| GitHub Releases | Verificar se há atualizações | **Não** — só verifica um número de versão |
+| Servidor de licenças | Confirmar a chave Pro | Só a chave, uma vez por dia |
+
+**Seus contatos e mensagens nunca passam por servidores TrueContact.**
+
+### Sessão do WhatsApp
+
+Quando você liga o WhatsApp ao TrueContact através do QR Code, é gerado um **arquivo de sessão local** que mantém a sua autenticação. Este arquivo fica em:
+
+- **macOS:** `~/Library/Application Support/truecontact/whatsapp-session/`
+- **Windows:** `%APPDATA%\truecontact\whatsapp-session\`
+
+> **Aviso:** Nunca compartilhe esta pasta com ninguém. Quem tiver acesso a estes arquivos pode enviar mensagens em seu nome. Se suspeitar de comprometimento, vá a **WhatsApp → Configurações → Dispositivos conectados** e remova a sessão TrueContact.
+
+### Quanto espaço o TrueContact ocupa no disco?
+
+Depende do número de contatos e, sobretudo, das fotos de perfil. Para referência, uma base com **8.500 contatos e 8.000 fotos ocupa cerca de 1 GB**.
+
+O maior consumidor é o **histórico de alterações** — a cada mudança num contato, o TrueContact guarda uma cópia completa do estado anterior, para que você possa desfazer. Esses registros incluem a foto, e por isso crescem depressa: cerca de **30 MB por dia** numa base ativa.
+
+Para evitar que o arquivo cresça sem limite, o TrueContact faz uma **limpeza automática todas as madrugadas, às 03:30**:
+
+- snapshots com mais de **30 dias** são apagados;
+- confirmações de envio (*"Replicado com sucesso"*) são apagadas após **2 dias**, porque não servem para desfazer nada.
+
+O espaço é devolvido ao sistema imediatamente — o arquivo encolhe sozinho, sem qualquer ação da sua parte. Se o computador estiver suspenso às 03:30, a limpeza corre no arranque seguinte.
+
+A interface mostra sempre os **últimos 30 snapshots** de cada contato, portanto a limpeza não afeta o que você vê no dia a dia.
+
+Há ainda um **cache de miniaturas de fotos** (`media_cache/thumbs/`), criado para a lista de contatos abrir rápido: cerca de 3 KB por contato com foto (~25 MB numa base de 8.000 fotos). Ele se mantém sozinho — miniaturas de contatos excluídos são removidas diariamente, e o cache inteiro é regenerável: pode ser apagado a qualquer momento sem perda alguma.
+
+> **Ajustar ou desligar:** as chaves `retencao_historico_dias` e `retencao_historico_ruido_dias` controlam os dois prazos. O valor `0` desliga a regra correspondente — o histórico passa a ser salvo indefinidamente e o arquivo cresce sem limite.
+
+### Como apagar todos os dados e começar do zero?
+
+Em **Configurações → Configurações Gerais → Resetar banco de dados**. O TrueContact volta ao estado de recém-instalado e o assistente de configuração reaparece:
+
+- **É apagado:** todos os contatos, grupos, filas, histórico de alterações, histórico de mensagens e mensagens agendadas.
+- **É desconectado:** iCloud, Google, WhatsApp, LinkedIn, Facebook e a chave do PeopleDataLabs.
+- **Continua como está:** suas preferências (limites, listas de normalização, agenda, idioma) e os modelos de mensagem.
+
+Para evitar um clique acidental, é preciso digitar **RESETAR** para confirmar.
+
+**Nada é apagado no iCloud nem no Google** — só o banco local do TrueContact. Quando você reconectar as contas, os contatos voltam a ser importados de lá.
+
+Antes de apagar, o TrueContact salva uma cópia completa do banco atual na mesma pasta, com o nome `truecontact.db.backup-antes-do-reset-<data>` — só a mais recente é mantida. Para voltar atrás: com o TrueContact fechado, apague os arquivos `truecontact.db-wal` e `truecontact.db-shm` (se existirem) e renomeie a cópia para `truecontact.db`.
 
 ### Como funciona a atualização automática
 
@@ -1131,5 +1106,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 10 de dezembro de 2026 — versão 1.0.291 (em preparação)*  
+*Última atualização: 15 de dezembro de 2026 — versão 1.0.291 (em preparação)*  
 *[Reportar um problema](https://github.com/osnipassos/truecontact-releases/issues) · [Início](https://osnipassos.github.io/truecontact-releases/)*
