@@ -1,13 +1,35 @@
 <!DOCTYPE html>
-<html lang="pt" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-pt="Política de Privacidade — TrueContact" data-en="Privacy Policy — TrueContact">Política de Privacidade — TrueContact</title>
-  <meta name="description" content="Política de Privacidade do TrueContact — aplicação local-first, seus dados ficam apenas no seu computador." />
+  <meta name="description" data-pt="Política de Privacidade do TrueContact: o app roda no seu computador e seus contatos ficam só com você." data-en="TrueContact Privacy Policy: the app runs on your computer and your contacts stay with you." content="Política de Privacidade do TrueContact: o app roda no seu computador e seus contatos ficam só com você." />
+  <link rel="canonical" href="https://truecontacts.app/privacy/" />
+  <meta name="theme-color" content="#020617" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TrueContact" />
+  <meta property="og:url" content="https://truecontacts.app/privacy/" />
+  <meta property="og:title" content="Política de Privacidade — TrueContact" />
+  <meta property="og:description" content="Política de Privacidade do TrueContact: o app roda no seu computador e seus contatos ficam só com você." />
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TrueContact: o CRM pessoal que trabalha enquanto você descansa" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Política de Privacidade — TrueContact" />
+  <meta name="twitter:description" content="Política de Privacidade do TrueContact: o app roda no seu computador e seus contatos ficam só com você." />
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
     body { font-family: 'Inter', sans-serif; }
     .gradient-text {
       background: linear-gradient(135deg, #6366f1, #3b82f6);
@@ -304,9 +326,10 @@
   <script>
     (function() {
       function applyLang(lang) {
-        document.documentElement.lang = lang;
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
         localStorage.setItem('tc_lang', lang);
-        document.querySelectorAll('[data-pt]').forEach(el => {
+        document.querySelectorAll('meta[data-pt]').forEach(el => { el.content = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+        document.querySelectorAll('[data-pt]:not(meta)').forEach(el => {
           el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt;
         });
         document.querySelectorAll('.lpt').forEach(el => { el.style.display = lang === 'en' ? 'none' : ''; });

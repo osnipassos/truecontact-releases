@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title data-pt="Página não encontrada — TrueContact" data-en="Page not found — TrueContact">Página não encontrada — TrueContact</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-text { background: linear-gradient(135deg, #818cf8, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  </style>
+</head>
+<body class="bg-slate-950 text-white antialiased min-h-screen flex flex-col">
+  <nav class="border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-900/50">
+          <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+        </span>
+        <span class="font-bold text-base tracking-tight">TrueContact</span>
+      </a>
+    </div>
+  </nav>
+  <main class="flex-1 flex items-center justify-center px-6 py-20 text-center">
+    <div class="max-w-md">
+      <p class="text-7xl font-black gradient-text mb-4">404</p>
+      <h1 class="text-2xl font-extrabold mb-3" data-pt="Esta página não existe" data-en="This page does not exist">Esta página não existe</h1>
+      <p class="text-slate-400 leading-relaxed mb-8" data-pt="O endereço pode ter mudado. O que você procura provavelmente está na página inicial ou na ajuda." data-en="The address may have changed. What you are looking for is probably on the home page or in the help.">O endereço pode ter mudado. O que você procura provavelmente está na página inicial ou na ajuda.</p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="/" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm" data-pt="Página inicial" data-en="Home page">Página inicial</a>
+        <a href="/help/" class="bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm" data-pt="Ajuda" data-en="Help">Ajuda</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    (function () {
+      const lang = localStorage.getItem('tc_lang') || (navigator.language.startsWith('pt') ? 'pt' : 'en');
+      document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+      document.querySelectorAll('[data-pt]').forEach(el => { el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+    })();
+  </script>
+</body>
+</html>

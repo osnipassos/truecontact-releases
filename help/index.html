@@ -1,13 +1,35 @@
 <!DOCTYPE html>
-<html lang="pt" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TrueContact — Ajuda & FAQ</title>
-  <meta name="description" content="Manual do usuário completo do TrueContact — primeiros passos, Google Contacts, iCloud, LinkedIn, WhatsApp, templates de aniversário e mais." />
+  <title data-pt="Ajuda e perguntas frequentes — TrueContact" data-en="Help and FAQ — TrueContact">Ajuda e perguntas frequentes — TrueContact</title>
+  <meta name="description" data-pt="Manual do TrueContact: primeiros passos, iCloud e Google, LinkedIn, WhatsApp, outras fontes, mensagens automáticas, merge, histórico, planos e segurança." data-en="TrueContact manual: getting started, iCloud and Google, LinkedIn, WhatsApp, other sources, automatic messages, merge, history, plans and security." content="Manual do TrueContact: primeiros passos, iCloud e Google, LinkedIn, WhatsApp, outras fontes, mensagens automáticas, merge, histórico, planos e segurança." />
+  <link rel="canonical" href="https://truecontacts.app/help/" />
+  <meta name="theme-color" content="#020617" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TrueContact" />
+  <meta property="og:url" content="https://truecontacts.app/help/" />
+  <meta property="og:title" content="Ajuda e perguntas frequentes — TrueContact" />
+  <meta property="og:description" content="Manual do TrueContact: primeiros passos, iCloud e Google, LinkedIn, WhatsApp, outras fontes, mensagens automáticas, merge, histórico, planos e segurança." />
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TrueContact: o CRM pessoal que trabalha enquanto você descansa" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ajuda e perguntas frequentes — TrueContact" />
+  <meta name="twitter:description" content="Manual do TrueContact: primeiros passos, iCloud e Google, LinkedIn, WhatsApp, outras fontes, mensagens automáticas, merge, histórico, planos e segurança." />
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
     body { font-family: 'Inter', sans-serif; }
     .gradient-text {
       background: linear-gradient(135deg, #6366f1, #3b82f6);
@@ -2149,9 +2171,10 @@
   <script>
     (function() {
       function applyLang(lang) {
-        document.documentElement.lang = lang;
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
         localStorage.setItem('tc_lang', lang);
-        document.querySelectorAll('[data-pt]').forEach(el => {
+        document.querySelectorAll('meta[data-pt]').forEach(el => { el.content = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+        document.querySelectorAll('[data-pt]:not(meta)').forEach(el => {
           el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt;
         });
         document.querySelectorAll('.lpt').forEach(el => { el.style.display = lang === 'en' ? 'none' : ''; });

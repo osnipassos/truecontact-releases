@@ -1,13 +1,35 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TrueContact — Programa de Parceiros / Partner Program</title>
-  <meta name="description" content="Indique o TrueContact Pro e receba 30% de cada pagamento durante o primeiro ano de cada cliente. / Refer TrueContact Pro and earn 30% of every payment during each customer's first year." />
+  <title data-pt="Programa de Parceiros — TrueContact" data-en="Partner Program — TrueContact">Programa de Parceiros — TrueContact</title>
+  <meta name="description" data-pt="Indique o TrueContact Pro e receba 30% de cada pagamento durante o primeiro ano de cada cliente." data-en="Refer TrueContact Pro and earn 30% of every payment during each customer's first year." content="Indique o TrueContact Pro e receba 30% de cada pagamento durante o primeiro ano de cada cliente." />
+  <link rel="canonical" href="https://truecontacts.app/parceiros.html" />
+  <meta name="theme-color" content="#020617" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TrueContact" />
+  <meta property="og:url" content="https://truecontacts.app/parceiros.html" />
+  <meta property="og:title" content="Programa de Parceiros — TrueContact" />
+  <meta property="og:description" content="Indique o TrueContact Pro e receba 30% de cada pagamento durante o primeiro ano de cada cliente." />
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TrueContact: o CRM pessoal que trabalha enquanto você descansa" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Programa de Parceiros — TrueContact" />
+  <meta name="twitter:description" content="Indique o TrueContact Pro e receba 30% de cada pagamento durante o primeiro ano de cada cliente." />
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
     body { font-family: 'Inter', sans-serif; }
     .gradient-text { background: linear-gradient(135deg, #818cf8, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
     .card-glow { transition: box-shadow 0.3s ease, border-color 0.3s ease; }
@@ -88,9 +110,10 @@
     document.getElementById('ano').textContent = new Date().getFullYear();
     (function() {
       function applyLang(lang) {
-        document.documentElement.lang = lang;
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
         localStorage.setItem('tc_lang', lang);
-        document.querySelectorAll('[data-pt]').forEach(el => { el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+        document.querySelectorAll('meta[data-pt]').forEach(el => { el.content = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+        document.querySelectorAll('[data-pt]:not(meta)').forEach(el => { el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt; });
         document.getElementById('lang-flag').textContent = lang === 'en' ? '🇺🇸' : '🇧🇷';
         document.getElementById('lang-label').textContent = lang === 'en' ? 'EN' : 'PT';
       }

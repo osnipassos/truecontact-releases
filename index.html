@@ -1,13 +1,35 @@
 <!DOCTYPE html>
-<html lang="pt" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TrueContact — Personal CRM / CRM Pessoal Automático</title>
-  <meta name="description" content="TrueContact syncs, enriches and organizes your contacts automatically. iCloud, Google Contacts, LinkedIn, WhatsApp, birthdays, smart merge and much more." />
+  <title data-pt="TrueContact — CRM pessoal automático para Mac e Windows" data-en="TrueContact — Automatic personal CRM for Mac and Windows">TrueContact — CRM pessoal automático para Mac e Windows</title>
+  <meta name="description" data-pt="Mantém seus contatos completos e atualizados no iCloud e no Google com dados do LinkedIn, WhatsApp e redes sociais. Grátis até 500 contatos. Mac e Windows." data-en="Keeps your contacts complete and up to date in iCloud and Google with data from LinkedIn, WhatsApp and social networks. Free up to 500 contacts. Mac and Windows." content="Mantém seus contatos completos e atualizados no iCloud e no Google com dados do LinkedIn, WhatsApp e redes sociais. Grátis até 500 contatos. Mac e Windows." />
+  <link rel="canonical" href="https://truecontacts.app/" />
+  <meta name="theme-color" content="#020617" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TrueContact" />
+  <meta property="og:url" content="https://truecontacts.app/" />
+  <meta property="og:title" content="TrueContact — CRM pessoal automático para Mac e Windows" />
+  <meta property="og:description" content="Mantém seus contatos completos e atualizados no iCloud e no Google com dados do LinkedIn, WhatsApp e redes sociais. Grátis até 500 contatos. Mac e Windows." />
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TrueContact: o CRM pessoal que trabalha enquanto você descansa" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TrueContact — CRM pessoal automático para Mac e Windows" />
+  <meta name="twitter:description" content="Mantém seus contatos completos e atualizados no iCloud e no Google com dados do LinkedIn, WhatsApp e redes sociais. Grátis até 500 contatos. Mac e Windows." />
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
     body { font-family: 'Inter', sans-serif; }
 
     .gradient-text {
@@ -61,6 +83,67 @@
     gtag('js', new Date());
     gtag('config', 'G-63CENRKB94');
   </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://truecontacts.app/#org",
+      "name": "TrueContact",
+      "url": "https://truecontacts.app/",
+      "logo": "https://truecontacts.app/assets/icon-512.png",
+      "email": "contact@truecontacts.app"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://truecontacts.app/#site",
+      "url": "https://truecontacts.app/",
+      "name": "TrueContact",
+      "inLanguage": [
+        "pt-BR",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://truecontacts.app/#org"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "TrueContact",
+      "url": "https://truecontacts.app/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "macOS, Windows",
+      "image": "https://truecontacts.app/assets/og.png",
+      "description": "Mantém seus contatos completos e atualizados no iCloud e no Google com dados do LinkedIn, WhatsApp e redes sociais. Grátis até 500 contatos. Mac e Windows.",
+      "downloadUrl": "https://github.com/osnipassos/truecontact-releases/releases/latest",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Grátis",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro mensal",
+          "price": "9.90",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro anual",
+          "price": "79",
+          "priceCurrency": "USD"
+        }
+      ],
+      "author": {
+        "@id": "https://truecontacts.app/#org"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body class="bg-slate-950 text-white antialiased overflow-x-hidden">
 
@@ -84,7 +167,7 @@
            data-pt="Fontes" data-en="Sources">Fontes</a>
         <a href="#planos" class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
            data-pt="Planos" data-en="Pricing">Planos</a>
-        <a href="help" class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
+        <a href="help/" class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
            data-pt="Ajuda" data-en="Help">Ajuda</a>
         <a href="#download" class="text-sm font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1.5 rounded-lg transition-colors">
           Download ↓
@@ -136,15 +219,10 @@
         <span data-pt="Muito mais" data-en="Much more">Muito mais</span>
       </div>
 
-      <h1 class="text-5xl sm:text-7xl font-black tracking-tight leading-none mb-6">
-        <span class="gradient-text">TrueContact</span>
+      <h1 class="mb-5">
+        <span class="block gradient-text text-5xl sm:text-7xl font-black tracking-tight leading-none pb-1">TrueContact</span>
+        <span class="block mt-5 text-2xl sm:text-3xl text-slate-200 font-bold max-w-2xl mx-auto leading-tight" data-pt="O CRM Pessoal que trabalha<br class='hidden sm:block'/> enquanto você descansa" data-en="The Personal CRM that works<br class='hidden sm:block'/> while you rest">O CRM Pessoal que trabalha<br class="hidden sm:block"/> enquanto você descansa</span>
       </h1>
-
-      <p class="text-2xl sm:text-3xl text-slate-200 font-bold mb-5 max-w-2xl mx-auto leading-tight"
-         data-pt="O CRM Pessoal que trabalha<br class='hidden sm:block'/> enquanto você descansa"
-         data-en="The Personal CRM that works<br class='hidden sm:block'/> while you rest">
-        O CRM Pessoal que trabalha<br class="hidden sm:block"/> enquanto você descansa
-      </p>
 
       <p class="text-slate-400 text-lg max-w-xl mx-auto mb-10 leading-relaxed"
          data-pt="Sincroniza, enriquece, organiza e manda mensagens automáticas para os seus contatos do iCloud, Google Contacts, LinkedIn, Facebook, WhatsApp e mais. Funciona em segundo plano — você se concentra nas relações."
@@ -938,11 +1016,11 @@
   <footer class="border-t border-white/5 py-8 text-center text-sm text-slate-600">
     <p>
       © <span id="ano"></span> TrueContact ·
-      <a href="help" class="hover:text-slate-400 transition-colors" data-pt="Ajuda" data-en="Help">Ajuda</a>
+      <a href="help/" class="hover:text-slate-400 transition-colors" data-pt="Ajuda" data-en="Help">Ajuda</a>
       ·
-      <a href="privacy" class="hover:text-slate-400 transition-colors" data-pt="Privacidade" data-en="Privacy">Privacidade</a>
+      <a href="privacy/" class="hover:text-slate-400 transition-colors" data-pt="Privacidade" data-en="Privacy">Privacidade</a>
       ·
-      <a href="terms" class="hover:text-slate-400 transition-colors" data-pt="Termos" data-en="Terms">Termos</a>
+      <a href="terms/" class="hover:text-slate-400 transition-colors" data-pt="Termos" data-en="Terms">Termos</a>
       ·
       <a href="parceiros.html" class="hover:text-slate-400 transition-colors" data-pt="Parceiros" data-en="Partners">Parceiros</a>
     </p>
@@ -1002,9 +1080,10 @@
   <script>
     (function() {
       function applyLang(lang) {
-        document.documentElement.lang = lang;
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
         localStorage.setItem('tc_lang', lang);
-        document.querySelectorAll('[data-pt]').forEach(el => {
+        document.querySelectorAll('meta[data-pt]').forEach(el => { el.content = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+        document.querySelectorAll('[data-pt]:not(meta)').forEach(el => {
           el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt;
         });
         document.querySelectorAll('[data-pt-placeholder]').forEach(el => { el.placeholder = lang === 'en' ? el.dataset.enPlaceholder : el.dataset.ptPlaceholder; });
