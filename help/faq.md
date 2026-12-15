@@ -120,7 +120,7 @@ Para evitar um clique acidental, é preciso digitar **RESETAR** para confirmar.
 
 **Nada é apagado no iCloud nem no Google** — só o banco local do TrueContact. Quando você reconectar as contas, os contatos voltam a ser importados de lá.
 
-Antes de apagar, o TrueContact salva uma cópia completa do banco atual na mesma pasta, com o nome `truecontact.db.backup-antes-do-reset-<data>` — só a mais recente é mantida. Para voltar atrás: com o TrueContact fechado, apague os arquivos `truecontact.db-wal` e `truecontact.db-shm` (se existirem) e renomeie a cópia para `truecontact.db`. No servidor Linux, o banco fica em `/var/lib/truecontact`.
+Antes de apagar, o TrueContact salva uma cópia completa do banco atual na mesma pasta, com o nome `truecontact.db.backup-antes-do-reset-<data>` — só a mais recente é mantida. Para voltar atrás: com o TrueContact fechado, apague os arquivos `truecontact.db-wal` e `truecontact.db-shm` (se existirem) e renomeie a cópia para `truecontact.db`.
 
 ### Os seus dados nunca saem do seu computador
 
@@ -528,18 +528,6 @@ O LinkedIn mudou o layout em outubro de 2026 (o nome saiu do título da página)
 
 Não mais. X, Facebook e Instagram só marcam como empresa o contato que **eles mesmos criaram**, e nunca desmarcam. A marca de empresa de um contato existente é sua (botão Empresa/Pessoa na ficha), do iCloud ou de uma URL de empresa do LinkedIn, e um perfil pessoal do LinkedIn (`/in/`) sempre prevalece: a pessoa continua pessoa mesmo com a página da empresa junto. A empresa de uma página vai para o campo organização, nunca para o nome. Um contato marcado como empresa fica só com a organização, sem nome de pessoa.
 
-### Quais ajustes de desempenho existem para um servidor Linux (Raspberry Pi)?
-
-Em **Configurações → Geral → Desempenho no servidor Linux**, todos desligados por padrão e sem efeito no Mac e no Windows:
-
-- **Um processo por aba no navegador das redes**: uma aba do LinkedIn chegava a 9 processos por causa de anúncios; com a chave, um só. Há uma chave separada para o LinkedIn.
-- **Páginas leves**: vídeo bloqueado no próprio navegador, com cache ligado. O TikTok fica fora, porque um site de vídeo sem vídeo denuncia o robô.
-- **Página parada nas pausas entre perfis**: os scripts da página ficam parados durante as pausas de 30 a 90 segundos. O LinkedIn fica fora.
-- **Semáforo entre aplicações** ao abrir o navegador, para não disputar CPU com outros bots da mesma máquina.
-- **Reserva de memória para abrir navegador** (ligada por padrão, 600 MB): o ciclo só abre o navegador de uma rede se o serviço ainda tiver essa folga antes do teto de memória; senão a rede fica para o tempo que sobrar do ciclo. Sem isso, o navegador empurrava o serviço para o swap e o painel congelava por minutos. 0 desliga.
-
-O resumo de consumo fica em `/api/diagnostico/consumo` (CPU e memória por categoria, duração de cada etapa do ciclo, lançamentos do navegador), e a memória da API é protegida dentro do serviço: o painel não trava mais quando o ciclo encosta no teto de memória.
-
 ### Por que os contatos do TikTok vêm só com nome, @ e foto?
 
 O TikTok pede um captcha a cada um ou dois perfis abertos automaticamente — visitar os mais de dois mil perfis que você segue levaria meses. Por isso o TrueContact cria os contatos **direto da lista "Seguindo"**, que já traz o nome, o @usuário e a foto de cada pessoa, sem abrir perfil nenhum (e sem captcha). A bio e os links da bio, que só aparecem no perfil, podem ser buscados para um contato específico pelo botão **Enriquecer** no cartão do TikTok.
@@ -681,8 +669,7 @@ a conta. Os limites por ciclo de cada aba continuam valendo em cima disso.
 
 O fluxo é o mesmo do LinkedIn e do Facebook: em **Configurações → Fontes**, clique em
 **Conectar Instagram** ou **Conectar X**, faça o login na janela do navegador que abre
-(no servidor sem tela, pela tela virtual embutida na própria página) e pronto — a sessão
-fica guardada localmente.
+e pronto — a sessão fica guardada localmente.
 
 - **Carência de 24 horas:** após um login novo, as leituras só começam no dia seguinte,
   para a conta não levantar suspeita.
@@ -693,23 +680,6 @@ fica guardada localmente.
   também entram (você decide depois no merge) e quem já é contato nunca é duplicado.
 
 As duas redes são **fontes de enriquecimento**: o TrueContact lê perfis públicos para preencher os seus contatos, mas nunca publica, comenta ou envia nada em seu nome.
-
-### Instalei em um servidor Linux sem tela (Raspberry Pi, Homebridge). Como conecto o LinkedIn e o Facebook?
-
-O login acontece **no próprio servidor**, numa tela virtual que o instalador monta para isso — e você a acessa do seu computador como se estivesse controlando outro à distância:
-
-1. Na interface web do servidor (ex.: `http://IP-DO-SERVIDOR:6969`) → **Configurações** → seção **LinkedIn** ou **Facebook**, clique em **Reconectar** (ou **Conectar**)
-2. A tela de login do servidor **aparece ali mesmo, embaixo do botão**, já conectada. Não é preciso terminal, senha nem outro aplicativo
-3. Faça o login normalmente — verificação em duas etapas, captcha, o que aparecer. Você tem **10 minutos**
-4. Assim que a rede confirmar a sessão, o TrueContact a salva, fecha o navegador e o bloco passa a **Conectado**
-
-Se preferir, a mesma tela pode ser aberta em outra aba (link ao lado do título) ou por qualquer cliente VNC no endereço mostrado abaixo dela.
-
-**Por que não copiar os cookies do meu navegador?** O LinkedIn e o Facebook amarram a sessão ao navegador e ao dispositivo em que o login foi feito. Uma sessão copiada — pela extensão Cookie-Editor ou pelo arquivo `auth.json` do app de desktop — é reconhecida como **sequestro de sessão**: a rede a revoga no servidor e derruba também o navegador de origem (você é deslogado no seu computador). Foi assim em testes reais. Por isso a sessão precisa **nascer** no navegador do servidor. Por isso a tela não oferece mais importação de sessão por arquivo ou colagem.
-
-A tela virtual fica sempre ligada: além do login, a própria raspagem passa a rodar com janela nela, o que reduz os sinais de automação que essas redes procuram. O acesso à tela (VNC na porta 5900, noVNC na 6080) tem senha; em redes que não sejam totalmente confiáveis, restrinja com firewall ou use um túnel SSH.
-
-**Importante:** não deixe o app do Mac e o servidor rodando ao mesmo tempo com as mesmas contas — dois hubs sincronizando a mesma agenda do iCloud/Google geram conflitos, e duas máquinas raspando o LinkedIn com a mesma sessão podem fazer a rede derrubá-la.
 
 ### Como conectar
 
