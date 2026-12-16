@@ -1,7 +1,7 @@
 # TrueContact — Manual do Usuário
 
 > **Versão do documento:** Dezembro 2026 (1.0.291, em preparação)  
-> Encontrou um erro ou tem uma pergunta não respondida? [Abra uma issue](https://github.com/osnipassos/truecontact-releases/issues).
+> Encontrou um erro ou tem uma pergunta não respondida? Escreva para [contact@truecontacts.app](mailto:contact@truecontacts.app).
 
 ---
 
@@ -1107,4 +1107,4 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 ---
 
 *Última atualização: 15 de dezembro de 2026 — versão 1.0.291 (em preparação)*  
-*[Reportar um problema](https://github.com/osnipassos/truecontact-releases/issues) · [Início](https://osnipassos.github.io/truecontact-releases/)*
+*[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
