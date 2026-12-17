@@ -795,6 +795,16 @@ Sim. Desde dezembro de 2026, toda mensagem trocada com um contato, recebida ou e
 - **Backup:** o arquivo faz parte da sua pasta de dados (o caminho aparece em Configurações → WhatsApp → Arquivo de conversas). Inclua essa pasta no seu backup: o TrueContact não copia nada para a nuvem.
 - **Planos:** no plano Grátis a ficha mostra as últimas 30 mensagens de cada contato. A conversa inteira, o histórico antigo, as mídias, a busca e a exportação fazem parte do Pro. Nada é apagado no Grátis: tudo continua guardado.
 
+### Dá para reagir às mensagens e mandar figurinhas e GIFs pelo TrueContact?
+
+Sim, direto na conversa do contato (aba Mensagens), como no WhatsApp:
+
+- **Reações:** passe o mouse sobre uma mensagem (no celular, toque no ícone de carinha ao lado dela) e escolha 👍 ❤️ 😂 😮 😢 🙏 ou, no "+", qualquer outro emoji. A reação aparece numa pequena pílula embaixo da mensagem, junto da reação da outra pessoa; clicar na sua de novo a retira. As reações que você recebe no celular aparecem aqui também, inclusive as do histórico antigo.
+- **Figurinhas:** o botão de figurinha no compositor mostra as figurinhas recentes das suas conversas, para reenviar com um clique, e "Criar figurinha de uma imagem": qualquer PNG, JPG, WebP ou GIF animado vira uma figurinha quadrada de 512 px e é enviada na hora.
+- **GIFs:** o botão de GIF mostra os GIFs recentes das conversas e permite enviar um arquivo `.gif` ou `.mp4` como GIF. Para **buscar GIFs novos**, informe uma chave gratuita do Tenor (Google) em Configurações → WhatsApp → Figurinhas e GIFs: crie uma em console.cloud.google.com, ative a "Tenor API" e cole a chave. A chave fica só no seu computador e só o texto que você digita na busca vai para o Tenor; sem chave, a aba GIFs funciona só com os recentes e o envio de arquivo.
+
+Figurinhas e GIFs enviados ficam guardados no arquivo de conversas como qualquer outra mídia. Os recentes das conversas fazem parte do Pro (dependem do arquivo de mídia); criar figurinha, buscar no Tenor e reagir funcionam em qualquer plano.
+
 ### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
 
 Não. Desde a versão 1.0.291, uma queda de rede nunca apaga a sessão do WhatsApp. Só três situações exigem um QR Code novo: você saiu do dispositivo pelo celular, o WhatsApp recusou a sessão, ou houve incompatibilidade de multi-dispositivo. Tudo o mais é transitório, e o app reconecta sozinho:
@@ -1116,5 +1126,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 15 de dezembro de 2026 — versão 1.0.291 (em preparação)*  
+*Última atualização: 17 de dezembro de 2026 — versão 1.0.291*  
 *[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
