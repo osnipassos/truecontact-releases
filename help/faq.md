@@ -786,7 +786,7 @@ Sobre a entrega: cada mensagem de régua guarda o recibo que o WhatsApp devolve,
 
 ### O TrueContact guarda minhas conversas do WhatsApp? (arquivo de conversas)
 
-Sim. Desde dezembro de 2026, toda mensagem trocada com um contato, recebida ou enviada, fica guardada no seu próprio banco, no computador em que o TrueContact roda. Só conversas individuais: grupos, status e chamadas ficam de fora.
+Sim. Desde dezembro de 2026, toda mensagem trocada com um contato, recebida ou enviada, fica guardada no seu próprio banco, no computador em que o TrueContact roda. Só conversas individuais: grupos e status ficam de fora. As ligações de voz e vídeo entram na conversa (recebidas, feitas, perdidas e recusadas, com a duração quando houve conversa).
 
 - **Apagar no WhatsApp não apaga aqui.** Uma mensagem apagada no celular aparece riscada, com a marca "apagada no WhatsApp"; uma editada mostra a versão nova com a marca "editada". Apagar o contato também não perde a conversa: ela fica ligada ao número e volta se o contato for recriado ou fundido.
 - **Mídia:** a miniatura de fotos e vídeos fica sempre. O arquivo inteiro (foto, áudio, vídeo, documento) é baixado dentro de dois limites, em Configurações → WhatsApp → Arquivo de conversas: tamanho máximo por arquivo (25 MB) e espaço total para mídia (2 GB). Quando o espaço acaba, as mídias novas ficam só com a miniatura; aumente o valor e clique em "Baixar mídias pendentes agora".
