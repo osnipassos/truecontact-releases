@@ -967,6 +967,27 @@
       </div>
       <h3 class="text-xs font-semibold text-slate-500 mt-6 mb-2 px-1">More questions</h3>
       <div class="border border-white/5 rounded-xl divide-y divide-white/5 overflow-hidden">
+        <details>
+          <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
+            <span>Does TrueContact keep my WhatsApp conversations? (conversation archive)</span>
+            <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          
+          <div class="len">
+            <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
+              <p>Yes. Since December 2026, every message exchanged with a contact, received or sent, is kept in your own database, on the computer where TrueContact runs. Individual chats only: groups, status and calls stay out.</p>
+              <ul class="list-disc pl-5 space-y-2 text-xs text-slate-400">
+<li><span class="text-slate-200 font-semibold">Deleting in WhatsApp does not delete here.</span> A message deleted on the phone shows struck through, marked "deleted in WhatsApp"; an edited one shows the new version marked "edited". Deleting the contact does not lose the chat either: it stays tied to the number and comes back if the contact is recreated or merged.</li>
+<li><span class="text-slate-200 font-semibold">Media:</span> the thumbnail of photos and videos is always kept. The full file (photo, audio, video, document) is downloaded within two limits, in Settings → WhatsApp → Conversation archive: maximum size per file (25 MB) and total space for media (2 GB). When the space runs out, new media keeps only the thumbnail; raise the value and click "Download pending media now".</li>
+<li><span class="text-slate-200 font-semibold">Where to see it:</span> in the contact's history panel (clock icon on the card, or the "Full conversation" button in the "Sequences and last contact" card), in the tabs All | Messages | Changes. You can search a phrase inside the chat, export it as .txt or .json and, in the contact list, filter by "WhatsApp chat contains".</li>
+<li><span class="text-slate-200 font-semibold">Old history:</span> when you scan the QR Code, the phone sends the last few weeks of each chat (or the whole chat, with "Request the full history when pairing" on, which applies to the next pairing and takes a few minutes longer). The rest is requested from the phone little by little, in batches of 50 messages, with the "Fetch older history from the phone" button or on its own, one contact every 5 minutes, until the beginning of each chat. On iPhone, the phone only answers that request while WhatsApp is open on screen; leave the app open for a while and the messages arrive on their own (the request waits on the phone). On Android it arrives in seconds.</li>
+<li><span class="text-slate-200 font-semibold">Backup:</span> the archive is part of your data folder (the path is shown in Settings → WhatsApp → Conversation archive). Include that folder in your backup: TrueContact copies nothing to the cloud.</li>
+<li><span class="text-slate-200 font-semibold">Plans:</span> on the Free plan the card shows the last 30 messages per contact. The whole conversation, old history, media, search and export belong to Pro. Nothing is deleted on Free: everything stays stored.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
 
         <details>
           <summary class="flex items-center justify-between px-5 py-3 text-[13px] text-slate-400 hover:text-slate-200 transition-colors">
@@ -1032,7 +1053,7 @@
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">New contact in the base</p><p class="text-xs text-slate-500">Enrolls whoever appeared in the base at most N days ago (default 7), from any source or just one (LinkedIn, WhatsApp, iCloud, Google, Instagram…). The source is the first entry in the contact history. Once in a lifetime. Useful to welcome people who arrived via LinkedIn.</p></div>
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Anniversary of a date (connection, member since…)</p><p class="text-xs text-slate-500">Every year, on the day a date with the chosen label turns another year: "LinkedIn" = connection anniversary, "Discord" or "GitHub" = member since, "Casamento"… The field suggests the labels in your base. Dates without a real year are skipped. Extra variables: <code>{{anos}}</code> and <code>{{rotulo}}</code>.</p></div>
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Media in a step</p><p class="text-xs text-slate-500">Each step can carry an image, a video, an audio or a file (Attach button in the step, thumbnail for images). The template text goes as the caption; for audio, right after it. The media is also sent on the resend without receipt and in "Test with me".</p></div>
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Last messages on the card</p><p class="text-xs text-slate-500">The "Sequences and last contact" card gained "Last messages (N)": the latest WhatsApp exchanges with that person, as bubbles (received on the left, sent on the right, with a robot on automatic ones). Only the 30 most recent per contact are kept, in your own database; audio, image and document show by type and caption. Messages TrueContact sent before 2026-12-09 were copied into the "Last messages" card. Messages received before that date only appear if WhatsApp sends the full sync again, which happens when you scan the QR code again.</p></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Last messages on the card</p><p class="text-xs text-slate-500">The "Sequences and last contact" card shows "Last messages (N)": the latest WhatsApp exchanges with that person, in bubbles (received on the left, sent on the right, a robot on the automatic ones). The "Full conversation" button opens the whole chat in the history panel (see "Does TrueContact keep my WhatsApp conversations?").</p></div>
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-xs font-bold text-slate-200 mb-1">Extra holidays</p><p class="text-xs text-slate-500">In Global limits, the "Extra holidays" field accepts comma-separated dates: 24/12 every year, 15/08/2027 only that year. They add to the national holidays for sequences with "Skip national holidays".</p></div>
               </div>
             </div>
