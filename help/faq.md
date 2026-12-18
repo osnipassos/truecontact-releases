@@ -828,12 +828,29 @@ Além de enviar, responder e editar mensagens, a conversa do TrueContact faz qua
 - **Apagar e encaminhar:** no menu "⋯" de cada mensagem dá para apagar para todos (só as suas) ou só para você, e encaminhar para até 5 contatos ou grupos. A mensagem apagada continua no seu arquivo, riscada.
 - **Fixar, silenciar e favoritar:** o menu ao lado do microfone fixa a conversa no topo e silencia por 8 horas, 1 semana ou sempre. Cada mensagem pode ser favoritada ou fixada na conversa por 7 dias. Tudo fica igual no celular.
 - **Online e digitando:** com a conversa aberta, o TrueContact mostra quando a pessoa está online, digitando ou gravando, se o WhatsApp informar. Ele nunca avisa aos outros que você está online ou digitando.
-- **Localização, contato e enquete:** o botão "+" envia uma localização (coordenadas ou link do mapa), o cartão de um contato seu ou uma enquete. Os votos das enquetes aparecem no celular.
+- **Localização, contato e enquete:** o botão "+" envia uma localização (coordenadas ou link do mapa), o cartão de um contato seu ou uma enquete.
 - **Emojis:** o botão no canto do campo de texto abre os emojis mais usados.
 - **Nova conversa:** o botão antes dos chips da lista abre a conversa com um número que ainda não é contato; se o número está no WhatsApp, o contato é criado.
 - **Grupos:** mídia, áudio, figurinhas, GIFs, reações e edição funcionam nos grupos como nas conversas, e o grupo pode ser arquivado pelo menu.
 
 Não é possível fazer nem atender ligações pelo TrueContact: o WhatsApp só permite isso no celular e nos apps dele.
+
+### Dá para administrar grupos, votar em enquetes, publicar status e acompanhar canais?
+
+Sim. Estas funções chegam na versão seguinte à 1.0.292 e valem também no celular.
+
+- **Administrar grupos:** quem é administrador cria um grupo pela lista ("Nova conversa" → "Criar um grupo") e, na tela do grupo, troca nome, descrição e foto, adiciona, remove e promove participantes, copia ou redefine o link de convite, aprova pedidos de entrada e decide se só administradores enviam mensagens ou editam os dados do grupo. "Sair do grupo" vale para todos; as mensagens ficam no seu arquivo.
+- **Enquetes:** a bolha mostra quantos votos cada opção tem, e "ver quem votou" abre os nomes. Clicar numa opção vota, troca o voto ou tira. Enquetes recebidas antes de o app guardar as chaves só aceitam voto pelo celular.
+- **Eventos:** o botão "+" cria um evento com nome, início, fim e local. A bolha lista quem vai, quem talvez vá e quem não vai. A resposta a um convite continua sendo dada no celular.
+- **Status:** a conversa "Status", na lista de grupos, guarda os status dos seus contatos (no WhatsApp eles somem em 24 horas). Nela dá para publicar um status de texto, foto ou vídeo para quem conversou com você nos últimos dias ou para as pessoas de um grupo seu; o app mostra quantas pessoas vão receber e pede confirmação.
+- **Canais:** em "Nova conversa" → "Acompanhar um canal", cole o link do canal. As publicações, com fotos e vídeos, ficam numa conversa só de leitura, e a sua conta não passa a seguir o canal.
+- **Bloquear e mensagens temporárias:** o menu ao lado do microfone bloqueia o contato e liga as mensagens temporárias (24 horas, 7 dias ou 90 dias). O arquivo do TrueContact não apaga mensagem temporária.
+- **Visualização única e prévia de link:** ao anexar foto ou vídeo, marque "visualização única". Um link no texto sai com título e imagem, como no WhatsApp; dá para desligar em Configurações → WhatsApp.
+- **Follow-up de grupo:** arquiva o grupo agora e o traz de volta na data escolhida.
+- **Sua conta:** em Configurações → WhatsApp → Conta você troca nome, recado e foto do perfil, ajusta a privacidade (visto por último, online, foto, recado, confirmação de leitura, quem pode adicionar a grupos) e vê a lista de bloqueados.
+- **Aviso de mensagem nova:** o sino ao lado de "Nova conversa" liga o aviso do sistema para quando chegam mensagens e o TrueContact não está na frente.
+
+Listas de transmissão não existem para aparelhos conectados (o WhatsApp Web também não tem). Para enviar a mesma mensagem a várias pessoas, use as réguas de comunicação.
 
 ### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
 
