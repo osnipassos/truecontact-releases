@@ -813,12 +813,27 @@ Figurinhas e GIFs enviados ficam guardados no arquivo de conversas como qualquer
 Sim. O TrueContact busca todos os grupos de que você participa, mantém a lista atualizada e guarda as mensagens deles no arquivo de conversas. Comunidades e os grupos de avisos delas ficam de fora por enquanto.
 
 - **Na lista:** os chips **Todos | Pessoas | Empresas | Grupos** ficam acima da lista de contatos. Em "Todos", os grupos aparecem entre os contatos pela última mensagem, como no WhatsApp.
-- **Conversa do grupo:** abrir um grupo mostra a conversa com o nome de quem escreveu cada mensagem; quando a pessoa é um contato seu, o nome abre a ficha dela. Dá para enviar texto, responder a uma mensagem e mencionar alguém: digite @ e escolha o participante pelo nome ou pelo número. Fotos e vídeos de grupo ficam com a miniatura, e o botão "Baixar mídias" traz os arquivos inteiros daquele grupo.
+- **Conversa do grupo:** abrir um grupo mostra a conversa com o nome de quem escreveu cada mensagem; quando a pessoa é um contato seu, o nome abre a ficha dela. Dá para enviar texto, mídia, áudio, figurinhas e GIFs, responder a uma mensagem e mencionar alguém: digite @ e escolha o participante pelo nome ou pelo número. Fotos e vídeos de grupo ficam com a miniatura, e o botão "Baixar mídias" traz os arquivos inteiros daquele grupo.
 - **Participantes e contatos:** cada participante é ligado ao seu contato pelo telefone, e na ficha de um contato o cartão "Grupos do WhatsApp" mostra em quais grupos ele está. Quem não é contato pode virar um pelo botão "Criar", ou todos de uma vez com a opção "Adicionar participantes como contatos". O WhatsApp não informa o número de parte dos participantes: esses aparecem só com o nome e não são ligados a contatos.
 - **Grupos do TrueContact:** vincule o grupo do WhatsApp a um ou mais grupos seus (os mesmos do iCloud e do Google) e todo participante que é contato entra neles. Só acrescenta, nunca tira ninguém.
 - **Amigo(a) automático:** a opção "Relacionar participantes como amigo(a)" cria o relacionamento entre os participantes que são seus contatos, só onde ainda não há relação com aquela pessoa.
 - **Quem fica de fora:** em "Não aplicar a quem está em", escolha grupos do TrueContact cujos membros não devem receber o vínculo nem o amigo(a); cada automação tem a sua caixa. Exemplo: num grupo com clientes, quem está no seu grupo "Equipe" não vira amigo(a) dos clientes nem entra no grupo "Clientes". Preencher a lista também desfaz o que aquele grupo do WhatsApp já tinha aplicado a essas pessoas.
 - **Ignorar:** a opção "Ignorar este grupo" tira o grupo da lista e para de guardar as mensagens dele. Para não guardar grupo nenhum, desligue "Guardar grupos do WhatsApp" em Configurações → WhatsApp → Arquivo de conversas.
+
+### O que mais dá para fazer numa conversa do WhatsApp?
+
+Além de enviar, responder e editar mensagens, a conversa do TrueContact faz quase tudo o que o WhatsApp faz. As ações valem também no celular.
+
+- **Não lidas:** cada conversa e cada grupo mostra quantas mensagens estão por ler, e o total aparece no título da aba. Abrir a conversa não marca como lida: use o botão ao lado do microfone, que também marca como não lida. O filtro "Só não lidas" fica no painel de filtros.
+- **Apagar e encaminhar:** no menu "⋯" de cada mensagem dá para apagar para todos (só as suas) ou só para você, e encaminhar para até 5 contatos ou grupos. A mensagem apagada continua no seu arquivo, riscada.
+- **Fixar, silenciar e favoritar:** o menu ao lado do microfone fixa a conversa no topo e silencia por 8 horas, 1 semana ou sempre. Cada mensagem pode ser favoritada ou fixada na conversa por 7 dias. Tudo fica igual no celular.
+- **Online e digitando:** com a conversa aberta, o TrueContact mostra quando a pessoa está online, digitando ou gravando, se o WhatsApp informar. Ele nunca avisa aos outros que você está online ou digitando.
+- **Localização, contato e enquete:** o botão "+" envia uma localização (coordenadas ou link do mapa), o cartão de um contato seu ou uma enquete. Os votos das enquetes aparecem no celular.
+- **Emojis:** o botão no canto do campo de texto abre os emojis mais usados.
+- **Nova conversa:** o botão antes dos chips da lista abre a conversa com um número que ainda não é contato; se o número está no WhatsApp, o contato é criado.
+- **Grupos:** mídia, áudio, figurinhas, GIFs, reações e edição funcionam nos grupos como nas conversas, e o grupo pode ser arquivado pelo menu.
+
+Não é possível fazer nem atender ligações pelo TrueContact: o WhatsApp só permite isso no celular e nos apps dele.
 
 ### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
 
