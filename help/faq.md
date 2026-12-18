@@ -1,6 +1,6 @@
 # TrueContact — Manual do Usuário
 
-> **Versão do documento:** Dezembro 2026 (1.0.291, em preparação)  
+> **Versão do documento:** Dezembro 2026 (1.0.292)  
 > Encontrou um erro ou tem uma pergunta não respondida? Escreva para [contact@truecontacts.app](mailto:contact@truecontacts.app).
 
 ---
@@ -786,26 +786,39 @@ Sobre a entrega: cada mensagem de régua guarda o recibo que o WhatsApp devolve,
 
 ### O TrueContact guarda minhas conversas do WhatsApp? (arquivo de conversas)
 
-Sim. Desde dezembro de 2026, toda mensagem trocada com um contato, recebida ou enviada, fica guardada no seu próprio banco, no computador em que o TrueContact roda. Só conversas individuais: grupos e status ficam de fora. As ligações de voz e vídeo entram na conversa (recebidas, feitas, perdidas e recusadas, com a duração quando houve conversa).
+Sim. Desde dezembro de 2026, toda mensagem trocada com um contato, recebida ou enviada, fica guardada no seu próprio banco, no computador em que o TrueContact roda. Os grupos do WhatsApp também entram (veja a pergunta sobre grupos, mais abaixo); status ficam de fora. As ligações de voz e vídeo entram na conversa (recebidas, feitas, perdidas e recusadas, com a duração quando houve conversa).
 
 - **Apagar no WhatsApp não apaga aqui.** Uma mensagem apagada no celular aparece riscada, com a marca "apagada no WhatsApp"; uma editada mostra a versão nova com a marca "editada". Apagar o contato também não perde a conversa: ela fica ligada ao número e volta se o contato for recriado ou fundido.
 - **Mídia:** a miniatura de fotos e vídeos fica sempre. O arquivo inteiro (foto, áudio, vídeo, documento) é baixado dentro de dois limites, em Configurações → WhatsApp → Arquivo de conversas: tamanho máximo por arquivo (25 MB) e espaço total para mídia (2 GB). Quando o espaço acaba, as mídias novas ficam só com a miniatura; aumente o valor e clique em "Baixar mídias pendentes agora".
-- **Onde ver:** no painel de histórico do contato (ícone de relógio na ficha, ou o botão "Conversa completa" no cartão "Réguas e último contato"), nas abas **Tudo | Mensagens | Alterações**. Dá para buscar um trecho dentro da conversa, exportar em `.txt` ou `.json` e, na lista de contatos, filtrar por "Conversa do WhatsApp contém".
-- **Histórico antigo:** ao ler o QR Code, o celular manda as últimas semanas de cada conversa (ou a conversa inteira, com "Pedir o histórico completo ao parear" ligado, que vale no próximo pareamento e demora alguns minutos a mais). O resto é pedido ao celular aos poucos, em lotes de 50 mensagens, com o botão "Buscar conversa anterior no celular" ou sozinho, um contato a cada 5 minutos, até chegar ao começo de cada conversa. **No iPhone, o celular só responde a esse pedido com o WhatsApp aberto na tela**; deixe o app aberto um pouco e as mensagens chegam sozinhas (o pedido fica guardado no celular). No Android, chega em segundos.
+- **Onde ver:** ao abrir um contato, a conversa do WhatsApp fica no centro da tela, como no WhatsApp, com os dados do contato numa coluna à direita que pode ser recolhida (no celular, os dados abrem por um botão). As abas **Tudo | Mensagens | Alterações** alternam entre a conversa e o histórico de alterações. A lupa ao lado do microfone abre a busca dentro da conversa, e a lista de contatos tem o filtro "Conversa do WhatsApp contém". A lista se reordena sozinha quando chega uma mensagem nova.
+- **Histórico antigo:** ao ler o QR Code, o celular manda as últimas semanas das conversas (ou, com "Pedir o histórico completo ao parear" ligado, o que ele tiver dos últimos anos; vale no próximo pareamento e demora vários minutos). Quem decide o que envia é o celular: nem toda conversa vem, e o iPhone costuma parar em cerca de 3 anos. Depois disso, ao abrir uma conversa o TrueContact pede sozinho ao celular as mensagens anteriores, no máximo uma vez por dia por número (opção "Buscar mensagens anteriores ao abrir uma conversa", em Configurações → WhatsApp → Arquivo de conversas). O Android costuma responder em segundos; o iPhone responde poucas vezes. Fotos, áudios e vídeos com mais de cerca de um mês já saíram dos servidores do WhatsApp e ficam só com a miniatura.
 - **Backup:** o arquivo faz parte da sua pasta de dados (o caminho aparece em Configurações → WhatsApp → Arquivo de conversas). Inclua essa pasta no seu backup: o TrueContact não copia nada para a nuvem.
-- **Planos:** no plano Grátis a ficha mostra as últimas 30 mensagens de cada contato. A conversa inteira, o histórico antigo, as mídias, a busca e a exportação fazem parte do Pro. Nada é apagado no Grátis: tudo continua guardado.
+- **Planos:** no plano Grátis a ficha mostra as últimas 30 mensagens de cada contato. A conversa inteira, o histórico antigo, as mídias e a busca fazem parte do Pro. Nada é apagado no Grátis: tudo continua guardado.
 
-### Dá para reagir às mensagens e mandar figurinhas e GIFs pelo TrueContact?
+### Dá para responder, reagir, editar e mandar figurinhas e GIFs pelo TrueContact?
 
 Sim, direto na conversa do contato (aba Mensagens), como no WhatsApp:
 
 - **Reações:** passe o mouse sobre uma mensagem (no celular, toque no ícone de carinha ao lado dela) e escolha 👍 ❤️ 😂 😮 😢 🙏 ou, no "+", qualquer outro emoji. A reação aparece numa pequena pílula embaixo da mensagem, junto da reação da outra pessoa; clicar na sua de novo a retira. As reações que você recebe no celular aparecem aqui também, inclusive as do histórico antigo.
+- **Responder e editar:** a seta ao lado de cada mensagem cita aquela mensagem na sua resposta, como no WhatsApp: o trecho citado aparece acima do campo e o X cancela. Vale para respostas em texto, em conversas e em grupos. O lápis ao lado de uma mensagem de texto sua permite corrigi-la por até 15 minutos depois do envio, o prazo do próprio WhatsApp.
 - **Figurinhas:** o botão de figurinha no compositor mostra as figurinhas recentes das suas conversas, para reenviar com um clique, e "Criar figurinha de uma imagem": qualquer PNG, JPG, WebP ou GIF animado vira uma figurinha quadrada de 512 px e é enviada na hora.
 - **Áudio gravado na hora:** o botão de microfone do compositor grava e envia um áudio. O navegador só libera o microfone em página segura: no app do TrueContact (Mac e Windows) funciona direto; no navegador ou no celular, abra o TrueContact por um endereço **https://** (por exemplo, o do Tailscale, se o seu servidor usa um). Pelo endereço http:// da rede local o botão explica isso e mostra o endereço seguro quando o servidor o conhece; enquanto isso, dá para anexar um arquivo de áudio pelo clipe.
-- **Arquivar e follow-up:** acima da conversa há o botão **Arquivar** (ou **Desarquivar**), que faz o mesmo que arquivar a conversa no celular, e o chip "Arquivada no WhatsApp" mostra o estado atual. O botão **Follow-up** arquiva a conversa agora e marca uma data (3 dias, 1 semana, 2 semanas, 1 mês ou outra) para ela voltar à lista do WhatsApp, com uma nota opcional para você lembrar o motivo. Se a pessoa responder antes da data, a conversa volta na hora e o follow-up termina. Quem voltou e os próximos aparecem no cartão "Follow-ups do WhatsApp" da tela inicial, e a lista de contatos tem os filtros "Conversa arquivada no WhatsApp" e "Com follow-up". Exemplo: você mandou uma proposta para a Carla Nunes e não quer a conversa no meio das outras; Follow-up em 2 semanas com a nota "proposta enviada" guarda a conversa e a traz de volta no dia certo.
+- **Arquivar e follow-up:** ao lado do microfone ficam três botões. O de **arquivar** faz o mesmo que arquivar a conversa no celular e fica aceso quando ela está arquivada; clicar de novo desarquiva. O de **follow-up** arquiva a conversa agora e marca uma data (amanhã, 3 dias, 1 semana, 2 semanas, 1 mês ou outra) para ela voltar à lista do WhatsApp, com uma nota opcional para você lembrar o motivo. Se a pessoa responder antes da data, a conversa volta na hora e o follow-up termina. Com um follow-up pendente o botão mostra a data, e clicar nele mostra a nota e o "Encerrar agora". A **lupa** abre a busca na conversa. Quem voltou e os próximos aparecem no cartão "Follow-ups do WhatsApp" da tela inicial, e a lista de contatos tem os filtros "Conversa arquivada no WhatsApp" e "Com follow-up". Exemplo: você mandou uma proposta para a Carla Nunes e não quer a conversa no meio das outras; follow-up em 2 semanas com a nota "proposta enviada" guarda a conversa e a traz de volta no dia certo.
 - **GIFs:** o botão de GIF mostra os GIFs recentes das conversas e permite enviar um arquivo `.gif` ou `.mp4` como GIF. Para **buscar GIFs novos**, informe uma chave gratuita do Tenor (Google) em Configurações → WhatsApp → Figurinhas e GIFs: crie uma em console.cloud.google.com, ative a "Tenor API" e cole a chave. A chave fica só no seu computador e só o texto que você digita na busca vai para o Tenor; sem chave, a aba GIFs funciona só com os recentes e o envio de arquivo.
 
 Figurinhas e GIFs enviados ficam guardados no arquivo de conversas como qualquer outra mídia. Os recentes das conversas fazem parte do Pro (dependem do arquivo de mídia); criar figurinha, buscar no Tenor e reagir funcionam em qualquer plano.
+
+### Os grupos do WhatsApp aparecem no TrueContact?
+
+Sim. O TrueContact busca todos os grupos de que você participa, mantém a lista atualizada e guarda as mensagens deles no arquivo de conversas. Comunidades e os grupos de avisos delas ficam de fora por enquanto.
+
+- **Na lista:** os chips **Todos | Pessoas | Empresas | Grupos** ficam acima da lista de contatos. Em "Todos", os grupos aparecem entre os contatos pela última mensagem, como no WhatsApp.
+- **Conversa do grupo:** abrir um grupo mostra a conversa com o nome de quem escreveu cada mensagem; quando a pessoa é um contato seu, o nome abre a ficha dela. Dá para enviar texto, responder a uma mensagem e mencionar alguém: digite @ e escolha o participante pelo nome ou pelo número. Fotos e vídeos de grupo ficam com a miniatura, e o botão "Baixar mídias" traz os arquivos inteiros daquele grupo.
+- **Participantes e contatos:** cada participante é ligado ao seu contato pelo telefone, e na ficha de um contato o cartão "Grupos do WhatsApp" mostra em quais grupos ele está. Quem não é contato pode virar um pelo botão "Criar", ou todos de uma vez com a opção "Adicionar participantes como contatos". O WhatsApp não informa o número de parte dos participantes: esses aparecem só com o nome e não são ligados a contatos.
+- **Grupos do TrueContact:** vincule o grupo do WhatsApp a um ou mais grupos seus (os mesmos do iCloud e do Google) e todo participante que é contato entra neles. Só acrescenta, nunca tira ninguém.
+- **Amigo(a) automático:** a opção "Relacionar participantes como amigo(a)" cria o relacionamento entre os participantes que são seus contatos, só onde ainda não há relação com aquela pessoa.
+- **Quem fica de fora:** em "Não aplicar a quem está em", escolha grupos do TrueContact cujos membros não devem receber o vínculo nem o amigo(a); cada automação tem a sua caixa. Exemplo: num grupo com clientes, quem está no seu grupo "Equipe" não vira amigo(a) dos clientes nem entra no grupo "Clientes". Preencher a lista também desfaz o que aquele grupo do WhatsApp já tinha aplicado a essas pessoas.
+- **Ignorar:** a opção "Ignorar este grupo" tira o grupo da lista e para de guardar as mensagens dele. Para não guardar grupo nenhum, desligue "Guardar grupos do WhatsApp" em Configurações → WhatsApp → Arquivo de conversas.
 
 ### O WhatsApp "caiu" e voltou sozinho. Preciso ler o QR Code de novo?
 
@@ -1128,5 +1141,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 17 de dezembro de 2026 — versão 1.0.291*  
+*Última atualização: 18 de dezembro de 2026 — versão 1.0.292*  
 *[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
