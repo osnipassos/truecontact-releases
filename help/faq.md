@@ -824,7 +824,7 @@ Sim. O TrueContact busca todos os grupos de que você participa, mantém a lista
 
 Além de enviar, responder e editar mensagens, a conversa do TrueContact faz quase tudo o que o WhatsApp faz. As ações valem também no celular.
 
-- **Não lidas:** cada conversa e cada grupo mostra quantas mensagens estão por ler, e o total aparece no título da aba. Abrir a conversa não marca como lida: use o botão ao lado do microfone, que também marca como não lida. O filtro "Só não lidas" fica no painel de filtros.
+- **Não lidas:** cada conversa e cada grupo mostra quantas mensagens estão por ler, e o total aparece no título da aba. Por padrão, abrir a conversa não marca como lida: use o botão ao lado do microfone, que também marca como não lida. Se preferir que abrir já marque como lida, ligue "Marcar como lida ao abrir a conversa" em Configurações, WhatsApp; nesse caso o botão deixa de aparecer. O filtro "Só não lidas" fica no painel de filtros.
 - **Apagar e encaminhar:** no menu "⋯" de cada mensagem dá para apagar para todos (só as suas) ou só para você, e encaminhar para até 5 contatos ou grupos. A mensagem apagada continua no seu arquivo, riscada.
 - **Fixar, silenciar e favoritar:** o menu ao lado do microfone fixa a conversa no topo e silencia por 8 horas, 1 semana ou sempre. Cada mensagem pode ser favoritada ou fixada na conversa por 7 dias. Tudo fica igual no celular.
 - **Online e digitando:** com a conversa aberta, o TrueContact mostra quando a pessoa está online, digitando ou gravando, se o WhatsApp informar. Ele nunca avisa aos outros que você está online ou digitando.
