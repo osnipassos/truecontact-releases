@@ -849,6 +849,7 @@ Sim. Estas funções chegam na versão seguinte à 1.0.292 e valem também no ce
 - **Follow-up de grupo:** arquiva o grupo agora e o traz de volta na data escolhida.
 - **Sua conta:** em Configurações → WhatsApp → Conta você troca nome, recado e foto do perfil, ajusta a privacidade (visto por último, online, foto, recado, confirmação de leitura, quem pode adicionar a grupos) e vê a lista de bloqueados.
 - **Aviso de mensagem nova:** o sino ao lado de "Nova conversa" liga o aviso do sistema para quando chegam mensagens e o TrueContact não está na frente.
+- **Conversa ao vivo:** com a conversa aberta, a mensagem que chega aparece sozinha em poucos segundos, assim como recibos, reações e edições. Se você rolou para cima para ler algo antigo, a tela não sai do lugar e o botão "Novas mensagens" leva ao fim.
 
 Listas de transmissão não existem para aparelhos conectados (o WhatsApp Web também não tem). Para enviar a mesma mensagem a várias pessoas, use as réguas de comunicação.
 
