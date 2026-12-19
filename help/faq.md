@@ -1,6 +1,6 @@
 # TrueContact — Manual do Usuário
 
-> **Versão do documento:** Dezembro 2026 (1.0.292)  
+> **Versão do documento:** Dezembro 2026 (1.0.293)  
 > Encontrou um erro ou tem uma pergunta não respondida? Escreva para [contact@truecontacts.app](mailto:contact@truecontacts.app).
 
 ---
@@ -791,7 +791,7 @@ Sim. Desde dezembro de 2026, toda mensagem trocada com um contato, recebida ou e
 - **Apagar no WhatsApp não apaga aqui.** Uma mensagem apagada no celular aparece riscada, com a marca "apagada no WhatsApp"; uma editada mostra a versão nova com a marca "editada". Apagar o contato também não perde a conversa: ela fica ligada ao número e volta se o contato for recriado ou fundido.
 - **Mídia:** a miniatura de fotos e vídeos fica sempre. O arquivo inteiro (foto, áudio, vídeo, documento) é baixado dentro de dois limites, em Configurações → WhatsApp → Arquivo de conversas: tamanho máximo por arquivo (25 MB) e espaço total para mídia (2 GB). Quando o espaço acaba, as mídias novas ficam só com a miniatura; aumente o valor e clique em "Baixar mídias pendentes agora".
 - **Onde ver:** ao abrir um contato, a conversa do WhatsApp fica no centro da tela, como no WhatsApp, com os dados do contato numa coluna à direita que pode ser recolhida (no celular, os dados abrem por um botão). As abas **Tudo | Mensagens | Alterações** alternam entre a conversa e o histórico de alterações. A lupa ao lado do microfone abre a busca dentro da conversa, e a lista de contatos tem o filtro "Conversa do WhatsApp contém". A lista se reordena sozinha quando chega uma mensagem nova.
-- **Histórico antigo:** ao ler o QR Code, o celular manda as últimas semanas das conversas (ou, com "Pedir o histórico completo ao parear" ligado, o que ele tiver dos últimos anos; vale no próximo pareamento e demora vários minutos). Quem decide o que envia é o celular: nem toda conversa vem, e o iPhone costuma parar em cerca de 3 anos. Depois disso, ao abrir uma conversa o TrueContact pede sozinho ao celular as mensagens anteriores, no máximo uma vez por dia por número (opção "Buscar mensagens anteriores ao abrir uma conversa", em Configurações → WhatsApp → Arquivo de conversas). O Android costuma responder em segundos; o iPhone responde poucas vezes. Fotos, áudios e vídeos com mais de cerca de um mês já saíram dos servidores do WhatsApp e ficam só com a miniatura.
+- **Histórico antigo:** ao ler o QR Code, o celular manda as últimas semanas das conversas (ou, com "Pedir o histórico completo ao parear" ligado, o que ele tiver dos últimos anos; vale no próximo pareamento e demora vários minutos). Quem decide o que envia é o celular: nem toda conversa vem, e o iPhone costuma parar em cerca de 3 anos. Depois disso, ao abrir uma conversa, ou quando uma mensagem é enviada ou recebida nela, o TrueContact pede sozinho ao celular as mensagens anteriores, no máximo uma vez por dia por número (opções "Buscar mensagens anteriores ao abrir uma conversa" e "Buscar mensagens anteriores quando há troca de mensagem", em Configurações → WhatsApp → Arquivo de conversas). Cada pedido pode fazer o WhatsApp do celular mostrar um aviso de sincronização concluída. O Android costuma responder em segundos; o iPhone responde poucas vezes. Fotos, áudios e vídeos com mais de cerca de um mês já saíram dos servidores do WhatsApp e ficam só com a miniatura.
 - **Backup:** o arquivo faz parte da sua pasta de dados (o caminho aparece em Configurações → WhatsApp → Arquivo de conversas). Inclua essa pasta no seu backup: o TrueContact não copia nada para a nuvem.
 - **Planos:** no plano Grátis a ficha mostra as últimas 30 mensagens de cada contato. A conversa inteira, o histórico antigo, as mídias e a busca fazem parte do Pro. Nada é apagado no Grátis: tudo continua guardado.
 
@@ -837,7 +837,7 @@ Não é possível fazer nem atender ligações pelo TrueContact: o WhatsApp só 
 
 ### Dá para administrar grupos, votar em enquetes, publicar status e acompanhar canais?
 
-Sim. Estas funções chegam na versão seguinte à 1.0.292 e valem também no celular.
+Sim. Estas funções chegaram na versão 1.0.293 e valem também no celular.
 
 - **Administrar grupos:** quem é administrador cria um grupo pela lista ("Nova conversa" → "Criar um grupo") e, na tela do grupo, troca nome, descrição e foto, adiciona, remove e promove participantes, copia ou redefine o link de convite, aprova pedidos de entrada e decide se só administradores enviam mensagens ou editam os dados do grupo. "Sair do grupo" vale para todos; as mensagens ficam no seu arquivo.
 - **Enquetes:** a bolha mostra quantos votos cada opção tem, e "ver quem votou" abre os nomes. Clicar numa opção vota, troca o voto ou tira. Enquetes recebidas antes de o app guardar as chaves só aceitam voto pelo celular.
@@ -849,7 +849,7 @@ Sim. Estas funções chegam na versão seguinte à 1.0.292 e valem também no ce
 - **Follow-up de grupo:** arquiva o grupo agora e o traz de volta na data escolhida.
 - **Sua conta:** em Configurações → WhatsApp → Conta você troca nome, recado e foto do perfil, ajusta a privacidade (visto por último, online, foto, recado, confirmação de leitura, quem pode adicionar a grupos) e vê a lista de bloqueados.
 - **Aviso de mensagem nova:** o sino ao lado de "Nova conversa" liga o aviso do sistema para quando chegam mensagens e o TrueContact não está na frente.
-- **Conversa ao vivo:** com a conversa aberta, a mensagem que chega aparece sozinha em poucos segundos, assim como recibos, reações e edições. Se você rolou para cima para ler algo antigo, a tela não sai do lugar e o botão "Novas mensagens" leva ao fim.
+- **Conversa ao vivo:** com a conversa aberta, a mensagem que chega aparece sozinha em poucos segundos, assim como recibos, reações e edições. Se você rolou para cima para ler algo antigo, a tela não sai do lugar e o botão "Novas mensagens" leva ao fim. O texto que você envia aparece na hora, com um relógio até a confirmação.
 
 Listas de transmissão não existem para aparelhos conectados (o WhatsApp Web também não tem). Para enviar a mesma mensagem a várias pessoas, use as réguas de comunicação.
 
@@ -1174,5 +1174,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 18 de dezembro de 2026 — versão 1.0.292*  
+*Última atualização: 19 de dezembro de 2026 — versão 1.0.293*  
 *[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
