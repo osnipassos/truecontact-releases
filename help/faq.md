@@ -820,6 +820,15 @@ Sim. O TrueContact busca todos os grupos de que você participa, mantém a lista
 - **Quem fica de fora:** em "Não aplicar a quem está em", escolha grupos do TrueContact cujos membros não devem receber o vínculo nem o amigo(a); cada automação tem a sua caixa. Exemplo: num grupo com clientes, quem está no seu grupo "Equipe" não vira amigo(a) dos clientes nem entra no grupo "Clientes". Preencher a lista também desfaz o que aquele grupo do WhatsApp já tinha aplicado a essas pessoas.
 - **Ignorar:** a opção "Ignorar este grupo" tira o grupo da lista e para de guardar as mensagens dele. Para não guardar grupo nenhum, desligue "Guardar grupos do WhatsApp" em Configurações → WhatsApp → Arquivo de conversas.
 
+### Quando alguém me manda o contato de uma pessoa no WhatsApp, ela é cadastrada?
+
+Sim. Quando alguém manda, numa conversa individual, o cartão de contato de uma pessoa ou o número dela numa mensagem curta, o TrueContact cadastra essa pessoa (se ainda não for seu contato) e liga as duas como amigo(a): quem indicou e quem foi indicado. Vale também para o que você manda. Embaixo da mensagem aparece o selo "Indicação", que abre o contato.
+
+- **O que conta:** cartão de contato vale sempre. Número em texto só vale em mensagem curta, que seja basicamente o número (com ou sem um nome), e só vira contato se existir no WhatsApp. Convite de reunião, chave PIX, assinatura, "meu número novo" e textos longos ficam de fora. Contato criado a partir de um número em texto nasce sem nome, só com o telefone.
+- **Grupos:** indicações feitas em grupos do WhatsApp não entram.
+- **Manual ou automático:** por padrão o cadastro é automático. Para decidir caso a caso, desligue "Cadastrar indicações automaticamente" em Configurações → WhatsApp → Arquivo de conversas: a mensagem passa a mostrar o botão "Criar contato" e um X para ignorar. Para não anotar indicação nenhuma, desligue "Anotar indicações".
+- **Conversas antigas:** os números em texto das conversas já guardadas também são tratados. Cartões recebidos antes de 21 de dezembro de 2026 ficaram só com o nome, sem o número, e por isso não entram.
+
 ### O que mais dá para fazer numa conversa do WhatsApp?
 
 Além de enviar, responder e editar mensagens, a conversa do TrueContact faz quase tudo o que o WhatsApp faz. As ações valem também no celular.
@@ -1174,5 +1183,5 @@ Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no 
 
 ---
 
-*Última atualização: 20 de dezembro de 2026 — versão 1.0.294*  
+*Última atualização: 21 de dezembro de 2026 — versão 1.0.294*  
 *[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
