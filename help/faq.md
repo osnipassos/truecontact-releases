@@ -829,6 +829,16 @@ Sim. Quando alguém manda, numa conversa individual, o cartão de contato de uma
 - **Manual ou automático:** por padrão o cadastro é automático. Para decidir caso a caso, desligue "Cadastrar indicações automaticamente" em Configurações → WhatsApp → Arquivo de conversas: a mensagem passa a mostrar o botão "Criar contato" e um X para ignorar. Para não anotar indicação nenhuma, desligue "Anotar indicações".
 - **Conversas antigas:** os números em texto das conversas já guardadas também são tratados. Cartões recebidos antes de 21 de dezembro de 2026 ficaram só com o nome, sem o número, e por isso não entram.
 
+### As mensagens do LinkedIn aparecem na conversa do contato?
+
+Sim, se você ligar "Mensagens do LinkedIn na conversa do contato" em Configurações → Fontes → LinkedIn. As mensagens do LinkedIn entram na mesma conversa das do WhatsApp, em ordem de data, e cada mensagem mostra o ícone de onde veio.
+
+- **Responder:** acima do campo de mensagem você escolhe o canal, WhatsApp ou LinkedIn. Pelo LinkedIn vão texto, anexos e áudio gravado. Agendamento, figurinhas e GIFs são só do WhatsApp.
+- **Mensagens antigas:** são trazidas aos poucos, inclusive as das conversas arquivadas. Conversas com quem ainda não é seu contato ficam guardadas e aparecem quando a pessoa virar contato.
+- **Arquivar:** arquivar a conversa no TrueContact (ou criar um follow-up) arquiva também a conversa do LinkedIn. Arquivar direto no LinkedIn não mexe no WhatsApp.
+- **Leitura:** abrir a conversa no TrueContact não marca a mensagem como lida no LinkedIn.
+- **Sessão:** o recurso usa a sessão do LinkedIn já conectada no app. Se o LinkedIn recusar, ele para sozinho e avisa em Configurações; nada é apagado.
+
 ### O que mais dá para fazer numa conversa do WhatsApp?
 
 Além de enviar, responder e editar mensagens, a conversa do TrueContact faz quase tudo o que o WhatsApp faz. As ações valem também no celular.
