@@ -650,6 +650,7 @@
             <button onclick="assinar('anual')" class="assinar-btn bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold px-4 py-3 rounded-xl text-sm transition-colors" data-pt="Assinar anual" data-en="Subscribe yearly">Assinar anual</button>
           </div>
           <input id="codigo-parceiro" class="w-full bg-slate-950/60 border border-white/10 rounded-xl px-3 py-2 text-sm text-white placeholder-slate-600 outline-none focus:border-indigo-500 uppercase" placeholder="Código de parceiro (opcional)" data-pt-placeholder="Código de parceiro (opcional)" data-en-placeholder="Partner code (optional)">
+          <p id="indicacao-nota" class="hidden text-xs text-emerald-300" data-pt="Você chegou por indicação de um usuário do TrueContact." data-en="You came through a TrueContact user's referral.">Você chegou por indicação de um usuário do TrueContact.</p>
           <p id="assinar-erro" class="hidden text-xs text-amber-300"></p>
           <p class="text-[11px] text-slate-500 leading-relaxed" data-pt="Pagamento seguro pelo Stripe, em R$, US$ ou €. Cancele quando quiser no próprio app. Reembolso integral em até 7 dias. O WhatsApp é operado por automação não oficial: use com moderação; bloqueios pelo WhatsApp não são reembolsados." data-en="Secure payment via Stripe, in R$, US$ or €. Cancel anytime from the app. Full refund within 7 days. WhatsApp runs through unofficial automation: use it in moderation; WhatsApp bans are not refunded.">Pagamento seguro pelo Stripe, em R$, US$ ou €. Cancele quando quiser no próprio app. Reembolso integral em até 7 dias. O WhatsApp é operado por automação não oficial: use com moderação; bloqueios pelo WhatsApp não são reembolsados.</p>
         </div>
@@ -742,12 +743,22 @@
         document.querySelectorAll('.preco-gratis').forEach(el => { el.textContent = moeda === 'brl' ? 'R$ 0' : moeda === 'eur' ? '€ 0' : 'US$ 0'; });
       };
       const api = new URLSearchParams(location.search).get('api') === 'dev' ? 'https://api-dev.truecontacts.app' : 'https://api.truecontacts.app';
+      // Link de indicação de um cliente (?ind=CÓDIGO): guardado neste navegador por 60 dias e enviado ao assinar
+      const indicacao = (function() {
+        try {
+          const daUrl = (new URLSearchParams(location.search).get('ind') || '').trim().toUpperCase();
+          if (/^[A-Z2-9]{8}$/.test(daUrl)) localStorage.setItem('tc_indicacao', JSON.stringify({ codigo: daUrl, em: Date.now() }));
+          const guardada = JSON.parse(localStorage.getItem('tc_indicacao') || 'null');
+          return guardada && Date.now() - guardada.em < 60 * 86400000 && /^[A-Z2-9]{8}$/.test(guardada.codigo) ? guardada.codigo : '';
+        } catch { return ''; }
+      })();
+      if (indicacao) { const nota = document.getElementById('indicacao-nota'); if (nota) nota.classList.remove('hidden'); }
       window.assinar = async function(periodo) {
         const botoes = document.querySelectorAll('.assinar-btn'); botoes.forEach(b => { b.disabled = true; b.classList.add('opacity-60'); });
         const erro = document.getElementById('assinar-erro'); erro.classList.add('hidden');
         try {
           const codigo = (document.getElementById('codigo-parceiro').value || '').trim().toUpperCase();
-          const r = await fetch(`${api}/checkout`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ periodo, moeda, codigo: codigo || undefined, origem: 'site' }) });
+          const r = await fetch(`${api}/checkout`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ periodo, moeda, codigo: codigo || undefined, indicacao: indicacao || undefined, origem: 'site' }) });
           const d = await r.json();
           if (d.url) { location.href = d.url; return; }
           const en = document.documentElement.lang === 'en';

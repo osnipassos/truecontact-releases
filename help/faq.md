@@ -836,6 +836,16 @@ Sim. Quando o nome do relacionamento é o de exatamente um contato seu, o TrueCo
 - **Remover:** remover o relacionamento num contato remove também o do outro.
 - **O que já existia:** os relacionamentos que você já tinha, vindos do iCloud, do Google ou do próprio app, também ganham o par.
 
+### Como mando uma mensagem de campanha (Feliz Natal, por exemplo) ou começo uma régua por uma palavra?
+
+Dois gatilhos das réguas de comunicação (Configurações → Réguas de comunicação → Nova régua) cuidam disso:
+
+- **Campanha:** você escolhe o público com os mesmos filtros da lista de contatos (grupo, fonte, sem conversa há N dias…) e as datas de início e fim. Cada pessoa recebe uma vez, com um dos textos da categoria (ex.: vários modelos de "Feliz Natal", sorteados), só dentro do período e do horário da régua. Quem não recebeu até o fim do período sai sem receber. A tela mostra quantos contatos passam nos filtros, e "Repetir todo ano" refaz a campanha nas mesmas datas.
+- **Filtros da lista:** se você já filtrou a lista de contatos, o botão "Usar os filtros atuais da lista" copia esse filtro para a campanha.
+- **Palavra ou hashtag:** a régua começa quando uma palavra aparece numa conversa individual do WhatsApp, do LinkedIn ou do Instagram. Você escolhe quem precisa escrever: o contato, você ou qualquer um dos dois. Exemplo: você escreve "#proposta" na conversa com a Ana Souza e a régua de acompanhamento começa para ela. Grupos ficam de fora, e a palavra tem de aparecer inteira.
+- **Repetição:** por padrão a régua por palavra vale uma vez por pessoa; dá para repetir depois de N dias.
+- **Limites:** valem os de sempre (teto diário, quarentena entre réguas, aprovação por envio se você ligar). As conversas são lidas a cada 5 minutos.
+
 ### Quando alguém me manda o contato de uma pessoa no WhatsApp, ela é cadastrada?
 
 Sim. Quando alguém manda, numa conversa individual, o cartão de contato de uma pessoa ou o número dela numa mensagem curta, o TrueContact cadastra essa pessoa (se ainda não for seu contato) e liga as duas como amigo(a): quem indicou e quem foi indicado. Vale também para o que você manda. Embaixo da mensagem aparece o selo "Indicação", que abre o contato.
@@ -1133,6 +1143,15 @@ Toda instalação nova tem **14 dias de teste do Pro**, sem cartão. Assine em *
 ### O que acontece se eu passar de 500 contatos sem o Pro?
 
 Nada é apagado e o app continua abrindo. O que fica **pausado** é a automação: o ciclo de enriquecimento, o radar e o envio ao iCloud/Google, e as réguas (inclusive a de aniversário). Você continua vendo, editando e enriquecendo manualmente os contatos. O cabeçalho mostra um selo **Plano 🚨** e a aba **Configurações → Plano** diz quantos contatos contam. Ativando uma chave Pro (ou excluindo contatos até ficar abaixo de 500), tudo volta sozinho em até 1 minuto.
+
+### Como indico o TrueContact e ganho um mês grátis?
+
+Quem tem o Pro encontra em Configurações → Plano o bloco "Indique e ganhe 1 mês grátis", com o seu link de indicação.
+
+- **Como funciona:** quando alguém assina o Pro pelo seu link e paga a primeira fatura, você ganha 1 mês de crédito, abatido sozinho da sua próxima fatura. No plano anual, o crédito é 1/12 do valor. Não há limite de indicações.
+- **Quem já baixou o app:** a pessoa também pode digitar o seu código (as 8 letras e números do fim do link) no campo de código ao assinar.
+- **Convite pronto:** a régua "Indique o TrueContact" já vem criada, desligada e com aprovação por envio. Ela manda o convite com o seu link aos contatos que você escolher (o texto usa `{{link_indicacao}}`).
+- **O que não vale:** indicar a si mesmo.
 
 ### Perdi a chave da licença. Como recupero?
 
