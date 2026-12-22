@@ -860,9 +860,12 @@ Sim, se você ligar "Guardar e mostrar os stories do Instagram" em Configuraçõ
 - **Ficam guardados:** no Instagram o story some em 24 horas; no TrueContact a foto ou o vídeo continua guardado e você revê voltando no visor.
 - **Visto:** ler a lista não marca nada. Cada story que você abre no visor conta como visto no Instagram, e a pessoa vê você na lista de quem viu. Para o visto ficar só no TrueContact, desligue "Marcar o story como visto no Instagram ao abrir".
 - **Ocultar:** o botão de ocultar no visor tira a pessoa da faixa e silencia os stories dela no Instagram. "Mostrar de novo" desfaz nos dois lugares, e quem você já silenciou no Instagram chega oculto.
-- **Responder:** o campo no pé do visor envia a resposta como mensagem direta, e ela aparece na conversa do contato.
+- **Responder e curtir:** o campo no pé do visor envia a resposta como mensagem direta, e ela aparece na conversa do contato. O coração ao lado curte o story (a pessoa é avisada); curtida feita pelo celular não aparece aqui.
+- **O que vem junto:** quem foi marcado, a música, a publicação ou o reel compartilhado, o local e o link do story aparecem como botões embaixo da imagem. Marcação de quem é seu contato abre a ficha dele.
+- **Destaques:** o botão de estrela no visor traz os destaques do perfil daquela pessoa. Eles são lidos só quando você pede e não contam como visto.
+- **Publicar:** em "Meu status" há o bloco "Publicar no Instagram": escolha uma foto, escreva a legenda e confirme no segundo clique. O story aparece para todos os seus seguidores. Só foto, por enquanto.
 - **Espaço:** as fotos e os vídeos guardados têm um limite de espaço, que você muda em Configurações. Ao passar dele, os mais antigos saem do disco; o registro do story, com data, legenda e link, continua.
-- **O que não tem:** publicar story e curtir story não são feitos pelo TrueContact. Enquetes e figurinhas interativas aparecem só como imagem ou vídeo, e destaques não são lidos.
+- **O que não tem:** enquetes, perguntas e quizzes aparecem só como imagem ou vídeo, sem voto, e vídeo não é publicado como story pelo TrueContact.
 - **Ritmo:** a lista é lida a cada 30 minutos e as pessoas com story novo são trazidas aos poucos, então um story pode levar algum tempo para aparecer. Os dois números mudam em Configurações.
 
 ### O que mais dá para fazer numa conversa do WhatsApp?
