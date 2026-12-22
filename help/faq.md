@@ -852,6 +852,18 @@ Sim, se você ligar "Mensagens do Instagram na conversa do contato" em Configura
 - **Arquivar:** o Instagram não tem conversa arquivada; arquivar no TrueContact vale para o WhatsApp e o LinkedIn.
 - **Sessão:** o recurso usa a sessão do Instagram já conectada no app. Se o Instagram recusar, ele para sozinho, avisa em Configurações e só tenta de novo quando você desligar e ligar a opção; nada é apagado.
 
+### Os stories do Instagram aparecem no TrueContact?
+
+Sim, se você ligar "Guardar e mostrar os stories do Instagram" em Configurações → Fontes → Instagram (precisa das mensagens do Instagram ligadas). Os stories de quem você segue aparecem como os status do WhatsApp:
+
+- **Onde aparecem:** na faixa "Atualizações", no topo da lista, junto com os status do WhatsApp e com o selo do Instagram. Quem é seu contato também ganha o aro na foto; a ligação é sempre pelo @ do Instagram, nunca pelo nome.
+- **Ficam guardados:** no Instagram o story some em 24 horas; no TrueContact a foto ou o vídeo continua guardado e você revê voltando no visor.
+- **Visto:** ler a lista não marca nada. Cada story que você abre no visor conta como visto no Instagram, e a pessoa vê você na lista de quem viu. Para o visto ficar só no TrueContact, desligue "Marcar o story como visto no Instagram ao abrir".
+- **Ocultar:** o botão de ocultar no visor tira a pessoa da faixa e silencia os stories dela no Instagram. "Mostrar de novo" desfaz nos dois lugares, e quem você já silenciou no Instagram chega oculto.
+- **Responder:** o campo no pé do visor envia a resposta como mensagem direta, e ela aparece na conversa do contato.
+- **O que não tem:** publicar story e curtir story não são feitos pelo TrueContact. Enquetes e figurinhas interativas aparecem só como imagem ou vídeo, e destaques não são lidos.
+- **Ritmo:** a lista é lida a cada 30 minutos e as pessoas com story novo são trazidas aos poucos, então um story pode levar algum tempo para aparecer. Os dois números mudam em Configurações.
+
 ### O que mais dá para fazer numa conversa do WhatsApp?
 
 Além de enviar, responder e editar mensagens, a conversa do TrueContact faz quase tudo o que o WhatsApp faz. As ações valem também no celular.
