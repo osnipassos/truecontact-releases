@@ -839,6 +839,19 @@ Sim, se você ligar "Mensagens do LinkedIn na conversa do contato" em Configura�
 - **Leitura:** abrir a conversa no TrueContact não marca a mensagem como lida no LinkedIn.
 - **Sessão:** o recurso usa a sessão do LinkedIn já conectada no app. Se o LinkedIn recusar, ele para sozinho e avisa em Configurações; nada é apagado.
 
+### As mensagens do Instagram aparecem na conversa do contato?
+
+Sim, se você ligar "Mensagens do Instagram na conversa do contato" em Configurações → Fontes → Instagram. As mensagens diretas do Instagram entram na mesma conversa das do WhatsApp e do LinkedIn, em ordem de data, e cada mensagem mostra o ícone de onde veio. Chegam ao vivo, sem precisar abrir o Instagram.
+
+- **Responder:** acima do campo de mensagem você escolhe o canal: WhatsApp, LinkedIn ou Instagram. Pelo Instagram vão texto, foto, vídeo, áudio gravado, figurinhas (como imagem) e GIFs, e dá para reagir, responder citando uma mensagem, editar a própria mensagem nos primeiros 15 minutos e apagar para todos. Também dá para agendar o envio, mandar localização (como link do mapa) e os dados de um contato (como texto), e encaminhar uma mensagem do Instagram para contatos e grupos do WhatsApp. O Instagram não aceita outros tipos de arquivo; enquete e evento são só do WhatsApp.
+- **Publicações e reels compartilhados:** aparecem com a imagem, o título e o link para abrir no Instagram.
+- **Mensagens antigas:** são trazidas aos poucos. Conversas com quem ainda não é seu contato ficam guardadas e aparecem quando a pessoa virar contato; a ligação é sempre pelo @ do Instagram, nunca pelo nome. Grupos do Instagram ficam de fora.
+- **Apagadas:** a mensagem apagada no Instagram continua no TrueContact, riscada.
+- **Leitura:** abrir a conversa no TrueContact não marca a mensagem como lida no Instagram.
+- **Réguas e filtros:** uma conversa recente no Instagram conta para as réguas de comunicação, para a ordem da lista e para o filtro de quem está sem conversa há N dias.
+- **Arquivar:** o Instagram não tem conversa arquivada; arquivar no TrueContact vale para o WhatsApp e o LinkedIn.
+- **Sessão:** o recurso usa a sessão do Instagram já conectada no app. Se o Instagram recusar, ele para sozinho, avisa em Configurações e só tenta de novo quando você desligar e ligar a opção; nada é apagado.
+
 ### O que mais dá para fazer numa conversa do WhatsApp?
 
 Além de enviar, responder e editar mensagens, a conversa do TrueContact faz quase tudo o que o WhatsApp faz. As ações valem também no celular.
