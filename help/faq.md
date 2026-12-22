@@ -833,7 +833,7 @@ Sim. Quando alguém manda, numa conversa individual, o cartão de contato de uma
 
 Sim, se você ligar "Mensagens do LinkedIn na conversa do contato" em Configurações → Fontes → LinkedIn. As mensagens do LinkedIn entram na mesma conversa das do WhatsApp, em ordem de data, e cada mensagem mostra o ícone de onde veio.
 
-- **Responder:** acima do campo de mensagem você escolhe o canal, WhatsApp ou LinkedIn. Pelo LinkedIn vão texto, anexos, áudio gravado, figurinhas e GIFs, e dá para reagir, editar e apagar a própria mensagem (o LinkedIn deixa editar e apagar por 60 minutos). Agendamento é só do WhatsApp.
+- **Responder:** acima do campo de mensagem você escolhe o canal, WhatsApp ou LinkedIn. Pelo LinkedIn vão texto, anexos, áudio gravado, figurinhas e GIFs, e dá para reagir, editar e apagar a própria mensagem (o LinkedIn deixa editar e apagar por 60 minutos). Também dá para responder citando uma mensagem, agendar o envio, mandar localização (como link do mapa) e cartão de contato, e encaminhar uma mensagem do LinkedIn para contatos e grupos do WhatsApp. Enquete e evento são só do WhatsApp. Uma conversa recente no LinkedIn também conta para as réguas de comunicação e para o filtro de quem está sem conversa há N dias.
 - **Mensagens antigas:** são trazidas aos poucos, inclusive as das conversas arquivadas. Conversas com quem ainda não é seu contato ficam guardadas e aparecem quando a pessoa virar contato.
 - **Arquivar:** arquivar a conversa no TrueContact (ou criar um follow-up) arquiva também a conversa do LinkedIn. Arquivar direto no LinkedIn não mexe no WhatsApp.
 - **Leitura:** abrir a conversa no TrueContact não marca a mensagem como lida no LinkedIn.
