@@ -861,6 +861,7 @@ Sim, se você ligar "Guardar e mostrar os stories do Instagram" em Configuraçõ
 - **Visto:** ler a lista não marca nada. Cada story que você abre no visor conta como visto no Instagram, e a pessoa vê você na lista de quem viu. Para o visto ficar só no TrueContact, desligue "Marcar o story como visto no Instagram ao abrir".
 - **Ocultar:** o botão de ocultar no visor tira a pessoa da faixa e silencia os stories dela no Instagram. "Mostrar de novo" desfaz nos dois lugares, e quem você já silenciou no Instagram chega oculto.
 - **Responder:** o campo no pé do visor envia a resposta como mensagem direta, e ela aparece na conversa do contato.
+- **Espaço:** as fotos e os vídeos guardados têm um limite de espaço, que você muda em Configurações. Ao passar dele, os mais antigos saem do disco; o registro do story, com data, legenda e link, continua.
 - **O que não tem:** publicar story e curtir story não são feitos pelo TrueContact. Enquetes e figurinhas interativas aparecem só como imagem ou vídeo, e destaques não são lidos.
 - **Ritmo:** a lista é lida a cada 30 minutos e as pessoas com story novo são trazidas aos poucos, então um story pode levar algum tempo para aparecer. Os dois números mudam em Configurações.
 
