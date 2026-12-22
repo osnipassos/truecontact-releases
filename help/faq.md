@@ -826,6 +826,16 @@ Sim. O TrueContact busca todos os grupos de que você participa, mantém a lista
 - **Quem fica de fora:** em "Não aplicar a quem está em", escolha grupos do TrueContact cujos membros não devem receber o vínculo nem o amigo(a); cada automação tem a sua caixa. Exemplo: num grupo com clientes, quem está no seu grupo "Equipe" não vira amigo(a) dos clientes nem entra no grupo "Clientes". Preencher a lista também desfaz o que aquele grupo do WhatsApp já tinha aplicado a essas pessoas.
 - **Ignorar:** a opção "Ignorar este grupo" tira o grupo da lista e para de guardar as mensagens dele. Para não guardar grupo nenhum, desligue "Guardar grupos do WhatsApp" em Configurações → WhatsApp → Arquivo de conversas.
 
+### Se eu relaciono um contato a outro, o outro também mostra o relacionamento?
+
+Sim. Quando o nome do relacionamento é o de exatamente um contato seu, o TrueContact cria o relacionamento de volta no outro contato e os dois passam a se citar. Exemplo: você marca "Bruno Lima" como amigo de "Ana Souza", e a ficha do Bruno ganha "Ana Souza" como amigo.
+
+- **Tipos:** amigo, cônjuge, parceiro, irmão, primo, colega e sócio valem nos dois sentidos. Mãe ou pai vira "Filho(a)" no outro contato; filho ou filha vira "Pai/Mãe"; gestor vira "Assistente" e o contrário.
+- **Homônimos:** com dois ou mais contatos de mesmo nome, nada é criado.
+- **Abrir pelo clique:** o nome no cartão Relacionamentos é um link e abre o contato. Com homônimos, aparece a lista para você escolher.
+- **Remover:** remover o relacionamento num contato remove também o do outro.
+- **O que já existia:** os relacionamentos que você já tinha, vindos do iCloud, do Google ou do próprio app, também ganham o par.
+
 ### Quando alguém me manda o contato de uma pessoa no WhatsApp, ela é cadastrada?
 
 Sim. Quando alguém manda, numa conversa individual, o cartão de contato de uma pessoa ou o número dela numa mensagem curta, o TrueContact cadastra essa pessoa (se ainda não for seu contato) e liga as duas como amigo(a): quem indicou e quem foi indicado. Vale também para o que você manda. Embaixo da mensagem aparece o selo "Indicação", que abre o contato.
