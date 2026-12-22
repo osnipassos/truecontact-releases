@@ -92,6 +92,10 @@ Quando nenhum contato está selecionado, o TrueContact mostra o painel do dia, c
 
 **Cartão Sem grupo:** abre em **Outras**, escondendo os contatos criados pelas listas do TikTok, Duolingo e Goodreads, que costumam ser muitos. O filtro por origem mostra cada rede com a contagem, e inclui o Telegram. Cada linha traz o chip da rede de onde o contato veio, o botão de grupo e um botão de excluir. Atribuir um grupo tira o contato da lista na hora. No celular, aniversariantes, contatos sem grupo e convites do LinkedIn ficam numa faixa no topo da lista, e cada um abre o cartão em tela cheia.
 
+**Novidades:** acima dos cartões fica uma linha do tempo com o que mudou: aniversários dos próximos 7 dias, quem mudou de cargo ou de empresa, contatos novos e de onde vieram, merges recentes e follow-ups que voltaram. Os botões no topo filtram por tipo, e clicar numa linha abre o contato. No celular, é a pílula *novidades* no topo da lista.
+
+**Reconectar:** o filtro *Reconectar* sugere pessoas com quem você já conversou (você escreveu e ela respondeu, no WhatsApp, LinkedIn ou Instagram) e que estão sem conversa há mais de 90 dias; o prazo é ajustável ali mesmo. Aparece primeiro quem está num grupo seu e com quem você trocou mais mensagens. O relógio adia a sugestão por 30 dias e o X deixa de sugerir a pessoa. Nada é enviado sozinho: a sugestão só abre a conversa. Mensagens automáticas, como os parabéns, não contam como conversa, e quem nunca trocou mensagem com você não aparece.
+
 ### Indicadores de fila no cabeçalho
 
 O cabeçalho do TrueContact mostra badges coloridos indicando contatos aguardando sincronização:
