@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-pt="Segurança — TrueContact" data-en="Security — TrueContact">Segurança — TrueContact</title>
+  <meta name="description" data-pt="Como o TrueContact protege seus dados: tudo fica no seu computador, sem servidor nosso, com atualizações assinadas." data-en="How TrueContact protects your data: everything stays on your computer, with no server of ours and signed updates." content="Como o TrueContact protege seus dados: tudo fica no seu computador, sem servidor nosso, com atualizações assinadas.">
+  <link rel="canonical" href="https://truecontacts.app/security/">
+  <link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/security/">
+  <link rel="alternate" hreflang="en" href="https://truecontacts.app/en/security/">
+  <link rel="alternate" hreflang="x-default" href="https://truecontacts.app/security/">
+  <meta name="theme-color" content="#020617">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TrueContact">
+  <meta property="og:url" content="https://truecontacts.app/security/">
+  <meta property="og:title" content="Segurança — TrueContact">
+  <meta property="og:description" content="Como o TrueContact protege seus dados: tudo fica no seu computador, sem servidor nosso, com atualizações assinadas.">
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TrueContact: o CRM pessoal que trabalha enquanto você descansa">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Segurança — TrueContact">
+  <meta name="twitter:description" content="Como o TrueContact protege seus dados: tudo fica no seu computador, sem servidor nosso, com atualizações assinadas.">
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-text {
+      background: linear-gradient(135deg, #6366f1, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    #lang-toggle { display: flex; align-items: center; gap: 4px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 4px 10px; cursor: pointer; transition: background 0.2s; }
+    #lang-toggle:hover { background: rgba(255,255,255,0.1); }
+    .len { display: none; }
+    .prose p { margin-bottom: 1rem; }
+    .prose ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
+    .prose li { margin-bottom: 0.5rem; }
+    code { background: rgba(99,102,241,0.15); color: #a5b4fc; padding: 1px 6px; border-radius: 4px; font-size: 0.82em; font-family: 'JetBrains Mono','Fira Code',monospace; word-break: break-all; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-63CENRKB94"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-63CENRKB94');
+  </script>
+</head>
+<body class="bg-slate-950 text-white antialiased">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="https://truecontacts.app" class="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
+        <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-900/50">
+          <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"></path>
+          </svg>
+        </div>
+        <span class="font-bold text-base tracking-tight">TrueContact</span>
+      </a>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
+          <span id="lang-flag">🇧🇷</span>
+          <span id="lang-label" class="text-xs font-bold text-slate-300">PT</span>
+        </button>
+        <a href="/help/" class="text-sm font-medium text-slate-400 hover:text-white transition-colors" data-pt="Ajuda" data-en="Help">Ajuda</a>
+        <a href="https://truecontacts.app#download" class="text-sm font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1.5 rounded-lg transition-colors">
+          Download ↓
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="max-w-3xl mx-auto px-6 pt-28 pb-20">
+
+    <div class="mb-10">
+      <h1 class="text-3xl sm:text-4xl font-black tracking-tight mb-3">
+        <span class="gradient-text lpt">Segurança</span>
+        <span class="gradient-text len" style="display:none">Security</span>
+      </h1>
+      <p class="text-slate-400 text-sm">
+        <span class="lpt">Como o TrueContact protege os seus dados · Atualizado em 22 de dezembro de 2026</span>
+        <span class="len" style="display:none">How TrueContact protects your data · Updated December 22, 2026</span>
+      </p>
+    </div>
+
+    <div class="mb-8 bg-indigo-950/50 border border-indigo-700/40 rounded-xl px-5 py-4">
+      <p class="text-sm text-indigo-200 leading-relaxed lpt">Em uma frase: os seus contatos e conversas ficam no seu computador, o aplicativo fala direto com os serviços que você conectou, e nós não temos acesso a nada disso.</p>
+      <p class="text-sm text-indigo-200 leading-relaxed len" style="display:none">In one sentence: your contacts and conversations stay on your computer, the app talks straight to the services you connected, and we have no access to any of it.</p>
+    </div>
+
+    <div class="prose text-slate-300 leading-relaxed space-y-10">
+
+      <section id="local">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">1. Onde ficam os seus dados</span>
+          <span class="len" style="display:none">1. Where your data lives</span>
+        </h2>
+        <div class="lpt"><p>O TrueContact roda no seu computador. Contatos, conversas, fotos, histórico e configurações ficam em um banco de dados local, na pasta de dados do aplicativo. <strong class="text-slate-100">Não existe um servidor nosso que receba os seus contatos ou mensagens</strong>, e nós não temos como vê-los.</p>
+<p>O arquivo do banco não é cifrado pelo aplicativo: quem protege o arquivo é a sua conta no computador. Recomendamos manter a criptografia de disco do sistema ligada (FileVault no Mac, BitLocker no Windows) e usar senha na sua conta.</p></div>
+        <div class="len" style="display:none"><p>TrueContact runs on your computer. Contacts, conversations, photos, history and settings are kept in a local database, in the app's data folder. <strong class="text-slate-100">There is no server of ours that receives your contacts or messages</strong>, and we have no way to see them.</p>
+<p>The database file is not encrypted by the app: your computer account is what protects it. We recommend keeping your system's disk encryption on (FileVault on Mac, BitLocker on Windows) and using a password on your account.</p></div>
+      </section>
+
+      <section id="conexoes">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">2. Com quem o aplicativo fala</span>
+          <span class="len" style="display:none">2. Who the app talks to</span>
+        </h2>
+        <div class="lpt"><p>As conexões saem direto do seu computador para cada serviço, sem passar por nós:</p>
+<ul>
+<li><strong class="text-slate-100">iCloud e Google Contatos:</strong> para ler e gravar os seus contatos nas contas que você conectou.</li>
+<li><strong class="text-slate-100">WhatsApp, LinkedIn, Instagram e as outras redes:</strong> com a sua própria sessão, como um navegador ou um dispositivo conectado seu.</li>
+<li><strong class="text-slate-100">Gravatar:</strong> consulta a foto pública de um e-mail, enviando só um código derivado do endereço.</li>
+<li><strong class="text-slate-100">Serviços opcionais com a sua chave</strong> (PeopleDataLabs, busca de GIFs): só funcionam se você cadastrar a chave, e recebem apenas o que a consulta precisa.</li>
+<li><strong class="text-slate-100">Páginas públicas:</strong> sites e links dos seus contatos, para conferir se existem e ler o que é público neles.</li>
+<li><strong class="text-slate-100">Atualizações:</strong> o aplicativo consulta a página pública de downloads para saber se há versão nova.</li>
+<li><strong class="text-slate-100">Licença:</strong> com o plano Pro, uma vez por dia o aplicativo envia a chave da licença ao nosso servidor de licenças. Nada dos seus contatos vai junto.</li>
+</ul>
+<p>O aplicativo não tem telemetria: não enviamos estatísticas de uso nem relatórios de erro.</p></div>
+        <div class="len" style="display:none"><p>Connections go straight from your computer to each service, without passing through us:</p>
+<ul>
+<li><strong class="text-slate-100">iCloud and Google Contacts:</strong> to read and write your contacts in the accounts you connected.</li>
+<li><strong class="text-slate-100">WhatsApp, LinkedIn, Instagram and the other networks:</strong> with your own session, like a browser or a linked device of yours.</li>
+<li><strong class="text-slate-100">Gravatar:</strong> looks up the public photo of an e-mail, sending only a code derived from the address.</li>
+<li><strong class="text-slate-100">Optional services with your own key</strong> (PeopleDataLabs, GIF search): they only work if you enter the key, and receive only what the lookup needs.</li>
+<li><strong class="text-slate-100">Public pages:</strong> your contacts' sites and links, to check that they exist and read what is public on them.</li>
+<li><strong class="text-slate-100">Updates:</strong> the app checks the public downloads page to see if there is a new version.</li>
+<li><strong class="text-slate-100">License:</strong> on the Pro plan, once a day the app sends the license key to our license server. Nothing from your contacts goes with it.</li>
+</ul>
+<p>The app has no telemetry: we send no usage statistics and no error reports.</p></div>
+      </section>
+
+      <section id="senhas">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">3. Senhas e sessões</span>
+          <span class="len" style="display:none">3. Passwords and sessions</span>
+        </h2>
+        <div class="lpt"><ul>
+<li><strong class="text-slate-100">iCloud:</strong> o aplicativo usa uma senha de app, criada por você na Apple só para ele. A senha principal do seu ID Apple nunca é pedida, e você pode revogar a senha de app quando quiser.</li>
+<li><strong class="text-slate-100">Google:</strong> a autorização é feita na página do próprio Google, com acesso só aos contatos. Você pode retirar o acesso na sua conta Google a qualquer momento.</li>
+<li><strong class="text-slate-100">Redes sociais:</strong> você entra na sua conta em uma janela de navegador aberta pelo aplicativo. A senha é digitada no site da rede, não no TrueContact; o que fica guardado no seu computador é a sessão.</li>
+<li><strong class="text-slate-100">WhatsApp:</strong> a ligação é por QR code, como no WhatsApp Web, e aparece em Dispositivos conectados no seu celular, onde pode ser encerrada.</li>
+</ul>
+<p>O botão Desconectar de cada fonte apaga a sessão guardada no computador.</p></div>
+        <div class="len" style="display:none"><ul>
+<li><strong class="text-slate-100">iCloud:</strong> the app uses an app-specific password, created by you at Apple just for it. Your main Apple ID password is never asked for, and you can revoke the app password whenever you want.</li>
+<li><strong class="text-slate-100">Google:</strong> authorization happens on Google's own page, with access to contacts only. You can remove the access in your Google account at any time.</li>
+<li><strong class="text-slate-100">Social networks:</strong> you sign in to your account in a browser window opened by the app. The password is typed on the network's site, not in TrueContact; what is kept on your computer is the session.</li>
+<li><strong class="text-slate-100">WhatsApp:</strong> linking is done by QR code, as in WhatsApp Web, and it shows under Linked devices on your phone, where it can be ended.</li>
+</ul>
+<p>The Disconnect button of each source deletes the session kept on the computer.</p></div>
+      </section>
+
+      <section id="atualizacoes">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">4. Atualizações assinadas</span>
+          <span class="len" style="display:none">4. Signed updates</span>
+        </h2>
+        <div class="lpt"><p>Cada atualização é assinada antes de ser publicada. O aplicativo confere a assinatura antes de instalar e recusa o arquivo se ela não bater. Os instaladores são baixados da nossa página pública de downloads.</p></div>
+        <div class="len" style="display:none"><p>Every update is signed before it is published. The app checks the signature before installing and rejects the file if it does not match. Installers are downloaded from our public downloads page.</p></div>
+      </section>
+
+      <section id="acesso-externo">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">5. Acesso por outros programas</span>
+          <span class="len" style="display:none">5. Access by other programs</span>
+        </h2>
+        <div class="lpt"><p>O aplicativo pode responder a um assistente ou a outro programa do seu computador (busca de contatos, última conversa, aniversários). Isso vem <strong class="text-slate-100">desligado</strong>. Quando você liga, o acesso exige uma chave gerada no seu aplicativo, é só de leitura e vale apenas para programas do próprio computador, a não ser que você libere a rede local. Trocar a chave corta o acesso de quem tinha a anterior.</p></div>
+        <div class="len" style="display:none"><p>The app can answer an assistant or another program on your computer (contact search, last conversation, birthdays). This comes <strong class="text-slate-100">turned off</strong>. When you turn it on, access requires a key generated in your app, is read-only and is limited to programs on the same computer, unless you allow the local network. Changing the key cuts off whoever had the previous one.</p></div>
+      </section>
+
+      <section id="pagamento">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">6. Pagamento</span>
+          <span class="len" style="display:none">6. Payment</span>
+        </h2>
+        <div class="lpt"><p>O pagamento do plano Pro é feito na <a href="https://stripe.com/br/privacy" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">Stripe</a>. Os dados do cartão são digitados na página da Stripe e não passam pelo aplicativo nem por nós. Guardamos o e-mail da compra, a chave da licença e o estado da assinatura.</p></div>
+        <div class="len" style="display:none"><p>Payment for the Pro plan is handled by <a href="https://stripe.com/privacy" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">Stripe</a>. Card details are typed on Stripe's page and do not pass through the app or through us. We keep the purchase e-mail, the license key and the subscription status.</p></div>
+      </section>
+
+      <section id="historico">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">7. Nada se perde sem rastro</span>
+          <span class="len" style="display:none">7. Nothing is lost without a trace</span>
+        </h2>
+        <div class="lpt"><p>Toda alteração em um contato fica no histórico dele, com a origem e a data, e pode ser desfeita. Contatos excluídos vão para a lixeira antes de sumir, e um merge pode ser desfeito. O histórico também fica só no seu computador.</p></div>
+        <div class="len" style="display:none"><p>Every change to a contact is kept in its history, with the source and the date, and can be undone. Deleted contacts go to the trash before they are gone, and a merge can be undone. The history also stays only on your computer.</p></div>
+      </section>
+
+      <section id="voce">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">8. O que depende de você</span>
+          <span class="len" style="display:none">8. What depends on you</span>
+        </h2>
+        <div class="lpt"><ul>
+<li>Mantenha a criptografia de disco e a senha do computador ligadas.</li>
+<li>Faça cópia da pasta de dados do aplicativo junto com o backup do computador.</li>
+<li>Guarde a chave da licença como uma senha.</li>
+<li>Se perder o computador, encerre as sessões pelos próprios serviços: senha de app na Apple, acesso de terceiros no Google, Dispositivos conectados no WhatsApp e a lista de sessões de cada rede.</li>
+</ul></div>
+        <div class="len" style="display:none"><ul>
+<li>Keep disk encryption and your computer password on.</li>
+<li>Back up the app's data folder along with your computer backup.</li>
+<li>Keep the license key like a password.</li>
+<li>If you lose the computer, end the sessions from the services themselves: app password at Apple, third-party access at Google, Linked devices in WhatsApp and each network's session list.</li>
+</ul></div>
+      </section>
+
+      <section id="contato">
+        <h2 class="text-lg font-bold text-white mb-3">
+          <span class="lpt">9. Relatar um problema de segurança</span>
+          <span class="len" style="display:none">9. Reporting a security problem</span>
+        </h2>
+        <div class="lpt"><p>Encontrou uma falha? Escreva para <a href="mailto:contact@truecontacts.app?subject=Seguran%C3%A7a" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">contact@truecontacts.app</a> com o que você viu e como reproduzir. Respondemos a todo relato e pedimos que não divulgue o problema antes da correção.</p>
+<p>Veja também a <a href="/privacy/" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">Política de Privacidade</a>.</p></div>
+        <div class="len" style="display:none"><p>Found a flaw? Write to <a href="mailto:contact@truecontacts.app?subject=Security" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">contact@truecontacts.app</a> with what you saw and how to reproduce it. We answer every report and ask that you do not disclose the problem before it is fixed.</p>
+<p>See also the <a href="/privacy/" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">Privacy Policy</a>.</p></div>
+      </section>
+
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-white/5">
+      <a href="https://truecontacts.app" class="text-sm text-slate-400 hover:text-white transition-colors">
+        ← <span class="lpt">Voltar ao início</span><span class="len" style="display:none">Back to home</span>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="border-t border-white/5 py-8 text-center text-sm text-slate-600">
+    <p>
+      © <span id="ano"></span> TrueContact ·
+      <a href="/help/" class="hover:text-slate-400 transition-colors" data-pt="Ajuda" data-en="Help">Ajuda</a>
+      ·
+      <a href="/privacy/" class="hover:text-slate-400 transition-colors" data-pt="Privacidade" data-en="Privacy">Privacidade</a>
+      ·
+      <a href="/security/" class="hover:text-slate-400 transition-colors" data-pt="Segurança" data-en="Security">Segurança</a>
+      ·
+      <a href="/terms/" class="hover:text-slate-400 transition-colors" data-pt="Termos" data-en="Terms">Termos</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+
+<script src="/assets/lang.js"></script>
+</body></html>

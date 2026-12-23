@@ -1165,6 +1165,8 @@ Não. O servidor de licenças guarda só a chave, o e-mail do pagamento, os iden
 
 ## 8. Segurança, privacidade e atualizações
 
+> Resumo em uma página: [truecontacts.app/security](https://truecontacts.app/security/).
+
 ### Os seus dados nunca saem do seu computador
 
 Esta é a promessa central do TrueContact: **os seus dados são seus e ficam no seu computador**.

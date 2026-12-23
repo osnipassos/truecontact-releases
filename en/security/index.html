@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security — TrueContact</title>
+  <meta name="description" content="How TrueContact protects your data: everything stays on your computer, with no server of ours and signed updates.">
+  <link rel="canonical" href="https://truecontacts.app/en/security/">
+  <link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/security/">
+  <link rel="alternate" hreflang="en" href="https://truecontacts.app/en/security/">
+  <link rel="alternate" hreflang="x-default" href="https://truecontacts.app/security/">
+  <meta name="theme-color" content="#020617">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TrueContact">
+  <meta property="og:url" content="https://truecontacts.app/en/security/">
+  <meta property="og:title" content="Security — TrueContact">
+  <meta property="og:description" content="How TrueContact protects your data: everything stays on your computer, with no server of ours and signed updates.">
+  <meta property="og:image" content="https://truecontacts.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TrueContact: the personal CRM that works while you rest">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Security — TrueContact">
+  <meta name="twitter:description" content="How TrueContact protects your data: everything stays on your computer, with no server of ours and signed updates.">
+  <meta name="twitter:image" content="https://truecontacts.app/assets/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-text {
+      background: linear-gradient(135deg, #6366f1, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    #lang-toggle { display: flex; align-items: center; gap: 4px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 4px 10px; cursor: pointer; transition: background 0.2s; }
+    #lang-toggle:hover { background: rgba(255,255,255,0.1); }
+    .len { }
+    .prose p { margin-bottom: 1rem; }
+    .prose ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
+    .prose li { margin-bottom: 0.5rem; }
+    code { background: rgba(99,102,241,0.15); color: #a5b4fc; padding: 1px 6px; border-radius: 4px; font-size: 0.82em; font-family: 'JetBrains Mono','Fira Code',monospace; word-break: break-all; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-63CENRKB94"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-63CENRKB94');
+  </script>
+</head>
+<body class="bg-slate-950 text-white antialiased">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/en/" class="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
+        <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-900/50">
+          <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"></path>
+          </svg>
+        </div>
+        <span class="font-bold text-base tracking-tight">TrueContact</span>
+      </a>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
+          <span id="lang-flag">🇺🇸</span>
+          <span id="lang-label" class="text-xs font-bold text-slate-300">EN</span>
+        </button>
+        <a href="/en/help/" class="text-sm font-medium text-slate-400 hover:text-white transition-colors">Help</a>
+        <a href="/en/#download" class="text-sm font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1.5 rounded-lg transition-colors">
+          Download ↓
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="max-w-3xl mx-auto px-6 pt-28 pb-20">
+
+    <div class="mb-10">
+      <h1 class="text-3xl sm:text-4xl font-black tracking-tight mb-3">
+        
+        <span class="gradient-text len">Security</span>
+      </h1>
+      <p class="text-slate-400 text-sm">
+        
+        <span class="len">How TrueContact protects your data · Updated December 22, 2026</span>
+      </p>
+    </div>
+
+    <div class="mb-8 bg-indigo-950/50 border border-indigo-700/40 rounded-xl px-5 py-4">
+      
+      <p class="text-sm text-indigo-200 leading-relaxed len">In one sentence: your contacts and conversations stay on your computer, the app talks straight to the services you connected, and we have no access to any of it.</p>
+    </div>
+
+    <div class="prose text-slate-300 leading-relaxed space-y-10">
+
+      <section id="local">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">1. Where your data lives</span>
+        </h2>
+        
+        <div class="len"><p>TrueContact runs on your computer. Contacts, conversations, photos, history and settings are kept in a local database, in the app's data folder. <strong class="text-slate-100">There is no server of ours that receives your contacts or messages</strong>, and we have no way to see them.</p>
+<p>The database file is not encrypted by the app: your computer account is what protects it. We recommend keeping your system's disk encryption on (FileVault on Mac, BitLocker on Windows) and using a password on your account.</p></div>
+      </section>
+
+      <section id="conexoes">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">2. Who the app talks to</span>
+        </h2>
+        
+        <div class="len"><p>Connections go straight from your computer to each service, without passing through us:</p>
+<ul>
+<li><strong class="text-slate-100">iCloud and Google Contacts:</strong> to read and write your contacts in the accounts you connected.</li>
+<li><strong class="text-slate-100">WhatsApp, LinkedIn, Instagram and the other networks:</strong> with your own session, like a browser or a linked device of yours.</li>
+<li><strong class="text-slate-100">Gravatar:</strong> looks up the public photo of an e-mail, sending only a code derived from the address.</li>
+<li><strong class="text-slate-100">Optional services with your own key</strong> (PeopleDataLabs, GIF search): they only work if you enter the key, and receive only what the lookup needs.</li>
+<li><strong class="text-slate-100">Public pages:</strong> your contacts' sites and links, to check that they exist and read what is public on them.</li>
+<li><strong class="text-slate-100">Updates:</strong> the app checks the public downloads page to see if there is a new version.</li>
+<li><strong class="text-slate-100">License:</strong> on the Pro plan, once a day the app sends the license key to our license server. Nothing from your contacts goes with it.</li>
+</ul>
+<p>The app has no telemetry: we send no usage statistics and no error reports.</p></div>
+      </section>
+
+      <section id="senhas">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">3. Passwords and sessions</span>
+        </h2>
+        
+        <div class="len"><ul>
+<li><strong class="text-slate-100">iCloud:</strong> the app uses an app-specific password, created by you at Apple just for it. Your main Apple ID password is never asked for, and you can revoke the app password whenever you want.</li>
+<li><strong class="text-slate-100">Google:</strong> authorization happens on Google's own page, with access to contacts only. You can remove the access in your Google account at any time.</li>
+<li><strong class="text-slate-100">Social networks:</strong> you sign in to your account in a browser window opened by the app. The password is typed on the network's site, not in TrueContact; what is kept on your computer is the session.</li>
+<li><strong class="text-slate-100">WhatsApp:</strong> linking is done by QR code, as in WhatsApp Web, and it shows under Linked devices on your phone, where it can be ended.</li>
+</ul>
+<p>The Disconnect button of each source deletes the session kept on the computer.</p></div>
+      </section>
+
+      <section id="atualizacoes">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">4. Signed updates</span>
+        </h2>
+        
+        <div class="len"><p>Every update is signed before it is published. The app checks the signature before installing and rejects the file if it does not match. Installers are downloaded from our public downloads page.</p></div>
+      </section>
+
+      <section id="acesso-externo">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">5. Access by other programs</span>
+        </h2>
+        
+        <div class="len"><p>The app can answer an assistant or another program on your computer (contact search, last conversation, birthdays). This comes <strong class="text-slate-100">turned off</strong>. When you turn it on, access requires a key generated in your app, is read-only and is limited to programs on the same computer, unless you allow the local network. Changing the key cuts off whoever had the previous one.</p></div>
+      </section>
+
+      <section id="pagamento">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">6. Payment</span>
+        </h2>
+        
+        <div class="len"><p>Payment for the Pro plan is handled by <a href="https://stripe.com/privacy" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">Stripe</a>. Card details are typed on Stripe's page and do not pass through the app or through us. We keep the purchase e-mail, the license key and the subscription status.</p></div>
+      </section>
+
+      <section id="historico">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">7. Nothing is lost without a trace</span>
+        </h2>
+        
+        <div class="len"><p>Every change to a contact is kept in its history, with the source and the date, and can be undone. Deleted contacts go to the trash before they are gone, and a merge can be undone. The history also stays only on your computer.</p></div>
+      </section>
+
+      <section id="voce">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">8. What depends on you</span>
+        </h2>
+        
+        <div class="len"><ul>
+<li>Keep disk encryption and your computer password on.</li>
+<li>Back up the app's data folder along with your computer backup.</li>
+<li>Keep the license key like a password.</li>
+<li>If you lose the computer, end the sessions from the services themselves: app password at Apple, third-party access at Google, Linked devices in WhatsApp and each network's session list.</li>
+</ul></div>
+      </section>
+
+      <section id="contato">
+        <h2 class="text-lg font-bold text-white mb-3">
+          
+          <span class="len">9. Reporting a security problem</span>
+        </h2>
+        
+        <div class="len"><p>Found a flaw? Write to <a href="mailto:contact@truecontacts.app?subject=Security" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">contact@truecontacts.app</a> with what you saw and how to reproduce it. We answer every report and ask that you do not disclose the problem before it is fixed.</p>
+<p>See also the <a href="/en/privacy/" class="text-indigo-400 underline underline-offset-2 hover:text-indigo-300">Privacy Policy</a>.</p></div>
+      </section>
+
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-white/5">
+      <a href="/en/" class="text-sm text-slate-400 hover:text-white transition-colors">
+        ← <span class="len">Back to home</span>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="border-t border-white/5 py-8 text-center text-sm text-slate-600">
+    <p>
+      © <span id="ano"></span> TrueContact ·
+      <a href="/en/help/" class="hover:text-slate-400 transition-colors">Help</a>
+      ·
+      <a href="/en/privacy/" class="hover:text-slate-400 transition-colors">Privacy</a>
+      ·
+      <a href="/en/security/" class="hover:text-slate-400 transition-colors">Security</a>
+      ·
+      <a href="/en/terms/" class="hover:text-slate-400 transition-colors">Terms</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+
+<script src="/assets/lang.js"></script>
+</body></html>

@@ -65,6 +65,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/privacy/" />
   </url>
   <url>
+    <loc>https://truecontacts.app/security/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/security/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/security/" />
+  </url>
+  <url>
+    <loc>https://truecontacts.app/en/security/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://truecontacts.app/security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://truecontacts.app/en/security/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truecontacts.app/security/" />
+  </url>
+  <url>
     <loc>https://truecontacts.app/terms/</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.3</priority>

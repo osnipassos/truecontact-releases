@@ -16,6 +16,7 @@ const PAGINAS = [
   ['help/index.html', 'en/help/index.html', '/help/', '/en/help/'],
   ['parceiros.html', 'en/parceiros.html', '/parceiros.html', '/en/parceiros.html'],
   ['privacy/index.html', 'en/privacy/index.html', '/privacy/', '/en/privacy/'],
+  ['security/index.html', 'en/security/index.html', '/security/', '/en/security/'],
   ['terms/index.html', 'en/terms/index.html', '/terms/', '/en/terms/'],
 ];
 
@@ -62,7 +63,7 @@ for (const [origem, destino, caminhoPt, caminhoEn] of PAGINAS) {
       if (u === h && /^https?:\/\//.test(h)) return h;
       if (u === '.' || u.startsWith('/en/')) return h;
       if (!u.startsWith('/')) u = '/' + u;
-      let m = u.match(/^\/(help|privacy|terms)\/?(#.*)?$/); if (m) return `/en/${m[1]}/${m[2] || ''}`;
+      let m = u.match(/^\/(help|privacy|security|terms)\/?(#.*)?$/); if (m) return `/en/${m[1]}/${m[2] || ''}`;
       if (/^\/parceiros\.html/.test(u)) return '/en' + u;
       m = u.match(/^\/(#.*)?$/); if (m) return '/en/' + (m[1] || '');
       return h;
