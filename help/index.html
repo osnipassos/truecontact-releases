@@ -591,15 +591,15 @@
           <div class="lpt">
             <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
               <p>Sim, se você ligar. Em <strong class="text-slate-200">Configurações → Geral → E-mail na conversa</strong>, ligue o iCloud Mail (usa a mesma conta dos contatos) ou o Gmail, com o endereço e uma <strong class="text-slate-200">senha de app</strong> do Google. Os e-mails entram na mesma linha do tempo do WhatsApp, do LinkedIn e do Instagram, com o assunto em destaque e o ícone de envelope.</p>
-              <p>Só ficam guardados os e-mails em que o outro lado é o endereço de um contato seu; correio de quem não é contato não é guardado. A caixa é aberta só para leitura: nada é marcado como lido, movido ou apagado. Na primeira leitura entram os últimos 90 dias.</p>
-              <p>Para escrever, escolha o canal <strong class="text-slate-200">E-mail</strong> acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio é só de texto e sai da sua própria conta, para um endereço que está na ficha do contato.</p>
+              <p>Só ficam guardados os e-mails em que o outro lado é o endereço de um contato seu; correio de quem não é contato não é guardado. A leitura não mexe na caixa: nada é marcado como lido, movido ou apagado. Na primeira leitura entram os últimos 90 dias. Os anexos aparecem na mensagem e são baixados só quando você clica. Um e-mail trocado conta como conversa no "último contato" e nas réguas.</p>
+              <p>Para escrever, escolha o canal <strong class="text-slate-200">E-mail</strong> acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio sai da sua própria conta, para um endereço que está na ficha do contato, e aceita anexos (até 10 arquivos, 20 MB no total). No iCloud, a cópia fica na pasta Enviados; o Gmail guarda sozinho.</p>
             </div>
           </div>
           <div class="len" style="display:none">
             <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
               <p>Yes, if you turn it on. In <strong class="text-slate-200">Settings → General → E-mail in the conversation</strong>, turn on iCloud Mail (it uses the same account as your contacts) or Gmail, with the address and a Google <strong class="text-slate-200">app password</strong>. E-mails join the same timeline as WhatsApp, LinkedIn and Instagram, with the subject highlighted and an envelope icon.</p>
-              <p>Only e-mails where the other side is the address of one of your contacts are kept; mail from people who are not contacts is not stored. The mailbox is opened read-only: nothing is marked as read, moved or deleted. The first read brings the last 90 days.</p>
-              <p>To write, choose the <strong class="text-slate-200">E-mail</strong> channel above the message field, or use the reply button on a received e-mail. Sending is text only and goes from your own account, to an address that is on the contact page.</p>
+              <p>Only e-mails where the other side is the address of one of your contacts are kept; mail from people who are not contacts is not stored. Reading does not touch the mailbox: nothing is marked as read, moved or deleted. The first read brings the last 90 days. Attachments show on the message and are downloaded only when you click. An exchanged e-mail counts as a conversation for "last contact" and for sequences.</p>
+              <p>To write, choose the <strong class="text-slate-200">E-mail</strong> channel above the message field, or use the reply button on a received e-mail. Sending goes from your own account, to an address that is on the contact page, and accepts attachments (up to 10 files, 20 MB in total). On iCloud, the copy is saved to the Sent folder; Gmail keeps it by itself.</p>
             </div>
           </div>
         </details>
@@ -2480,11 +2480,11 @@
               <div class="grid sm:grid-cols-2 gap-2">
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5">
                   <p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p>
-                  <code class="text-[10px]">~/Library/Application Support/truecontact/database.sqlite</code>
+                  <code class="text-[10px]">~/Library/Application Support/com.truecontact.hub/truecontact.db</code>
                 </div>
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5">
                   <p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p>
-                  <code class="text-[10px]">%APPDATA%\truecontact\database.sqlite</code>
+                  <code class="text-[10px]">%APPDATA%\com.truecontact.hub\truecontact.db</code>
                 </div>
               </div>
               <p class="text-xs text-slate-500">Você pode abrir, copiar ou fazer backup deste arquivo com ferramentas como o <a href="https://sqlitebrowser.org/" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300">DB Browser for SQLite</a>.</p>
@@ -2494,8 +2494,8 @@
             <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
               <p><strong class="text-slate-200">100% on your own computer.</strong> TrueContact uses a local SQLite database — no contact, photo, note or message history is sent to external servers. There are no TrueContact servers.</p>
               <div class="grid sm:grid-cols-2 gap-2">
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p><code class="text-[10px]">~/Library/Application Support/truecontact/database.sqlite</code></div>
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p><code class="text-[10px]">%APPDATA%\truecontact\database.sqlite</code></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p><code class="text-[10px]">~/Library/Application Support/com.truecontact.hub/truecontact.db</code></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p><code class="text-[10px]">%APPDATA%\com.truecontact.hub\truecontact.db</code></div>
               </div>
               <p class="text-xs text-slate-500">You can open, copy or back up this file with tools like <a href="https://sqlitebrowser.org/" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300">DB Browser for SQLite</a>.</p>
             </div>
@@ -2597,11 +2597,11 @@
               <div class="grid sm:grid-cols-2 gap-2">
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5">
                   <p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p>
-                  <code class="text-[10px]">~/Library/Application Support/truecontact/whatsapp-session/</code>
+                  <code class="text-[10px]">~/Library/Application Support/com.truecontact.hub/wa_session/</code>
                 </div>
                 <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5">
                   <p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p>
-                  <code class="text-[10px]">%APPDATA%\truecontact\whatsapp-session\</code>
+                  <code class="text-[10px]">%APPDATA%\com.truecontact.hub\wa_session\</code>
                 </div>
               </div>
               <div class="callout callout-warn text-xs text-slate-400">
@@ -2613,8 +2613,8 @@
             <div class="answer px-5 pb-5 text-sm text-slate-400 leading-relaxed border-t border-white/5 pt-4 space-y-3">
               <p>When you connect WhatsApp through the QR Code, a <strong class="text-slate-200">local session file</strong> is generated on your computer. This file keeps the authentication without needing to enter credentials repeatedly.</p>
               <div class="grid sm:grid-cols-2 gap-2">
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p><code class="text-[10px]">~/Library/Application Support/truecontact/whatsapp-session/</code></div>
-                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p><code class="text-[10px]">%APPDATA%\truecontact\whatsapp-session\</code></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">macOS</p><code class="text-[10px]">~/Library/Application Support/com.truecontact.hub/wa_session/</code></div>
+                <div class="bg-slate-800/50 rounded-lg p-3 border border-white/5"><p class="text-[10px] font-bold text-slate-400 mb-1">Windows</p><code class="text-[10px]">%APPDATA%\com.truecontact.hub\wa_session\</code></div>
               </div>
               <div class="callout callout-warn text-xs text-slate-400">
                 <strong class="text-amber-400">Warning:</strong> Never share this folder with anyone. Anyone with access to these files can send messages in your name. If you suspect compromise, go to <strong class="text-slate-300">WhatsApp → Settings → Linked Devices</strong> and remove the TrueContact session.

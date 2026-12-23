@@ -336,9 +336,9 @@ Isso não apaga os contatos do seu Google Contacts — apenas interrompe a sincr
 
 Sim, se você ligar. Em **Configurações → Geral → E-mail na conversa**, ligue o iCloud Mail (usa a mesma conta dos contatos) ou o Gmail, com o endereço e uma **senha de app** do Google. Os e-mails entram na mesma linha do tempo do WhatsApp, do LinkedIn e do Instagram, com o assunto em destaque e o ícone de envelope.
 
-Só ficam guardados os e-mails em que o outro lado é o endereço de um contato seu; correio de quem não é contato não é guardado. A caixa é aberta só para leitura: nada é marcado como lido, movido ou apagado. Na primeira leitura entram os últimos 90 dias.
+Só ficam guardados os e-mails em que o outro lado é o endereço de um contato seu; correio de quem não é contato não é guardado. A leitura não mexe na caixa: nada é marcado como lido, movido ou apagado. Na primeira leitura entram os últimos 90 dias. Os anexos aparecem na mensagem e são baixados só quando você clica. Um e-mail trocado conta como conversa no "último contato" e nas réguas.
 
-Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio é só de texto e sai da sua própria conta, para um endereço que está na ficha do contato.
+Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio sai da sua própria conta, para um endereço que está na ficha do contato, e aceita anexos (até 10 arquivos, 20 MB no total). No iCloud, a cópia fica na pasta Enviados; o Gmail guarda sozinho.
 
 ### O TrueContact mostra as minhas reuniões com o contato?
 
@@ -1213,8 +1213,8 @@ Toda a informação dos seus contatos — nomes, telefones, emails, notas, hist�
 
 O banco de dados encontra-se em:
 
-- **macOS:** `~/Library/Application Support/truecontact/database.sqlite`
-- **Windows:** `%APPDATA%\truecontact\database.sqlite`
+- **macOS:** `~/Library/Application Support/com.truecontact.hub/truecontact.db`
+- **Windows:** `%APPDATA%\com.truecontact.hub\truecontact.db`
 
 Você pode abrir, copiar ou fazer backup deste arquivo a qualquer momento com ferramentas como o [DB Browser for SQLite](https://sqlitebrowser.org/).
 
@@ -1238,8 +1238,8 @@ O TrueContact faz conexões com a internet para:
 
 Quando você liga o WhatsApp ao TrueContact através do QR Code, é gerado um **arquivo de sessão local** que mantém a sua autenticação. Este arquivo fica em:
 
-- **macOS:** `~/Library/Application Support/truecontact/whatsapp-session/`
-- **Windows:** `%APPDATA%\truecontact\whatsapp-session\`
+- **macOS:** `~/Library/Application Support/com.truecontact.hub/wa_session/`
+- **Windows:** `%APPDATA%\com.truecontact.hub\wa_session\`
 
 > **Aviso:** Nunca compartilhe esta pasta com ninguém. Quem tiver acesso a estes arquivos pode enviar mensagens em seu nome. Se suspeitar de comprometimento, vá a **WhatsApp → Configurações → Dispositivos conectados** e remova a sessão TrueContact.
 
