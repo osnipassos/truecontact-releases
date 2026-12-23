@@ -336,7 +336,11 @@ Isso não apaga os contatos do seu Google Contacts — apenas interrompe a sincr
 
 Sim, se você ligar. Em **Configurações → Geral → E-mail na conversa**, ligue o iCloud Mail (usa a mesma conta dos contatos) ou o Gmail, com o endereço e uma **senha de app** do Google. Os e-mails entram na mesma linha do tempo do WhatsApp, do LinkedIn e do Instagram, com o assunto em destaque e o ícone de envelope.
 
-Só ficam guardados os e-mails em que o outro lado é o endereço de um contato seu; correio de quem não é contato não é guardado. A leitura não mexe na caixa: nada é marcado como lido, movido ou apagado. Na primeira leitura entram os últimos 90 dias. Os anexos aparecem na mensagem e são baixados só quando você clica. Um e-mail trocado conta como conversa no "último contato" e nas réguas.
+Só ficam guardados os e-mails em que alguém da mensagem (quem escreveu, quem recebeu ou quem estava em cópia) é um contato seu; correio de quem não é contato não é guardado. O mesmo e-mail aparece na conversa de cada contato envolvido, e a mensagem mostra quem mais estava nela. Boletins, propaganda e avisos automáticos ficam de fora (dá para desligar esse filtro nas configurações do e-mail). A leitura não mexe na caixa: nada é marcado como lido, movido ou apagado.
+
+O app lê todas as pastas, menos lixeira, spam e rascunhos, e traz o histórico inteiro aos poucos, do mais recente para o mais antigo; as configurações mostram em que pasta ele está. Para ocupar pouco espaço, fica guardado só o texto. Os anexos aparecem na mensagem com nome e tamanho e são baixados do servidor só quando você clica, e **Ver original** abre o e-mail formatado, sem carregar imagens de fora até você pedir. As respostas de um mesmo assunto ficam agrupadas, e links longos aparecem curtos. Um e-mail trocado conta como conversa no "último contato" e nas réguas.
+
+Quando a assinatura de quem te escreve traz um telefone ou um cargo que o contato ainda não tem, isso aparece na ficha como sugestão: só entra se você aceitar.
 
 Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio sai da sua própria conta, para um endereço que está na ficha do contato, e aceita anexos (até 10 arquivos, 20 MB no total). No iCloud, a cópia fica na pasta Enviados; o Gmail guarda sozinho.
 
