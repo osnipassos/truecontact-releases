@@ -340,7 +340,7 @@ Só ficam guardados os e-mails em que alguém da mensagem (quem escreveu, quem r
 
 O app lê todas as pastas, menos lixeira, spam e rascunhos, e traz o histórico inteiro aos poucos, do mais recente para o mais antigo; as configurações mostram em que pasta ele está. Para ocupar pouco espaço, fica guardado só o texto. Os anexos aparecem na mensagem com nome e tamanho e são baixados do servidor só quando você clica, e **Ver original** abre o e-mail formatado, sem carregar imagens de fora até você pedir. As respostas de um mesmo assunto ficam agrupadas, e links longos aparecem curtos. Um e-mail trocado conta como conversa no "último contato" e nas réguas.
 
-Quando a assinatura de quem te escreve traz um telefone ou um cargo que o contato ainda não tem, isso aparece na ficha como sugestão: só entra se você aceitar.
+Quando a assinatura de quem te escreve traz um telefone ou um cargo que o contato ainda não tem, isso aparece na ficha como sugestão: só entra se você aceitar. Quem aparece no mesmo e-mail (quem escreveu, recebeu ou estava em cópia) vira colega um do outro, e o endereço que ainda não é contato vira contato só com o e-mail e um nome provisório (assunto e data), até você dar o nome. As duas coisas podem ser desligadas nas configurações do e-mail, e mensagens para mais de 20 endereços ficam de fora.
 
 Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio sai da sua própria conta, para um endereço que está na ficha do contato, e aceita anexos (até 10 arquivos, 20 MB no total). No iCloud, a cópia fica na pasta Enviados; o Gmail guarda sozinho.
 
