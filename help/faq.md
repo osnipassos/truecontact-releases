@@ -346,9 +346,9 @@ Sim, com o calendário do iCloud. Ligue **Ler o calendário do iCloud** no cart�
 
 Clique na reunião para ver os detalhes no próprio cartão: horário, local, calendário e convidados (o convidado que é seu contato vira link para a ficha dele). O botão ao lado abre o Calendário: no iPhone e no iPad, já no dia da reunião; no computador, o calendário do iCloud na web, que não tem endereço para um evento ou dia específico.
 
-Quem esteve no mesmo evento vira **colega** um do outro, e o convidado que ainda não é contato é criado só com o e-mail do convite. Você fica de fora, salas e remetentes automáticos também, a relação que você tirar não volta e o contato que você excluir não é recriado. As duas coisas podem ser desligadas no mesmo cartão do iCloud.
+Quem esteve no mesmo evento vira **colega** um do outro, e o convidado que ainda não é contato é criado com o e-mail do convite e um nome provisório, "Evento" mais a data (por exemplo, "Evento 14/03/2019"). Quando você der o nome de verdade, os relacionamentos que citavam o provisório passam a mostrar o nome novo. Você fica de fora, salas e remetentes automáticos também, a relação que você tirar não volta e o contato que você excluir não é recriado. As duas coisas podem ser desligadas no mesmo cartão do iCloud.
 
-A ligação é pelo e-mail dos convidados do evento, nunca pelo nome. Entram os eventos do último ano e dos próximos quatro meses; eventos cancelados, sem convidados ou com mais de 40 convidados ficam de fora. É só leitura: nada muda no seu calendário, e os eventos ficam só no seu computador.
+A ligação é pelo e-mail dos convidados do evento, nunca pelo nome. Entram todos os eventos passados do calendário e os dos próximos quatro meses; eventos cancelados, sem convidados ou com mais de 40 convidados ficam de fora. É só leitura: nada muda no seu calendário, e os eventos ficam só no seu computador.
 
 O Google Agenda ainda não é lido.
 
