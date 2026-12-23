@@ -332,6 +332,14 @@ Para desconectar o Google Contacts:
 
 Isso não apaga os contatos do seu Google Contacts — apenas interrompe a sincronização futura.
 
+### Os e-mails trocados com o contato aparecem na conversa?
+
+Sim, se você ligar. Em **Configurações → Geral → E-mail na conversa**, ligue o iCloud Mail (usa a mesma conta dos contatos) ou o Gmail, com o endereço e uma **senha de app** do Google. Os e-mails entram na mesma linha do tempo do WhatsApp, do LinkedIn e do Instagram, com o assunto em destaque e o ícone de envelope.
+
+Só ficam guardados os e-mails em que o outro lado é o endereço de um contato seu; correio de quem não é contato não é guardado. A caixa é aberta só para leitura: nada é marcado como lido, movido ou apagado. Na primeira leitura entram os últimos 90 dias.
+
+Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio é só de texto e sai da sua própria conta, para um endereço que está na ficha do contato.
+
 ### O TrueContact mostra as minhas reuniões com o contato?
 
 Sim, com o calendário do iCloud. Ligue **Ler o calendário do iCloud** no cartão do iCloud, em Configurações → Origens. A ficha passa a mostrar o cartão **Agenda**, com a última e a próxima reunião com a pessoa.
