@@ -344,6 +344,10 @@ Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o b
 
 Sim, com o calendário do iCloud. Ligue **Ler o calendário do iCloud** no cartão do iCloud, em Configurações → Origens. A ficha passa a mostrar o cartão **Agenda**, com a última e a próxima reunião com a pessoa.
 
+Clique na reunião para ver os detalhes no próprio cartão: horário, local, calendário e convidados (o convidado que é seu contato vira link para a ficha dele). O botão ao lado abre o Calendário: no iPhone e no iPad, já no dia da reunião; no computador, o calendário do iCloud na web, que não tem endereço para um evento ou dia específico.
+
+Quem esteve no mesmo evento vira **colega** um do outro, e o convidado que ainda não é contato é criado só com o e-mail do convite. Você fica de fora, salas e remetentes automáticos também, a relação que você tirar não volta e o contato que você excluir não é recriado. As duas coisas podem ser desligadas no mesmo cartão do iCloud.
+
 A ligação é pelo e-mail dos convidados do evento, nunca pelo nome. Entram os eventos do último ano e dos próximos quatro meses; eventos cancelados, sem convidados ou com mais de 40 convidados ficam de fora. É só leitura: nada muda no seu calendário, e os eventos ficam só no seu computador.
 
 O Google Agenda ainda não é lido.
@@ -1304,5 +1308,5 @@ Só se você ligar. Em **Configurações → Geral → Acesso de assistentes**, 
 
 ---
 
-*Última atualização: 22 de dezembro de 2026 — versão 1.0.294*  
+*Última atualização: 23 de dezembro de 2026 — versão 1.0.294*  
 *[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
