@@ -112,6 +112,14 @@ O cabeçalho do TrueContact mostra badges coloridos indicando contatos aguardand
 
 Quando há itens em fila, o ícone da respectiva rede anima com um efeito pulsante. Os badges desaparecem quando a fila é processada. Uma fonte **desconectada** aparece com ⚠️ ao lado do logo — a fila dela continua acumulando e será processada quando reconectar. **Clicar em qualquer badge** abre as Configurações direto na aba daquela fonte.
 
+### Posso importar contatos de uma planilha?
+
+Sim. Em **Configurações → Geral → Importar planilha**, escolha um arquivo CSV ou Excel (.xlsx). O app mostra cada coluna com exemplos e sugere o campo: nome, e-mail, telefone, empresa, cargo, cidade, aniversário, LinkedIn, Instagram, site, grupo. Você ajusta o que quiser e pode pôr todos em um grupo.
+
+**Simular** diz quantas linhas já são contatos e quantas serão criadas, sem gravar nada. Cada linha procura um contato com o mesmo telefone, e-mail ou perfil: achou, ele só recebe o que falta, e o nome dele não é trocado. Nome igual não junta: vira um contato novo, e as sugestões de merge mostram os parecidos.
+
+Analisar e simular são livres; importar é do plano Pro. Arquivos .xls antigos precisam ser salvos como .xlsx ou CSV.
+
 ---
 
 ## 2. Sincronização iCloud e Google
@@ -323,6 +331,14 @@ Para desconectar o Google Contacts:
 3. Clique em "Revogar acesso"
 
 Isso não apaga os contatos do seu Google Contacts — apenas interrompe a sincronização futura.
+
+### O TrueContact mostra as minhas reuniões com o contato?
+
+Sim, com o calendário do iCloud. Ligue **Ler o calendário do iCloud** no cartão do iCloud, em Configurações → Origens. A ficha passa a mostrar o cartão **Agenda**, com a última e a próxima reunião com a pessoa.
+
+A ligação é pelo e-mail dos convidados do evento, nunca pelo nome. Entram os eventos do último ano e dos próximos quatro meses; eventos cancelados, sem convidados ou com mais de 40 convidados ficam de fora. É só leitura: nada muda no seu calendário, e os eventos ficam só no seu computador.
+
+O Google Agenda ainda não é lido.
 
 ---
 
@@ -949,6 +965,14 @@ O WhatsApp desconecta dispositivos inativos por mais de 14 dias. Repita o proces
 **O WhatsApp diz "Número de dispositivos atingido":**
 Remova um dispositivo existente em **WhatsApp → Configurações → Dispositivos conectados** e tente novamente.
 
+### As réguas funcionam pelo LinkedIn e pelo Instagram?
+
+Sim. Cada régua tem um canal: WhatsApp, LinkedIn ou Instagram. Pelo LinkedIn e pelo Instagram o passo pode levar um arquivo junto do texto (foto, vídeo ou áudio; no LinkedIn, também documento), e o botão **Testar comigo** mostra a prévia da mensagem em vez de enviar.
+
+Gatilhos só do Instagram: **novo seguidor** (quem passou a seguir você e já é contato) e **pedido de mensagem aceito** (você aceitou a conversa de alguém). No LinkedIn, a régua de boas-vindas reconhece quem convidou você pelos convites recebidos.
+
+A régua por palavra ou hashtag dispara segundos depois que a mensagem chega. Na campanha, **Mais filtros** abre todos os filtros da lista de contatos.
+
 ---
 
 ## 6. Merge, histórico e desfazer
@@ -1128,6 +1152,12 @@ A interface mostra as **últimas 100 entradas** de cada contato. No banco, a lim
 
 Não mais. Cada registro do histórico guarda só uma referência à foto, e a foto fica uma única vez numa tabela própria. Antes, a foto inteira era copiada em texto dentro de cada registro, em cerca de 3,6 vezes o tamanho original, e o histórico chegou a ocupar metade do banco. Os registros antigos são convertidos aos poucos pelo radar, e as fotos órfãs saem na manutenção das 03:30.
 
+### Posso desfazer uma edição que eu mesmo fiz?
+
+Sim. Cada edição feita na ficha fica no histórico do contato com o botão de reverter. Reverter volta o contato ao estado em que ele ficou logo depois daquela edição: o que foi apagado desde então volta, com o mesmo tipo e rótulo, e o que foi acrescentado depois sai.
+
+Vale para as edições feitas a partir desta versão. As anteriores mostram o que mudou, sem o botão.
+
 ---
 
 ## 7. Planos e licença
@@ -1257,6 +1287,12 @@ Cada arquivo de atualização é **assinado criptograficamente** antes de ser pu
 ### Ver a versão atual
 
 Consulte a versão instalada em **Configurações → Sobre o TrueContact**, no fundo da página.
+
+### Um assistente, como o Claude, pode consultar os meus contatos?
+
+Só se você ligar. Em **Configurações → Geral → Acesso de assistentes**, o app abre um servidor MCP e uma API local no seu computador. O assistente pode buscar um contato, ver a ficha, listar aniversariantes e quem está há tempo sem conversa. Ler as últimas mensagens é uma opção separada, também desligada.
+
+É só leitura, exige a chave mostrada na tela e aceita apenas programas do próprio computador, a não ser que você libere a rede local. **Gerar nova chave** corta o acesso de quem tinha a anterior. A tela traz o endereço e o comando prontos para copiar.
 
 ---
 
