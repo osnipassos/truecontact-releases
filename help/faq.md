@@ -342,6 +342,10 @@ O app lê todas as pastas, menos lixeira, spam e rascunhos, e traz o histórico 
 
 Quando a assinatura de quem te escreve traz um telefone ou um cargo que o contato ainda não tem, isso aparece na ficha como sugestão: só entra se você aceitar. Quem aparece no mesmo e-mail (quem escreveu, recebeu ou estava em cópia) vira colega um do outro, e o endereço que ainda não é contato vira contato só com o e-mail e um nome provisório (assunto e data), até você dar o nome. As duas coisas podem ser desligadas nas configurações do e-mail.
 
+Isso só vale para e-mails em que você está (escreveu, recebeu ou estava em cópia) e que tenham até 10 pessoas; o campo **Máximo de pessoas por e-mail** muda esse número, e zero tira o limite. E-mail de caixa de terceiros importada para a sua conta, ou enviado a muita gente, continua aparecendo na conversa de quem já é contato, mas não cria contato nem colega. Quando você muda o limite, a mesma tela mostra quantos contatos e colegas deixariam de valer pela regra nova e só desfaz depois do seu clique em **Aplicar a limpeza**; os contatos vão para a lixeira (dá para restaurar), e quem você já renomeou ou que ganhou telefone fica.
+
+O andamento do histórico aparece em porcentagem: o do e-mail e o do calendário no cartão do iCloud (Configurações → Origens), e o das mensagens nos cartões do WhatsApp, do LinkedIn e do Instagram.
+
 Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio sai da sua própria conta, para um endereço que está na ficha do contato, e aceita anexos (até 10 arquivos, 20 MB no total). No iCloud, a cópia fica na pasta Enviados; o Gmail guarda sozinho.
 
 ### O TrueContact mostra as minhas reuniões com o contato?
@@ -1312,5 +1316,5 @@ Só se você ligar. Em **Configurações → Geral → Acesso de assistentes**, 
 
 ---
 
-*Última atualização: 23 de dezembro de 2026 — versão 1.0.294*  
+*Última atualização: 24 de dezembro de 2026 — versão 1.0.294*  
 *[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
