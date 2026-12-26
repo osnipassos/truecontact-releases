@@ -348,6 +348,20 @@ O andamento do histórico aparece em porcentagem: o do e-mail e o do calendário
 
 Para escrever, escolha o canal **E-mail** acima do campo de mensagem, ou use o botão de responder em um e-mail recebido. O envio sai da sua própria conta, para um endereço que está na ficha do contato, e aceita anexos (até 10 arquivos, 20 MB no total). No iCloud, a cópia fica na pasta Enviados; o Gmail guarda sozinho.
 
+### O TrueContact sugere dados que faltam nos meus contatos?
+
+Sim. Quando o TrueContact acha um dado provável que o contato ainda não tem, ele aparece no cartão **Sugestões para este contato**, na ficha. Nada entra no contato sem você aceitar; dispensar faz a sugestão não voltar.
+
+**Dos e-mails:** telefone, cargo, perfil de rede social, site, endereço e um segundo e-mail lidos da assinatura de quem te escreveu, e o nome que aparece no cabeçalho, para contatos ainda com nome provisório. Só conta a assinatura de quem escreveu (não a de e-mails encaminhados), telefone que já é de outro contato não é sugerido, e as redes da empresa ficam de fora. A linha “No e-mail de…” abre o e-mail para você conferir de onde veio.
+
+**Do domínio do e-mail:** para quem tem e-mail corporativo, a empresa em que os outros contatos do mesmo domínio trabalham e o site do domínio (conferido antes; dá para desligar em Configurações → E-mail).
+
+**Grupo:** para quem está sem grupo, o grupo em que está a maioria dos seus contatos do mesmo domínio ou do mesmo grupo do WhatsApp.
+
+**Perfil do LinkedIn:** com a opção ligada em Configurações → LinkedIn, o app procura no LinkedIn os contatos que ainda não têm perfil e sugere os mais prováveis, com os motivos (nome, grau de conexão, conexões em comum, empresa, cidade). Você pode aceitar, aceitar e convidar, ou dizer que não é a pessoa. O convite só é enviado depois do seu clique. O ritmo das buscas e dos convites é configurável, e por padrão começa por quem está sem grupo.
+
+Para ver todos de uma vez, use o filtro **Tem sugestões** na lista de contatos ou o filtro **Sugestões** no cartão de novidades da tela inicial.
+
 ### O TrueContact mostra as minhas reuniões com o contato?
 
 Sim, com o calendário do iCloud. Ligue **Ler o calendário do iCloud** no cartão do iCloud, em Configurações → Origens. A ficha passa a mostrar o cartão **Agenda**, com a última e a próxima reunião com a pessoa.
@@ -1316,5 +1330,5 @@ Só se você ligar. Em **Configurações → Geral → Acesso de assistentes**, 
 
 ---
 
-*Última atualização: 24 de dezembro de 2026 — versão 1.0.294*  
+*Última atualização: 26 de dezembro de 2026 — versão 1.0.294*  
 *[Reportar um problema](mailto:contact@truecontacts.app) · [Início](https://osnipassos.github.io/truecontact-releases/)*
