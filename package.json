@@ -1,0 +1,13 @@
+{
+  "name": "truecontact-site",
+  "private": true,
+  "description": "Site e ajuda do TrueContact (truecontacts.app). As páginas em português são a fonte; /en/ e assets/site.css são gerados.",
+  "scripts": {
+    "build:en": "node scripts/gerar_en.mjs",
+    "build:css": "tailwindcss -c tailwind.config.js -i scripts/site.css -o assets/site.css --minify",
+    "build": "npm run build:en && npm run build:css"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
